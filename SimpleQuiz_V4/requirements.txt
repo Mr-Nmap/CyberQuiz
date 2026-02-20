@@ -1,0 +1,24 @@
+# SimpleQuiz v2.0 - Abhängigkeiten
+# =====================================
+
+# Pflicht-Abhängigkeiten (müssen installiert werden)
+PyPDF2==3.0.1
+Pillow==10.0.0
+
+# Optional: Für bessere PDF-Verarbeitung (empfohlen)
+# PyMuPDF==1.23.0
+
+# Build-Abhängigkeiten (nur für EXE-Erstellung benötigt)
+# pyinstaller==6.3.0
+
+# System-Bibliotheken (bereits in Python enthalten)
+# tkinter - GUI Framework (in Python enthalten)
+# json - JSON Verarbeitung (in Python enthalten)
+# os - Betriebssystem-Funktionen (in Python enthalten)
+# uuid - Eindeutige IDs (in Python enthalten)
+# base64 - Base64 Kodierung (in Python enthalten)
+# hashlib - Hash-Funktionen (in Python enthalten)
+# time - Zeit-Funktionen (in Python enthalten)
+# io - Input/Output (in Python enthalten)
+# re - Regular Expressions (in Python enthalten)
+# logging - Logging (in Python enthalten)

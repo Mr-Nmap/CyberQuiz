@@ -1,0 +1,1464 @@
+ID=5
+Q: Which of the following scenarios describes a possible business email compromise attack?
+OPTIONS: A: An employee receives a gift card request in an email that has an executive's name in the display field of the email. | B: Employees who open an email attachment receive messages demanding payment in order to access files. | C: A service desk employee receives an email from the HR director asking for log-in credentials to a cloud administrator account. | D: An employee receives an email with a link to a phishing site that is designed to look like the company's email portal.
+CORRECT: C: A service desk employee receives an email from the HR director asking for log-in credentials to a cloud administrator account.
+OLD_EXP: A service desk employee receives an email from the HR director asking for log-in credentials to a cloud administrator ac...
+---
+ID=6
+Q: A company prevented direct access from the database administrators’ workstations to the network segment that contains database servers. Which of the following should a database administrator use to access the database servers?
+OPTIONS: A: Jump server | B: RADIUS | C: HSM | D: Load balancer
+CORRECT: A: Jump server
+OLD_EXP: Jump server is the correct answer. Jump server directly addresses the security requirement described in the question and...
+---
+ID=8
+Q: An administrator notices that several users are logging in from suspicious IP addresses. After speaking with the users, the administrator determines that the employees were not logging in from those IP addresses and resets the affected users’ passwords. Which of the following should the administrator implement to prevent this type of attack from succeeding in the future?
+OPTIONS: A: Multifactor authentication | B: Permissions assignment | C: Access management | D: Password complexity
+CORRECT: A: Multifactor authentication
+OLD_EXP: Multifactor authentication is the correct answer. Multifactor authentication provides enhanced security by requiring mul...
+---
+ID=9
+Q: An employee receives a text message that appears to have been sent by the payroll department and is asking for credential verification. Which of the following social engineering techniques are being attempted? (Choose two.)
+OPTIONS: A: Typosquatting | B: Phishing | C: Impersonation | D: Vishing | E: Smishing | F: Misinformation
+CORRECT: C: Impersonation, E: Smishing
+OLD_EXP: Impersonation and Smishing are the correct answers. Impersonation directly addresses the security requirement described ...
+---
+ID=12
+Q: Which of the following provides the details about the terms of a test with a third-party penetration tester?
+OPTIONS: A: Rules of engagement | B: Supply chain analysis | C: Right to audit clause | D: Due diligence
+CORRECT: A: Rules of engagement
+OLD_EXP: Rules of engagement is the correct answer. Rules of engagement directly addresses the security requirement described in ...
+---
+ID=16
+Q: A security analyst is reviewing the following logs: Which of the following attacks is most likely occurring?
+OPTIONS: A: Password spraying | B: Account forgery | C: Pass-t he-hash | D: Brute-force
+CORRECT: A: Password spraying
+OLD_EXP: Password spraying is the correct answer. Password spraying directly addresses the security requirement described in the ...
+---
+ID=20
+Q: During a security incident, the security operations team identified sustained network traffic from a malicious IP address: 10.1.4.9. A security analyst is creating an inbound firewall rule to block the IP address from accessing the organization’s network. Which of the following fulfills this request?
+OPTIONS: A: access-list inbound deny ig source 0.0.0.0/0 destination 10.1.4.9/32 | B: access-list inbound deny ig source 10.1.4.9/32 destination 0.0.0.0/0 | C: access-list inbound permit ig source 10.1.4.9/32 destination 0.0.0.0/0 | D: access-list inbound permit ig source 0.0.0.0/0 destination 10.1.4.9/32
+CORRECT: B: access-list inbound deny ig source 10.1.4.9/32 destination 0.0.0.0/0
+OLD_EXP: access-list inbound deny ig source 10.1.4.9/32 destination 0.0.0.0/0 is the correct answer. access-list inbound deny ig ...
+---
+ID=21
+Q: A company needs to provide administrative access to internal resources while minimizing the traffic allowed through the security boundary. Which of the following methods is most secure?
+OPTIONS: A: Implementing a bastion host | B: Deploying a perimeter network | C: Installing a WAF | D: Utilizing single sign-on
+CORRECT: A: Implementing a bastion host
+OLD_EXP: Implementing a bastion host is the correct answer. Implementing a bastion host directly addresses the security requireme...
+---
+ID=22
+Q: A security analyst is reviewing alerts in the SIEM related to potential malicious network traffic coming from an employee’s corporate laptop. The security analyst has determined that additional data about the executable running on the machine is necessary to continue the investigation. Which of the following logs should the analyst use as a data source?
+OPTIONS: A: Application | B: IPS/IDS | C: Network | D: Endpoint
+CORRECT: D: Endpoint
+OLD_EXP: Endpoint is the correct answer. Endpoint directly addresses the security requirement described in the question and provi...
+---
+ID=23
+Q: A cyber operations team informs a security analyst about a new tactic malicious actors are using to compromise networks. SIEM alerts have not yet been configured. Which of the following best describes what the security analyst should do to identify this behavior?
+OPTIONS: A: [Digital forensics | B: E-discovery | C: Incident response | D: Threat hunting
+CORRECT: D: Threat hunting
+OLD_EXP: Threat hunting is the correct answer. Threat hunting directly addresses the security requirement described in the questi...
+---
+ID=28
+Q: Which of the following is the most likely to be used to document risks, responsible parties, and thresholds?
+OPTIONS: A: Risk tolerance | B: Risk transfer | C: Risk register | D: Risk analysis
+CORRECT: C: Risk register
+OLD_EXP: Risk register is the correct answer. Risk register directly addresses the security requirement described in the question...
+---
+ID=29
+Q: Which of the following should a security administrator adhere to when setting up a new set of firewall rules?
+OPTIONS: A: Disaster recovery plan | B: Incident response procedure | C: Business continuity plan | D: Change management procedure
+CORRECT: D: Change management procedure
+OLD_EXP: Change management procedure is the correct answer. Change management procedure directly addresses the security requireme...
+---
+ID=34
+Q: A company has begun labeling all laptops with asset inventory stickers and associating them with employee IDs. Which of the following security benefits do these actions provide? (Choose two.)
+OPTIONS: A: If a security incident occurs on the device, the correct employee can be notified. | B: The security team will be able to send user awareness training to the appropriate device. | C: Users can be mapped to their devices when configuring software MFA tokens. | D: User-based firewall policies can be correctly targeted to the appropriate laptops. | E: When conducting penetration testing, the security team will be able to target the desired laptops. | F: Company data can be accounted for when the employee leaves the organization.
+CORRECT: A: If a security incident occurs on the device, the correct employee can be notified., F: Company data can be accounted for when the employee leaves the organization.
+OLD_EXP: If a security incident occurs on the device, the correct employee can be notified. and Company data can be accounted for...
+---
+ID=38
+Q: Which of the following roles, according to the shared responsibility model, is responsible for securing the company’s database in an IaaS model for a cloud environment?
+OPTIONS: A: Client | B: Third-party vendor | C: Cloud provider | D: DBA
+CORRECT: A: Client
+OLD_EXP: Client is the correct answer. Client directly addresses the security requirement described in the question and provides ...
+---
+ID=41
+Q: Which of the following must be considered when designing a high-availability network? (Choose two).
+OPTIONS: A: Ease of recovery | B: Ability to patch | C: Physical isolation | D: Responsiveness | E: Attack surface | F: Extensible authentication
+CORRECT: A: Ease of recovery, D: Responsiveness
+OLD_EXP: Ease of recovery and Responsiveness are the correct answers. Ease of recovery ensures business continuity by providing t...
+---
+ID=43
+Q: Which of the following describes the reason root cause analysis should be conducted as part of incident response?
+OPTIONS: A: To gather loCs for the investigation | B: To discover which systems have been affected | C: To eradicate any trace of malware on the network | D: To prevent future incidents of the same nature
+CORRECT: D: To prevent future incidents of the same nature
+OLD_EXP: To prevent future incidents of the same nature is the correct answer. To prevent future incidents of the same nature dir...
+---
+ID=44
+Q: Which of the following is the most likely outcome if a large bank fails an internal PCI DSS compliance assessment?
+OPTIONS: A: Fines | B: Audit findings | C: Sanctions | D: Reputation damage
+CORRECT: B: Audit findings
+OLD_EXP: Audit findings is the correct answer. Audit findings ensures organizational compliance with regulatory requirements and ...
+---
+ID=46
+Q: A company’s legal department drafted sensitive documents in a SaaS application and wants to ensure the documents cannot be accessed by individuals in high-risk countries. Which of the following is the most effective way to limit this access?
+OPTIONS: A: Data masking | B: Encryption | C: Geolocation policy | D: Data sovereignty regulation
+CORRECT: C: Geolocation policy
+OLD_EXP: Geolocation policy is the correct answer. Geolocation policy ensures organizational compliance with regulatory requireme...
+---
+ID=48
+Q: While troubleshooting a firewall configuration, a technician determines that a “deny any” policy should be added to the bottom of the ACL. The technician updates the policy, but the new policy causes several company servers to become unreachable. Which of the following actions would prevent this issue?
+OPTIONS: A: Documenting the new policy in a change request and submitting the request to change management | B: Testing the policy in a non-production environment before enabling the policy in the production network | C: Disabling any intrusion prevention signatures on the 'deny any* policy prior to enabling the new policy | D: Including an 'allow any1 policy above the 'deny any* policy
+CORRECT: B: Testing the policy in a non-production environment before enabling the policy in the production network
+OLD_EXP: Testing the policy in a non-production environment before enabling the policy in the production network is the correct a...
+---
+ID=49
+Q: An organization is building a new backup data center with cost-benefit as the primary requirement and RTO and RPO values around two days. Which of the following types of sites is the best for this scenario?
+OPTIONS: A: Real-time recovery | B: Hot | C: Cold | D: Warm
+CORRECT: D: Warm
+OLD_EXP: Warm is the correct answer. Warm directly addresses the security requirement described in the question and provides the ...
+---
+ID=50
+Q: A company requires hard drives to be securely wiped before sending decommissioned systems to recycling. Which of the following best describes this policy?
+OPTIONS: A: Enumeration | B: Sanitization | C: Destruction | D: Inventory
+CORRECT: B: Sanitization
+OLD_EXP: Sanitization is the correct answer. Sanitization directly addresses the security requirement described in the question a...
+---
+ID=53
+Q: Which of the following would be the best way to block unknown programs from executing?
+OPTIONS: A: Access control list | B: Application allow list. | C: Host-based firewall | D: DLP solution
+CORRECT: B: Application allow list.
+OLD_EXP: Application allow list. is the correct answer. Application allow list. directly addresses the security requirement descr...
+---
+ID=54
+Q: A company hired a consultant to perform an offensive security assessment covering penetration testing and social engineering. Which of the following teams will conduct this assessment activity?
+OPTIONS: A: White | B: Purple | C: Blue | D: Red
+CORRECT: D: Red
+OLD_EXP: Red is the correct answer. Red directly addresses the security requirement described in the question and provides the mo...
+---
+ID=56
+Q: Which of the following can be used to identify potential attacker activities without affecting production servers?
+OPTIONS: A: Honey pot | B: Video surveillance | C: Zero Trust | D: Geofencing
+CORRECT: A: Honey pot
+OLD_EXP: Honey pot is the correct answer. Honey pot directly addresses the security requirement described in the question and pro...
+---
+ID=57
+Q: During an investigation, an incident response team attempts to understand the source of an incident. Which of the following incident response activities describes this process?
+OPTIONS: A: Analysis | B: Lessons learned | C: Detection | D: Containment
+CORRECT: A: Analysis
+OLD_EXP: Analysis is the correct answer. Analysis directly addresses the security requirement described in the question and provi...
+---
+ID=58
+Q: A security practitioner completes a vulnerability assessment on a company’s network and finds several vulnerabilities, which the operations team remediates. Which of the following should be done next?
+OPTIONS: A: Conduct an audit. | B: Initiate a penetration test. | C: Rescan the network. | D: Submit a report.
+CORRECT: C: Rescan the network.
+OLD_EXP: Rescan the network. is the correct answer. Rescan the network. directly addresses the security requirement described in ...
+---
+ID=61
+Q: Which of the following is the best way to consistently determine on a daily basis whether security settings on servers have been modified?
+OPTIONS: A: Automation | B: Compliance checklist | C: Attestation | D: Manual audit
+CORRECT: A: Automation
+OLD_EXP: Automation is the correct answer. Automation directly addresses the security requirement described in the question and p...
+---
+ID=63
+Q: An organization recently updated its security policy to include the following statement: Regular expressions are included in source code to remove special characters such as $, |, ;. &, `, and ? from variables set by forms in a web application. Which of the following best explains the security technique the organization adopted by making this addition to the policy?
+OPTIONS: A: Identify embedded keys | B: Code debugging | C: Input validation | D: Static code analysis
+CORRECT: C: Input validation
+OLD_EXP: Input validation is the correct answer. Input validation directly addresses the security requirement described in the qu...
+---
+ID=64
+Q: A security analyst and the management team are reviewing the organizational performance of a recent phishing campaign. The user click-through rate exceeded the acceptable risk threshold, and the management team wants to reduce the impact when a user clicks on a link in a phishing message. Which of the following should the analyst do?
+OPTIONS: A: Place posters around the office to raise awareness of common phishing activities. | B: Implement email security filters to prevent phishing emails from being delivered | C: Update the EDR policies to block automatic execution of downloaded programs. | D: Create additional training for users to recognize the signs of phishing attempts.
+CORRECT: C: Update the EDR policies to block automatic execution of downloaded programs.
+OLD_EXP: Update the EDR policies to block automatic execution of downloaded programs. is the correct answer. Update the EDR polic...
+---
+ID=66
+Q: The management team notices that new accounts that are set up manually do not always have correct access or permissions. Which of the following automation techniques should a systems administrator use to streamline account creation?
+OPTIONS: A: Guard rail script | B: Ticketing workflow | C: Escalation script | D: User provisioning script
+CORRECT: D: User provisioning script
+OLD_EXP: User provisioning script is the correct answer. User provisioning script directly addresses the security requirement des...
+---
+ID=68
+Q: A security operations center determines that the malicious activity detected on a server is normal. Which of the following activities describes the act of ignoring detected activity in the future?
+OPTIONS: A: Tuning | B: Aggregating | C: Quarantining | D: Archiving
+CORRECT: A: Tuning
+OLD_EXP: Tuning is the correct answer. Tuning directly addresses the security requirement described in the question and provides ...
+---
+ID=70
+Q: A company is concerned about weather events causing damage to the server room and downtime. Which of the following should the company consider?
+OPTIONS: A: Clustering servers | B: Geographic dispersion | C: Load balancers | D: Off-site backups
+CORRECT: B: Geographic dispersion
+OLD_EXP: Geographic dispersion is the correct answer. Geographic dispersion directly addresses the security requirement described...
+---
+ID=72
+Q: A company decided to reduce the cost of its annual cyber insurance policy by removing the coverage for ransomware attacks. Which of the following analysis elements did the company most likely use in making this decision?
+OPTIONS: A: IMTTR | B: RTO | C: ARO | D: MTBF
+CORRECT: C: ARO
+OLD_EXP: ARO is the correct answer. ARO directly addresses the security requirement described in the question and provides the mo...
+---
+ID=73
+Q: Which of the following is the most likely to be included as an element of communication in a security awareness program?
+OPTIONS: A: Reporting phishing attempts or other suspicious activities | B: Detecting insider threats using anomalous behavior recognition | C: Verifying information when modifying wire transfer data | D: Performing social engineering as part of third-party penetration testing
+CORRECT: A: Reporting phishing attempts or other suspicious activities
+OLD_EXP: Reporting phishing attempts or other suspicious activities is the correct answer. Reporting phishing attempts or other s...
+---
+ID=83
+Q: Which of the following must be considered when designing a high-availability network? (Select two).
+OPTIONS: A: Ease of recovery | B: Ability to patch | C: Physical isolation | D: Responsiveness | E: Attack surface | F: Extensible authentication
+CORRECT: A: Ease of recovery, D: Responsiveness
+OLD_EXP: Ease of recovery and Responsiveness are the correct answers. Ease of recovery ensures business continuity by providing t...
+---
+ID=84
+Q: Which of the following methods to secure credit card data is best to use when a requirement is to see only the last four numbers on a credit card?
+OPTIONS: A: Encryption | B: Hashing | C: Masking | D: Tokenization
+CORRECT: C: Masking
+OLD_EXP: Masking is the correct answer. Masking directly addresses the security requirement described in the question and provide...
+---
+ID=87
+Q: An organization wants a third-party vendor to do a penetration test that targets a specific device. The organization has provided basic information about the device. Which of the following best describes this kind of penetration test?
+OPTIONS: A: Partially known environment | B: Unknown environment | C: Integrated | D: Known environment
+CORRECT: A: Partially known environment
+OLD_EXP: Partially known environment is the correct answer. Partially known environment directly addresses the security requireme...
+---
+ID=91
+Q: An enterprise is trying to limit outbound DNS traffic originating from its internal network. Outbound DNS requests will only be allowed from one device with the IP address 10.50.10.25. Which of the following firewall ACLs will accomplish this goal?
+OPTIONS: A: Access list outbound permit 0.0.0.0/0 0.0.0.0/0 port 53 Access list outbound deny 10.50.10.25/32 0.0.0.0/0 port 53 | B: Access list outbound permit 0.0.0.0/0 10.50.10.25/32 port 53 Access list outbound deny 0.0.0.0/0 0.0.0.0/0 port 53 | C: Access list outbound permit 0.0.0.0/0 0.0.0.0/0 port 53 Access list outbound deny 0.0.0.0/0 10.50.10.25/32 port 53 | D: Access list outbound permit 10.50.10.25/32 0.0.0.0/0 port 53 Access list outbound deny 0.0.0.0/0 0.0.0.0/0 port 53
+CORRECT: D: Access list outbound permit 10.50.10.25/32 0.0.0.0/0 port 53 Access list outbound deny 0.0.0.0/0 0.0.0.0/0 port 53
+OLD_EXP: Access list outbound permit 10.50.10.25/32 0.0.0.0/0 port 53 Access list outbound deny 0.0.0.0/0 0.0.0.0/0 port 53 is th...
+---
+ID=109
+Q: A Chief Information Security Officer wants to monitor the company's servers for SQLi attacks and allow for comprehensive investigations if an attack occurs. The company uses SSL decryption to allow traffic monitoring. Which of the following strategies would best accomplish this goal?
+OPTIONS: A: Logging all NetFlow traffic into a SIEM | B: Deploying network traffic sensors on the same subnet as the servers | C: Logging endpoint and OS-specific security logs | D: Enabling full packet capture for traffic entering and exiting the servers
+CORRECT: D: Enabling full packet capture for traffic entering and exiting the servers
+OLD_EXP: Enabling full packet capture for traffic entering and exiting the servers is the correct answer. Enabling full packet ca...
+---
+ID=115
+Q: A Chief Information Security Officer (CISO) wants to explicitly raise awareness about the increase of ransomware-as-a-service in a report to the management team. Which of the following best describes the threat actor in the CISO's report?
+OPTIONS: A: Insider threat | B: Hacktivist | C: Nation-state | D: Organized crime
+CORRECT: D: Organized crime
+OLD_EXP: Organized crime is the correct answer. Organized crime directly addresses the security requirement described in the ques...
+---
+ID=116
+Q: A small business uses kiosks on the sales floor to display product information for customers. A security team discovers the kiosks use end-of-life operating systems. Which of the following is the security team most likely to document as a security implication of the current architecture?
+OPTIONS: A: Patch availability | B: Product software compatibility | C: Ease of recovery | D: Cost of replacement
+CORRECT: A: Patch availability
+OLD_EXP: Patch availability is the correct answer. Patch availability addresses known vulnerabilities by applying security fixes ...
+---
+ID=133
+Q: Which of the following security concepts is the best reason for permissions on a human resources fileshare to follow the principle of least privilege?
+OPTIONS: A: Integrity | B: Availability | C: Confidentiality | D: Non-repudiation
+CORRECT: C: Confidentiality
+OLD_EXP: Confidentiality is the correct answer. Confidentiality directly addresses the security requirement described in the ques...
+---
+ID=134
+Q: Security controls in a data center are being reviewed to ensure data is properly protected and that human life considerations are included. Which of the following best describes how the controls should be set up?
+OPTIONS: A: Remote access points should fail closed. | B: Logging controls should fail open. | C: Safety controls should fail open. | D: Logical security controls should fail closed.
+CORRECT: C: Safety controls should fail open.
+OLD_EXP: Safety controls should fail open. is the correct answer. Safety controls should fail open. directly addresses the securi...
+---
+ID=140
+Q: One of a company's vendors sent an analyst a security bulletin that recommends a BIOS update. Which of the following vulnerability types is being addressed by the patch?
+OPTIONS: A: Virtualization | B: Firmware | C: Application | D: Operating system
+CORRECT: B: Firmware
+OLD_EXP: Firmware is the correct answer. Firmware directly addresses the security requirement described in the question and provi...
+---
+ID=141
+Q: A security analyst locates a potentially malicious video file on a server and needs to identify both the creation date and the file's creator. Which of the following actions would most likely give the security analyst the information required?
+OPTIONS: A: Obtain the file's SHA-256 hash. | B: Use hexdump on the file's contents. | C: Check endpoint logs. | D: Query the file's metadata.
+CORRECT: D: Query the file's metadata.
+OLD_EXP: Query the file's metadata. is the correct answer. Query the file's metadata. directly addresses the security requirement...
+---
+ID=142
+Q: After a recent vulnerability scan, a security engineer needs to harden the routers within the corporate network. Which of the following is the most appropriate to disable?
+OPTIONS: A: Console access | B: Routing protocols | C: VLANs | D: Web-based administration
+CORRECT: D: Web-based administration
+OLD_EXP: Web-based administration is the correct answer. Web-based administration directly addresses the security requirement des...
+---
+ID=152
+Q: A business received a small grant to migrate its infrastructure to an off-premises solution. Which of the following should be considered first?
+OPTIONS: A: Security of cloud providers | B: Cost of implementation | C: Ability of engineers | D: Security of architecture
+CORRECT: D: Security of architecture
+OLD_EXP: Security of architecture is the correct answer. Security of architecture directly addresses the security requirement des...
+---
+ID=153
+Q: A company is planning a disaster recovery site and needs to ensure that a single natural disaster would not result in the complete loss of regulated backup dat a. Which of the following should the company consider?
+OPTIONS: A: Geographic dispersion | B: Platform diversity | C: Hot site | D: Load balancing
+CORRECT: A: Geographic dispersion
+OLD_EXP: Geographic dispersion is the correct answer. Geographic dispersion directly addresses the security requirement described...
+---
+ID=154
+Q: A security analyst receives alerts about an internal system sending a large amount of unusual DNS queries to systems on the internet over short periods of time during non-business hours. Which of the following is most likely occurring?
+OPTIONS: A: A worm is propagating across the network. | B: Data is being exfiltrated. | C: A logic bomb is deleting data. | D: Ransomware is encrypting files.
+CORRECT: B: Data is being exfiltrated.
+OLD_EXP: Data is being exfiltrated. is the correct answer. Data is being exfiltrated. directly addresses the security requirement...
+---
+ID=156
+Q: Which of the following would help ensure a security analyst is able to accurately measure the overall risk to an organization when a new vulnerability is disclosed?
+OPTIONS: A: A full inventory of all hardware and software | B: Documentation of system classifications | C: A list of system owners and their departments | D: Third-party risk assessment documentation
+CORRECT: A: A full inventory of all hardware and software
+OLD_EXP: A full inventory of all hardware and software is the correct answer. A full inventory of all hardware and software direc...
+---
+ID=158
+Q: Visitors to a secured facility are required to check in with a photo ID and enter the facility through an access control vestibule Which of the following but describes this form of security control?
+OPTIONS: A: Physical | B: Managerial | C: Technical | D: Operational
+CORRECT: A: Physical
+OLD_EXP: Physical is the correct answer. Physical directly addresses the security requirement described in the question and provi...
+---
+ID=160
+Q: Which of the following describes the maximum allowance of accepted risk?
+OPTIONS: A: Risk indicator | B: Risk level | C: Risk score | D: Risk threshold
+CORRECT: D: Risk threshold
+OLD_EXP: Risk threshold is the correct answer. Risk threshold directly addresses the security requirement described in the questi...
+---
+ID=161
+Q: Which of the following incident response activities ensures evidence is properly handied?
+OPTIONS: A: E-discovery | B: Chain of custody | C: Legal hold | D: Preservation
+CORRECT: B: Chain of custody
+OLD_EXP: Chain of custody is the correct answer. Chain of custody directly addresses the security requirement described in the qu...
+---
+ID=162
+Q: Which of the following risk management strategies should an enterprise adopt first if a legacy application is critical to business operations and there are preventative controls that are not yet implemented?
+OPTIONS: A: Mitigate | B: Accept | C: Transfer | D: Avoid
+CORRECT: A: Mitigate
+OLD_EXP: Mitigate is the correct answer. Mitigate directly addresses the security requirement described in the question and provi...
+---
+ID=165
+Q: The local administrator account for a company's VPN appliance was unexpectedly used to log in to the remote management interface. Which of the following would have most likely prevented this from happening'?
+OPTIONS: A: Using least privilege | B: Changing the default password | C: Assigning individual user IDs | D: Reviewing logs more frequently
+CORRECT: B: Changing the default password
+OLD_EXP: Changing the default password is the correct answer. Changing the default password directly addresses the security requi...
+---
+ID=173
+Q: Which of the following best describe a penetration test that resembles an actual external attach?
+OPTIONS: A: Known environment | B: Partially known environment | C: Bug bounty | D: Unknown environment
+CORRECT: D: Unknown environment
+OLD_EXP: Unknown environment is the correct answer. Unknown environment directly addresses the security requirement described in ...
+---
+ID=178
+Q: Which of the following best represents an application that does not have an on-premises requirement and is accessible from anywhere?
+OPTIONS: A: Pass | B: Hybrid cloud | C: Private cloud | D: IaaS | E: SaaS
+CORRECT: E: SaaS
+OLD_EXP: SaaS is the correct answer. SaaS provides cloud security capabilities that protect data and applications in cloud enviro...
+---
+ID=186
+Q: A business uses Wi-Fi with content filtering enabled. An employee noticed a coworker accessed a blocked sue from a work computer and reported the issue. While Investigating the issue, a security administrator found another device providing internet access to certain employees. Which of the following best describes the security risk?
+OPTIONS: A: The host-based security agent Is not running on all computers. | B: A rogue access point Is allowing users to bypass controls. | C: Employees who have certain credentials are using a hidden SSID. | D: A valid access point is being jammed to limit availability.
+CORRECT: B: A rogue access point Is allowing users to bypass controls.
+OLD_EXP: A rogue access point Is allowing users to bypass controls. is the correct answer. A rogue access point Is allowing users...
+---
+ID=188
+Q: Two companies are in the process of merging. The companies need to decide how to standardize their information security programs. Which of the following would best align the security programs?
+OPTIONS: A: Shared deployment of CIS baselines | B: Joint cybersecurity best practices | C: Both companies following the same CSF | D: Assessment of controls in a vulnerability report
+CORRECT: C: Both companies following the same CSF
+OLD_EXP: Both companies following the same CSF is the correct answer. Both companies following the same CSF directly addresses th...
+---
+ID=189
+Q: Which of the following is best used to detect fraud by assigning employees to different roles?
+OPTIONS: A: Least privilege | B: Mandatory vacation | C: Separation of duties | D: Job rotation
+CORRECT: C: Separation of duties
+OLD_EXP: Separation of duties is the correct answer. Separation of duties directly addresses the security requirement described i...
+---
+ID=195
+Q: Sine© a recent upgrade (o a WLAN infrastructure, several mobile users have been unable to access the internet from the lobby. The networking team performs a heat map survey of the building and finds several WAPs in the are a. The WAPs are using similar frequencies with high power settings. Which of the following installation considerations should the security team evaluate next?
+OPTIONS: A: Channel overlap | B: Encryption type | C: New WLAN deployment | D: WAP placement
+CORRECT: A: Channel overlap
+OLD_EXP: Channel overlap is the correct answer. Channel overlap directly addresses the security requirement described in the ques...
+---
+ID=201
+Q: Which of the following is the most effective way to protect an application server running software that is no longer supported from network threats?
+OPTIONS: A: Air gap | B: Barricade | C: Port security | D: Screen subnet
+CORRECT: A: Air gap
+OLD_EXP: Air gap is the correct answer. Air gap directly addresses the security requirement described in the question and provide...
+---
+ID=214
+Q: A cybersecurity incident response team at a large company receives notification that malware is present on several corporate desktops No known Indicators of compromise have been found on the network. Which of the following should the team do first to secure the environment?
+OPTIONS: A: Contain the Impacted hosts | B: Add the malware to the application blocklist. | C: Segment the core database server. | D: Implement firewall rules to block outbound beaconing
+CORRECT: A: Contain the Impacted hosts
+OLD_EXP: Contain the Impacted hosts is the correct answer. Contain the Impacted hosts directly addresses the security requirement...
+---
+ID=217
+Q: In which of the following scenarios is tokenization the best privacy technique 10 use?
+OPTIONS: A: Providing pseudo-anonymization tor social media user accounts | B: Serving as a second factor for authentication requests | C: Enabling established customers to safely store credit card Information | D: Masking personal information inside databases by segmenting data
+CORRECT: C: Enabling established customers to safely store credit card Information
+OLD_EXP: Enabling established customers to safely store credit card Information is the correct answer. Enabling established custo...
+---
+ID=222
+Q: The security operations center is researching an event concerning a suspicious IP address A security analyst looks at the following event logs and discovers that a significant portion of the user accounts have experienced faded log-In attempts when authenticating from the same IP address: 184.168.131.241 - user A - failed authentication 184.168.131.241 - user A - failed authentication 184.168.131.241 - user B - failed authentication 184.168.131.241 - user B - failed authentication 184.168.131.241 - user C - failed authentication 184.168.131.241 - user C - failed authentication Which of the following most likely describes attack that took place?
+OPTIONS: A: Spraying | B: Brute-force | C: Dictionary | D: Rainbow table
+CORRECT: A: Spraying
+OLD_EXP: Spraying is the correct answer. Spraying directly addresses the security requirement described in the question and provi...
+---
+ID=227
+Q: Which of the following best describe why a process would require a two-person integrity security control?
+OPTIONS: A: To Increase the chance that the activity will be completed in half of the time the process would take only one user to complete | B: To permit two users from another department to observe the activity that is being performed by an authorized user | C: To reduce the risk that the procedures are performed incorrectly or by an unauthorized user | D: To allow one person to perform the activity while being recorded on the CCTV camera
+CORRECT: C: To reduce the risk that the procedures are performed incorrectly or by an unauthorized user
+OLD_EXP: To reduce the risk that the procedures are performed incorrectly or by an unauthorized user is the correct answer. To re...
+---
+ID=230
+Q: An organization has too many variations of a single operating system and needs to standardize the arrangement prior to pushing the system image to users. Which of the following should the organization implement first?
+OPTIONS: A: Standard naming convention | B: Mashing | C: Network diagrams | D: Baseline configuration
+CORRECT: D: Baseline configuration
+OLD_EXP: Baseline configuration is the correct answer. Baseline configuration directly addresses the security requirement describ...
+---
+ID=233
+Q: A company implemented an MDM policy 10 mitigate risks after repealed instances of employees losing company-provided mobile phones. In several cases. The lost phones were used maliciously to perform social engineering attacks against other employees. Which of the following MDM features should be configured to best address this issue? (Select two).
+OPTIONS: A: Screen locks | B: Remote wipe | C: Full device encryption | D: Push notifications | E: Application management | F: Geolocation
+CORRECT: B: Remote wipe, A: Screen locks
+OLD_EXP: Screen locks and Remote wipe are the correct answers. Screen locks directly addresses the security requirement described...
+---
+ID=241
+Q: An IT manager is putting together a documented plan describing how the organization will keep operating in the event of a global incident. Which of the following plans is the IT manager creating?
+OPTIONS: A: Business continuity | B: Physical security | C: Change management | D: Disaster recovery
+CORRECT: A: Business continuity
+OLD_EXP: Business continuity is the correct answer. Business continuity directly addresses the security requirement described in ...
+---
+ID=242
+Q: Which of the following topics would most likely be included within an organization's SDLC?
+OPTIONS: A: Service-level agreements | B: Information security policy | C: Penetration testing methodology | D: Branch protection requirements
+CORRECT: B: Information security policy
+OLD_EXP: Information security policy is the correct answer. Information security policy ensures organizational compliance with re...
+---
+ID=244
+Q: Which of the following describes an executive team that is meeting in a board room and testing the company's incident response plan?
+OPTIONS: A: Continuity of operations | B: Capacity planning | C: Tabletop exercise | D: Parallel processing
+CORRECT: C: Tabletop exercise
+OLD_EXP: Tabletop exercise is the correct answer. Tabletop exercise directly addresses the security requirement described in the ...
+---
+ID=245
+Q: Which of the following methods would most likely be used to identify legacy systems?
+OPTIONS: A: Bug bounty program | B: Vulnerability scan | C: Package monitoring | D: Dynamic analysis
+CORRECT: B: Vulnerability scan
+OLD_EXP: Vulnerability scan is the correct answer. Vulnerability scan addresses known vulnerabilities by applying security fixes ...
+---
+ID=247
+Q: Client files can only be accessed by employees who need to know the information and have specified roles in the company. Which of the following best describes this security concept?
+OPTIONS: A: Availability | B: Confidentiality | C: Integrity | D: Non-repudiation
+CORRECT: B: Confidentiality
+OLD_EXP: Confidentiality is the correct answer. Confidentiality directly addresses the security requirement described in the ques...
+---
+ID=248
+Q: A user would like to install software and features that are not available with a smartphone's default software. Which of the following would allow the user to install unauthorized software and enable new features?
+OPTIONS: A: SOU | B: Cross-site scripting | C: Jailbreaking | D: Side loading
+CORRECT: C: Jailbreaking
+OLD_EXP: Jailbreaking is the correct answer. Jailbreaking directly addresses the security requirement described in the question a...
+---
+ID=249
+Q: A recent penetration test identified that an attacker could flood the MAC address table of network switches. Which of the following would best mitigate this type of attack?
+OPTIONS: A: Load balancer | B: Port security | C: IPS | D: NGFW
+CORRECT: B: Port security
+OLD_EXP: Port security is the correct answer. Port security directly addresses the security requirement described in the question...
+---
+ID=251
+Q: Which of the following control types is AUP an example of?
+OPTIONS: A: Physical | B: Managerial | C: Technical | D: Operational
+CORRECT: B: Managerial
+OLD_EXP: Managerial is the correct answer. Managerial directly addresses the security requirement described in the question and p...
+---
+ID=255
+Q: A visitor plugs a laptop into a network jack in the lobby and is able to connect to the company's network. Which of the following should be configured on the existing network infrastructure to best prevent this activity?
+OPTIONS: A: Port security | B: Web application firewall | C: Transport layer security | D: Virtual private network
+CORRECT: A: Port security
+OLD_EXP: Port security is the correct answer. Port security directly addresses the security requirement described in the question...
+---
+ID=257
+Q: An organization experiences a cybersecurity incident involving a command-and-control server. Which of the following logs should be analyzed to identify the impacted host? (Select two).
+OPTIONS: A: Application | B: Authentication | C: DHCP | D: Network | E: Firewall | F: Database
+CORRECT: C: DHCP, E: Firewall
+OLD_EXP: DHCP and Firewall are the correct answers. DHCP directly addresses the security requirement described in the question an...
+---
+ID=263
+Q: A business needs a recovery site but does not require immediate failover. The business also wants to reduce the workload required to recover from an outage. Which of the following recovery sites is the best option?
+OPTIONS: A: Hot | B: Cold | C: Warm | D: Geographically dispersed
+CORRECT: C: Warm
+OLD_EXP: Warm is the correct answer. Warm directly addresses the security requirement described in the question and provides the ...
+---
+ID=267
+Q: A legacy device is being decommissioned and is no longer receiving updates or patches. Which of the following describes this scenario?
+OPTIONS: A: End of business | B: End of testing | C: End of support | D: End of life
+CORRECT: D: End of life
+OLD_EXP: End of life is the correct answer. End of life directly addresses the security requirement described in the question and...
+---
+ID=269
+Q: Which of the following alert types is the most likely to be ignored over time?
+OPTIONS: A: True positive | B: True negative | C: False positive | D: False negative
+CORRECT: C: False positive
+OLD_EXP: False positive is the correct answer. False positive directly addresses the security requirement described in the questi...
+---
+ID=270
+Q: The Chief Information Security Officer (CISO) at a large company would like to gain an understanding of how the company's security policies compare to the requirements imposed by external regulators. Which of the following should the CISO use?
+OPTIONS: A: Penetration test | B: Internal audit | C: Attestation | D: External examination
+CORRECT: D: External examination
+OLD_EXP: External examination is the correct answer. External examination directly addresses the security requirement described i...
+---
+ID=272
+Q: An organization is adopting cloud services at a rapid pace and now has multiple SaaS applications in use. Each application has a separate log-in. so the security team wants to reduce the number of credentials each employee must maintain. Which of the following is the first step the security team should take?
+OPTIONS: A: Enable SAML | B: Create OAuth tokens. | C: Use password vaulting. | D: Select an IdP
+CORRECT: D: Select an IdP
+OLD_EXP: Select an IdP is the correct answer. Select an IdP directly addresses the security requirement described in the question...
+---
+ID=273
+Q: Which of the following would best explain why a security analyst is running daily vulnerability scans on all corporate endpoints?
+OPTIONS: A: To track the status of patching installations | B: To find shadow IT cloud deployments | C: To continuously the monitor hardware inventory | D: To hunt for active attackers in the network
+CORRECT: A: To track the status of patching installations
+OLD_EXP: To track the status of patching installations is the correct answer. To track the status of patching installations addre...
+---
+ID=274
+Q: Which of the following threat vectors is most commonly utilized by insider threat actors attempting data exfiltration?
+OPTIONS: A: Unidentified removable devices | B: Default network device credentials | C: Spear phishing emails | D: Impersonation of business units through typosquatting
+CORRECT: A: Unidentified removable devices
+OLD_EXP: Unidentified removable devices is the correct answer. Unidentified removable devices directly addresses the security req...
+---
+ID=275
+Q: A new employee logs in to the email system for the first time and notices a message from human resources about onboarding. The employee hovers over a few of the links within the email and discovers that the links do not correspond to links associated with the company. Which of the following attack vectors is most likely being used?
+OPTIONS: A: Business email | B: Social engineering | C: Unsecured network | D: Default credentials
+CORRECT: B: Social engineering
+OLD_EXP: Social engineering is the correct answer. Social engineering directly addresses the security requirement described in th...
+---
+ID=276
+Q: An IT manager is increasing the security capabilities of an organization after a data classification initiative determined that sensitive data could be exfiltrated from the environment. Which of the following solutions would mitigate the risk?
+OPTIONS: A: XDR | B: SPF | C: DLP | D: DMARC
+CORRECT: C: DLP
+OLD_EXP: DLP is the correct answer. DLP directly addresses the security requirement described in the question and provides the mo...
+---
+ID=277
+Q: An important patch for a critical application has just been released, and a systems administrator is identifying all of the systems requiring the patch. Which of the following must be maintained in order to ensure that all systems requiring the patch are updated?
+OPTIONS: A: Asset inventory | B: Network enumeration | C: Data certification | D: Procurement process
+CORRECT: A: Asset inventory
+OLD_EXP: Asset inventory is the correct answer. Asset inventory directly addresses the security requirement described in the ques...
+---
+ID=284
+Q: Which of the following is the primary purpose of a service that tracks log-ins and time spent using the service?
+OPTIONS: A: Availability | B: Accounting | C: Authentication | D: Authorization
+CORRECT: B: Accounting
+OLD_EXP: Accounting is the correct answer. Accounting directly addresses the security requirement described in the question and p...
+---
+ID=294
+Q: Which of the following would be the best way to test resiliency in the event of a primary power failure?
+OPTIONS: A: Parallel processing | B: Tabletop exercise | C: Simulation testing | D: Production failover
+CORRECT: D: Production failover
+OLD_EXP: Production failover is the correct answer. Production failover directly addresses the security requirement described in ...
+---
+ID=299
+Q: Which of the following security concepts is accomplished when granting access after an individual has logged into a computer network?
+OPTIONS: A: Authorization | B: Identification | C: Non-repudiation | D: Authentication
+CORRECT: A: Authorization
+OLD_EXP: Authorization is the correct answer. Authorization directly addresses the security requirement described in the question...
+---
+ID=303
+Q: Which of the following should an organization focus on the most when making decisions about vulnerability prioritization?
+OPTIONS: A: Exposure factor | B: CVSS | C: CVE | D: Industry impact
+CORRECT: A: Exposure factor
+OLD_EXP: Exposure factor is the correct answer. Exposure factor directly addresses the security requirement described in the ques...
+---
+ID=305
+Q: Which of the following most accurately describes the order in which a security engineer should implement secure baselines?
+OPTIONS: A: Deploy, maintain, establish | B: Establish, maintain, deploy | C: Establish, deploy, maintain | D: Deploy, establish, maintain
+CORRECT: C: Establish, deploy, maintain
+OLD_EXP: Establish, deploy, maintain is the correct answer. Establish, deploy, maintain directly addresses the security requireme...
+---
+ID=334
+Q: An organization is developing a security program that conveys the responsibilities associated with the general operation of systems and software within the organization. Which of the following documents would most likely communicate these expectations?
+OPTIONS: A: Business continuity plan | B: Change management procedure | C: Acceptable use policy | D: Software development life cycle policy
+CORRECT: C: Acceptable use policy
+OLD_EXP: Acceptable use policy is the correct answer. Acceptable use policy ensures organizational compliance with regulatory req...
+---
+ID=337
+Q: A company is changing its mobile device policy. The company has the following requirements: Company-owned devices Ability to harden the devices Reduced security risk Compatibility with company resources Which of the following would best meet these requirements?
+OPTIONS: A: BYOD | B: CYOD | C: COPE | D: COBO
+CORRECT: D: COBO
+OLD_EXP: COBO is the correct answer. COBO directly addresses the security requirement described in the question and provides the ...
+---
+ID=342
+Q: Which of the following steps in the risk management process involves establishing the scope and potential risks involved with a project?
+OPTIONS: A: Risk mitigation | B: Risk identification | C: Risk treatment | D: Risk monitoring and review
+CORRECT: B: Risk identification
+OLD_EXP: Risk identification is the correct answer. Risk identification directly addresses the security requirement described in ...
+---
+ID=343
+Q: A security analyst needs to improve the company’s authentication policy following a password audit. Which of the following should be included in the policy? (Select two).
+OPTIONS: A: Length | B: Complexity | C: Least privilege | D: Something you have | E: Security keys | F: Biometrics
+CORRECT: A: Length, B: Complexity
+OLD_EXP: Length and Complexity are the correct answers. Length directly addresses the security requirement described in the quest...
+---
+ID=345
+Q: Which of the following activities should be performed first to compile a list of vulnerabilities in an environment?
+OPTIONS: A: Automated scanning | B: Penetration testing | C: Threat hunting | D: Log aggregation | E: Adversarial emulation
+CORRECT: A: Automated scanning
+OLD_EXP: Automated scanning is the correct answer. Automated scanning directly addresses the security requirement described in th...
+---
+ID=346
+Q: A company with a high-availability website is looking to harden its controls at any cost. The company wants to ensure that the site is secure by finding any possible issues. Which of the following would most likely achieve this goal?
+OPTIONS: A: Permission restrictions | B: Bug bounty program | C: Vulnerability scan | D: Reconnaissance
+CORRECT: B: Bug bounty program
+OLD_EXP: Bug bounty program is the correct answer. Bug bounty program directly addresses the security requirement described in th...
+---
+ID=347
+Q: The internal audit team determines a software application is no longer in scope for external reporting requirements. Which of the following will confirm management’s perspective that the application is no longer applicable?
+OPTIONS: A: Data inventory and retention | B: Right to be forgotten | C: Due care and due diligence | D: Acknowledgement and attestation
+CORRECT: D: Acknowledgement and attestation
+OLD_EXP: Acknowledgement and attestation is the correct answer. Acknowledgement and attestation directly addresses the security r...
+---
+ID=348
+Q: Which of the following phases of the incident response process attempts to minimize disruption?
+OPTIONS: A: Recovery | B: Containment | C: Preparation | D: Analysis
+CORRECT: B: Containment
+OLD_EXP: Containment is the correct answer. Containment directly addresses the security requirement described in the question and...
+---
+ID=349
+Q: The physical security team at a company receives reports that employees are not displaying their badges. The team also observes employees tailgating at controlled entrances. Which of the following topics will the security team most likely emphasize in upcoming security training?
+OPTIONS: A: Social engineering | B: Situational awareness | C: Phishing | D: Acceptable use policy
+CORRECT: B: Situational awareness
+OLD_EXP: Situational awareness is the correct answer. Situational awareness addresses the human element of security by educating ...
+---
+ID=350
+Q: Which of the following is a benefit of an RTO when conducting a business impact analysis?
+OPTIONS: A: It determines the likelihood of an incident and its cost. | B: It determines the roles and responsibilities for incident responders. | C: It determines the state that systems should be restored to following an incident. | D: It determines how long an organization can tolerate downtime after an incident.
+CORRECT: D: It determines how long an organization can tolerate downtime after an incident.
+OLD_EXP: It determines how long an organization can tolerate downtime after an incident. is the correct answer. It determines how...
+---
+ID=353
+Q: During a SQL update of a database, a temporary field used as part of the update sequence was modified by an attacker before the update completed in order to allow access to the system. Which of the following best describes this type of vulnerability?
+OPTIONS: A: Race condition | B: Memory injection | C: Malicious update | D: Side loading
+CORRECT: A: Race condition
+OLD_EXP: Race condition is the correct answer. Race condition directly addresses the security requirement described in the questi...
+---
+ID=354
+Q: An unexpected and out-of-character email message from a Chief Executive Officer’s corporate account asked an employee to provide financial information and to change the recipient's contact number. Which of the following attack vectors is most likely being used?
+OPTIONS: A: Business email compromise | B: Phishing | C: Brand impersonation | D: Pretexting
+CORRECT: A: Business email compromise
+OLD_EXP: Business email compromise is the correct answer. Business email compromise directly addresses the security requirement d...
+---
+ID=355
+Q: An organization is evaluating new regulatory requirements associated with the implementation of corrective controls on a group of interconnected financial systems. Which of the following is the most likely reason for the new requirement?
+OPTIONS: A: To defend against insider threats altering banking details | B: To ensure that errors are not passed to other systems | C: To allow for business insurance to be purchased | D: To prevent unauthorized changes to financial data
+CORRECT: B: To ensure that errors are not passed to other systems
+OLD_EXP: To ensure that errors are not passed to other systems is the correct answer. To ensure that errors are not passed to oth...
+---
+ID=356
+Q: A security analyst is prioritizing vulnerability scan results using a risk-based approach. Which of the following is the most efficient resource for the analyst to use?
+OPTIONS: A: Business impact analysis | B: Common Vulnerability Scoring System | C: Risk register | D: Exposure factor
+CORRECT: B: Common Vulnerability Scoring System
+OLD_EXP: Common Vulnerability Scoring System is the correct answer. Common Vulnerability Scoring System directly addresses the se...
+---
+ID=357
+Q: Which of the following is an example of memory injection?
+OPTIONS: A: Two processes access the same variable, allowing one to cause a privilege escalation. | B: A process receives an unexpected amount of data, which causes malicious code to be executed. | C: Malicious code is copied to the allocated space of an already running process. | D: An executable is overwritten on the disk, and malicious code runs the next time it is executed.
+CORRECT: C: Malicious code is copied to the allocated space of an already running process.
+OLD_EXP: Malicious code is copied to the allocated space of an already running process. is the correct answer. Malicious code is ...
+---
+ID=362
+Q: Which of the following describes the category of data that is most impacted when it is lost?
+OPTIONS: A: Confidential | B: Public | C: Private | D: Critical
+CORRECT: D: Critical
+OLD_EXP: Critical is the correct answer. Critical directly addresses the security requirement described in the question and provi...
+---
+ID=365
+Q: An attacker submits a request containing unexpected characters in an attempt to gain unauthorized access to information within the underlying systems. Which of the following best describes this attack?
+OPTIONS: A: Side loading | B: Target of evaluation | C: Resource reuse | D: SQL injection
+CORRECT: D: SQL injection
+OLD_EXP: SQL injection is the correct answer. SQL injection directly addresses the security requirement described in the question...
+---
+ID=375
+Q: A company discovered its data was advertised for sale on the dark web. During the initial investigation, the company determined the data was proprietary data. Which of the following is the next step the company should take?
+OPTIONS: A: Identity the attacker sentry methods. | B: Report the breach to the local authorities. | C: Notify the applicable parties of the breach. | D: Implement vulnerability scanning of the company
+CORRECT: C: Notify the applicable parties of the breach.
+OLD_EXP: Notify the applicable parties of the breach. is the correct answer. Notify the applicable parties of the breach. directl...
+---
+ID=381
+Q: Which of the following should an internal auditor check for first when conducting an audit of the organization's risk management program?
+OPTIONS: A: Policies and procedures | B: Asset management | C: Vulnerability assessment | D: Business impact analysts
+CORRECT: A: Policies and procedures
+OLD_EXP: Policies and procedures is the correct answer. Policies and procedures directly addresses the security requirement descr...
+---
+ID=383
+Q: When trying to access an internal website, an employee reports that a prompt displays, stating that the site is insecure. Which of the following certificate types is the site most likely using?
+OPTIONS: A: Wildcard | B: Root of trust | C: Third-party | D: Self-signed
+CORRECT: D: Self-signed
+OLD_EXP: Self-signed is the correct answer. Self-signed directly addresses the security requirement described in the question and...
+---
+ID=385
+Q: The private key for a website was stolen, and a new certificate has been issued. Which of the following needs to be updated next?
+OPTIONS: A: SCEP | B: CRL | C: OCSP | D: CSR
+CORRECT: B: CRL
+OLD_EXP: CRL is the correct answer. CRL directly addresses the security requirement described in the question and provides the mo...
+---
+ID=395
+Q: Which of the following would be the best solution to deploy a low-cost standby site that includes hardware and internet access?
+OPTIONS: A: Recovery site | B: Cold site | C: Hot site | D: Warm site
+CORRECT: B: Cold site
+OLD_EXP: Cold site is the correct answer. Cold site directly addresses the security requirement described in the question and pro...
+---
+ID=397
+Q: A Chief Information Security Officer would like to conduct frequent, detailed reviews of systems and procedures to track compliance objectives. Which of the following is the best method to achieve this objective?
+OPTIONS: A: Third-party attestation | B: Penetration testing | C: Internal auditing | D: Vulnerability scans
+CORRECT: C: Internal auditing
+OLD_EXP: Internal auditing is the correct answer. Internal auditing ensures organizational compliance with regulatory requirement...
+---
+ID=416
+Q: Which of the following cryptographic methods is preferred for securing communications with limited computing resources?
+OPTIONS: A: Hashing algorithm | B: Public key infrastructure | C: Symmetric encryption | D: Elliptic curve cryptography
+CORRECT: D: Elliptic curve cryptography
+OLD_EXP: Elliptic curve cryptography is the correct answer. Elliptic curve cryptography directly addresses the security requireme...
+---
+ID=419
+Q: An organization is looking to optimize its environment and reduce the number of patches necessary for operating systems. Which of the following will best help to achieve this objective?
+OPTIONS: A: Microservices | B: Virtualization | C: Real-time operating system | D: Containers
+CORRECT: D: Containers
+OLD_EXP: Containers is the correct answer. Containers directly addresses the security requirement described in the question and p...
+---
+ID=430
+Q: A malicious update was distributed to a common software platform and disabled services at many organizations. Which of the following best describes this type of vulnerability?
+OPTIONS: A: DDoS attack | B: Rogue employee | C: Insider threat | D: Supply chain
+CORRECT: D: Supply chain
+OLD_EXP: Supply chain is the correct answer. Supply chain directly addresses the security requirement described in the question a...
+---
+ID=434
+Q: Which of the following tasks is typically included in the BIA process?
+OPTIONS: A: Estimating the recovery time of systems | B: Identifying the communication strategy | C: Evaluating the risk management plan | D: Establishing the backup and recovery procedures | E: Developing the incident response plan
+CORRECT: A: Estimating the recovery time of systems
+OLD_EXP: Estimating the recovery time of systems is the correct answer. Estimating the recovery time of systems ensures business ...
+---
+ID=446
+Q: An employee emailed a new systems administrator a malicious web link and convinced the administrator to change the email server's password. The employee used this access to remove the mailboxes of key personnel. Which of the following security awareness concepts would help prevent this threat in the future?
+OPTIONS: A: Recognizing phishing | B: Providing situational awareness training | C: Using password management | D: Reviewing email policies
+CORRECT: A: Recognizing phishing
+OLD_EXP: Recognizing phishing is the correct answer. Recognizing phishing addresses the human element of security by educating us...
+---
+ID=458
+Q: A security analyst is reviewing logs and discovers the following: Which of the following should be used lo best mitigate this type of attack?
+OPTIONS: A: Input sanitization | B: Secure cookies | C: Static code analysis | D: Sandboxing
+CORRECT: A: Input sanitization
+OLD_EXP: Input sanitization is the correct answer. Input sanitization directly addresses the security requirement described in th...
+---
+ID=460
+Q: An organization is required to provide assurance that its controls are properly designed and operating effectively. Which of the following reports will best achieve the objective?
+OPTIONS: A: Red teaming | B: Penetration testing | C: Independent audit | D: Vulnerability assessment
+CORRECT: C: Independent audit
+OLD_EXP: Independent audit is the correct answer. Independent audit ensures organizational compliance with regulatory requirement...
+---
+ID=471
+Q: An accounting clerk sent money to an attacker's bank account after receiving fraudulent instructions over the phone to use a new account. Which of the following would most likely prevent this activity in the future?
+OPTIONS: A: Standardizing security incident reporting | B: Executing regular phishing campaigns | C: Implementing insider threat detection measures | D: Updating processes for sending wire transfers
+CORRECT: D: Updating processes for sending wire transfers
+OLD_EXP: Updating processes for sending wire transfers is the correct answer. Updating processes for sending wire transfers direc...
+---
+ID=476
+Q: During a recent log review, an analyst found evidence of successful injection attacks. Which of the following will best address this issue?
+OPTIONS: A: Authentication | B: Secure cookies | C: Static code analysis | D: Input validation
+CORRECT: D: Input validation
+OLD_EXP: Input validation is the correct answer. Input validation directly addresses the security requirement described in the qu...
+---
+ID=480
+Q: As part of new compliance audit requirements, multiple servers need to be segmented on different networks and should be reachable only from authorized internal systems. Which of the following would meet the requirements?
+OPTIONS: A: Configure firewall rules to block external access to Internal resources. | B: Set up a WAP to allow internal access from public networks. | C: Implement a new IPSec tunnel from internal resources. | D: Deploy an Internal Jump server to access resources.
+CORRECT: D: Deploy an Internal Jump server to access resources.
+OLD_EXP: Deploy an Internal Jump server to access resources. is the correct answer. Deploy an Internal Jump server to access reso...
+---
+ID=482
+Q: A Chief Information Security Officer (CISO) has developed information security policies that relate to the software development methodology. Which of the following would the CISO most likely include in the organization's documentation?
+OPTIONS: A: Peer review requirements | B: Multifactor authentication | C: Branch protection tests | D: Secrets management configurations
+CORRECT: A: Peer review requirements
+OLD_EXP: Peer review requirements is the correct answer. Peer review requirements directly addresses the security requirement des...
+---
+ID=503
+Q: A security analyst wants to automate a task that shares data between systems. Which of the following is the best option for the analyst to use?
+OPTIONS: A: SOAR | B: API | C: SFTP | D: RDP
+CORRECT: B: API
+OLD_EXP: API is the correct answer. API directly addresses the security requirement described in the question and provides the mo...
+---
+ID=506
+Q: A program manager wants to ensure contract employees can only use the company’s computers Monday through Friday from 9 a.m. to 5 p.m. Which of the following would best enforce this access control?
+OPTIONS: A: Creating a GPO for all contract employees and setting time-of-day log-in restrictions | B: Creating a discretionary access policy and setting rule-based access for contract employees | C: Implementing an OAuth server and then setting least privilege for contract employees | D: Implementing SAML with federation to the contract employees
+CORRECT: A: Creating a GPO for all contract employees and setting time-of-day log-in restrictions
+OLD_EXP: Creating a GPO for all contract employees and setting time-of-day log-in restrictions is the correct answer. Creating a ...
+---
+ID=516
+Q: While a school district is performing state testing, a security analyst notices all internet services are unavailable. The analyst discovers that ARP poisoning is occurring on the network and then terminates access for the host. Which of the following is most likely responsible for this malicious activity?
+OPTIONS: A: Unskilled attacker | B: Shadow IT | C: Credential stuffing | D: DMARC failure
+CORRECT: A: Unskilled attacker
+OLD_EXP: Unskilled attacker is the correct answer. Unskilled attacker directly addresses the security requirement described in th...
+---
+ID=522
+Q: An incident response specialist must stop a malicious attack from expanding to other parts of an organization. Which of the following should the incident response specialist perform first?
+OPTIONS: A: Eradication | B: Recovery | C: Containment | D: Simulation
+CORRECT: C: Containment
+OLD_EXP: Containment is the correct answer. Containment directly addresses the security requirement described in the question and...
+---
+ID=532
+Q: A business provides long-term cold storage services to banks that are required to follow regulator- imposed data retention guidelines. Banks that use these services require that data is disposed of in a specific manner at the conclusion of the regulatory threshold for data retention. Which of the following aspects of data management is the most important to the bank in the destruction of this data?
+OPTIONS: A: Encryption | B: Classification | C: Certification | D: Procurement
+CORRECT: B: Classification
+OLD_EXP: Classification is the correct answer. Classification directly addresses the security requirement described in the questi...
+---
+ID=537
+Q: A site reliability engineer is designing a recovery strategy that requires quick failover to an identical site if the primary facility goes down. Which of the following types of sites should the engineer consider?
+OPTIONS: A: Recovery site | B: Hot site | C: Cold site | D: Warm site
+CORRECT: B: Hot site
+OLD_EXP: Hot site is the correct answer. Hot site directly addresses the security requirement described in the question and provi...
+---
+ID=557
+Q: Which of the following is the best way to remove personal data from a social media account that is no longer being used?
+OPTIONS: A: Exercise the right to be forgotten | B: Uninstall the social media application | C: Perform a factory reset | D: Terminate the social media account
+CORRECT: A: Exercise the right to be forgotten
+OLD_EXP: Exercise the right to be forgotten is the correct answer. Exercise the right to be forgotten directly addresses the secu...
+---
+ID=564
+Q: Which of the following should be deployed on an externally facing web server in order to establish an encrypted connection?
+OPTIONS: A: Public key | B: Private Key | C: Asymmetric key | D: Symmetric key
+CORRECT: A: Public key
+OLD_EXP: Public key is the correct answer. Public key directly addresses the security requirement described in the question and p...
+---
+ID=568
+Q: Which of the following is the most likely benefit of conducting an internal audit?
+OPTIONS: A: Findings are reported to shareholders. | B: Reports are not formal and can be reassigned. | C: Control gaps are identified for remediation. | D: The need for external audits is eliminated.
+CORRECT: C: Control gaps are identified for remediation.
+OLD_EXP: Control gaps are identified for remediation. is the correct answer. Control gaps are identified for remediation. directl...
+---
+ID=569
+Q: Which of the following is the act of proving to a customer that software developers are trained on secure coding?
+OPTIONS: A: Assurance | B: Contract | C: Due diligence | D: Attestation
+CORRECT: D: Attestation
+OLD_EXP: Attestation is the correct answer. Attestation directly addresses the security requirement described in the question and...
+---
+ID=571
+Q: Prior to implementing a design change, the change must go through multiple steps to ensure that it does not cause any security issues. Which of the following is most likely to be one of those steps?
+OPTIONS: A: Management review | B: Load testing | C: Maintenance notifications | D: Procedure updates
+CORRECT: A: Management review
+OLD_EXP: Management review is the correct answer. Management review directly addresses the security requirement described in the ...
+---
+ID=572
+Q: Which of the following prevents unauthorized modifications to internal processes, assets, and security controls?
+OPTIONS: A: Change management | B: Playbooks | C: Incident response | D: Acceptable use policy
+CORRECT: A: Change management
+OLD_EXP: Change management is the correct answer. Change management directly addresses the security requirement described in the ...
+---
+ID=573
+Q: An employee decides to collect PII data from the company's system for personal use. The employee compresses the data into a single encrypted file before sending the file to their personal email. The security department becomes aware of the attempted misuse and blocks the attachment from leaving the corporate environment. Which of the following types of employee training would most likely reduce the occurrence of this type of issue? (Select two).
+OPTIONS: A: Privacy legislation | B: Social engineering | C: Risk management | D: Company compliance | E: Phishing | F: Remote work
+CORRECT: A: Privacy legislation, D: Company compliance
+OLD_EXP: Privacy legislation and Company compliance are the correct answers. Privacy legislation directly addresses the security ...
+---
+ID=574
+Q: A service provider wants a cost-effective way to rapidly expand from providing internet links to managing them. Which of the following methods will allow the service provider to best scale its services while maintaining performance consistency?
+OPTIONS: A: Escalation support | B: Increased workforce | C: Baseline enforcement | D: Technical debt
+CORRECT: C: Baseline enforcement
+OLD_EXP: Baseline enforcement is the correct answer. Baseline enforcement directly addresses the security requirement described i...
+---
+ID=577
+Q: An administrator implements web-filtering products but still sees that users are visiting malicious links. Which of the following configuration items does the security administrator need to review?
+OPTIONS: A: Intrusion prevention system | B: Content categorization | C: Encryption | D: DNS service
+CORRECT: B: Content categorization
+OLD_EXP: Content categorization is the correct answer. Content categorization directly addresses the security requirement describ...
+---
+ID=578
+Q: A university uses two different cloud solutions for storing student data. Which of the following does this scenario represent?
+OPTIONS: A: Load balancing | B: Parallel processing | C: Platform diversity | D: Clustering
+CORRECT: C: Platform diversity
+OLD_EXP: Platform diversity is the correct answer. Platform diversity directly addresses the security requirement described in th...
+---
+ID=579
+Q: After multiple phishing simulations, the Chief Security Officer announces a new program that incentivizes employees to not click phishing links in the upcoming quarter. Which of the following security awareness execution techniques does this represent?
+OPTIONS: A: Computer-based training | B: Insider threat awareness | C: SOAR playbook | D: Gamification
+CORRECT: D: Gamification
+OLD_EXP: Gamification is the correct answer. Gamification directly addresses the security requirement described in the question a...
+---
+ID=580
+Q: An employee from the accounting department logs in to the website used for processing the company's payments. After logging in, a new desktop application automatically downloads on the employee's computer and causes the computer to restart. Which of the following attacks has occurred?
+OPTIONS: A: XSS | B: Watering hole | C: Typosquatting | D: Buffer overflow
+CORRECT: B: Watering hole
+OLD_EXP: Watering hole is the correct answer. Watering hole directly addresses the security requirement described in the question...
+---
+ID=584
+Q: Which of the following activities would involve members of the incident response team and other stakeholders simulating an event?
+OPTIONS: A: Lessons learned | B: Digital forensics | C: Tabletop exercise | D: Root cause analysis
+CORRECT: C: Tabletop exercise
+OLD_EXP: Tabletop exercise is the correct answer. Tabletop exercise directly addresses the security requirement described in the ...
+---
+ID=586
+Q: An administrator is estimating the cost associated with an attack that could result in the replacement of a physical server. Which of the following processes is the administrator performing?
+OPTIONS: A: Quantitative risk analysis | B: Disaster recovery test | C: Physical security controls review | D: Threat modeling
+CORRECT: A: Quantitative risk analysis
+OLD_EXP: Quantitative risk analysis is the correct answer. Quantitative risk analysis directly addresses the security requirement...
+---
+ID=587
+Q: Which of the following technologies can achieve microsegmentation?
+OPTIONS: A: Next-generation firewalls | B: Software-defined networking | C: Embedded systems | D: Air-gapped
+CORRECT: B: Software-defined networking
+OLD_EXP: Software-defined networking is the correct answer. Software-defined networking directly addresses the security requireme...
+---
+ID=590
+Q: Which of the following metrics impacts the backup schedule as part of the BIA?
+OPTIONS: A: RTO | B: RPO | C: MTTR | D: MTBF
+CORRECT: B: RPO
+OLD_EXP: RPO is the correct answer. RPO ensures business continuity by providing the ability to restore systems and data after an...
+---
+ID=592
+Q: Which of the following describes a situation where a user is authorized before being authenticated?
+OPTIONS: A: Privilege escalation | B: Race condition | C: Tailgating | D: Impersonation
+CORRECT: D: Impersonation
+OLD_EXP: Impersonation is the correct answer. Impersonation directly addresses the security requirement described in the question...
+---
+ID=593
+Q: Which of the following is the best way to prevent data from being leaked from a secure network that does not need to communicate externally?
+OPTIONS: A: Air gap | B: Containerization | C: Virtualization | D: Decentralization
+CORRECT: A: Air gap
+OLD_EXP: Air gap is the correct answer. Air gap directly addresses the security requirement described in the question and provide...
+---
+ID=596
+Q: Which of the following attacks primarily targets insecure networks?
+OPTIONS: A: Evil twin | B: Impersonation | C: Watering hole | D: Pretexting
+CORRECT: A: Evil twin
+OLD_EXP: Evil twin is the correct answer. Evil twin directly addresses the security requirement described in the question and pro...
+---
+ID=598
+Q: Which of the following security principles most likely requires validation before allowing traffic between systems?
+OPTIONS: A: Policy enforcement | B: Authentication | C: Zero Trust architecture | D: Confidentiality
+CORRECT: C: Zero Trust architecture
+OLD_EXP: Zero Trust architecture is the correct answer. Zero Trust architecture directly addresses the security requirement descr...
+---
+ID=599
+Q: A Chief Security Officer signs off on a request to allow inbound SMB and RDP from the internet to a single VLAN. Which of the following is the most likely explanation for this activity?
+OPTIONS: A: The company built a new file-sharing site. | B: The organization is preparing for a penetration test. | C: The security team is integrating with an SASE platform. | D: The security team created a honeynet.
+CORRECT: D: The security team created a honeynet.
+OLD_EXP: The security team created a honeynet. is the correct answer. The security team created a honeynet. directly addresses th...
+---
+ID=600
+Q: A penetration testing report indicated that an organization should implement controls related to database input validation. Which of the following best identifies the type of vulnerability that was likely discovered during the test?
+OPTIONS: A: XSS | B: Command injection | C: Buffer overflow | D: SQLi
+CORRECT: D: SQLi
+OLD_EXP: SQLi is the correct answer. SQLi directly addresses the security requirement described in the question and provides the ...
+---
+ID=601
+Q: Which of the following is the best reason to perform a tabletop exercise?
+OPTIONS: A: To address audit findings | B: To collect remediation response times | C: To update the IRP | D: To calculate the ROI
+CORRECT: C: To update the IRP
+OLD_EXP: To update the IRP is the correct answer. To update the IRP addresses known vulnerabilities by applying security fixes an...
+---
+ID=602
+Q: A government worker secretly copies classified files that contain defense tactics information to an external drive. The government worker then gives the external drive to a corrupt organization. Which of the following best describes the motivation of the worker?
+OPTIONS: A: Espionage | B: Data exfiltration | C: Financial gain | D: Blackmail
+CORRECT: A: Espionage
+OLD_EXP: Espionage is the correct answer. Espionage directly addresses the security requirement described in the question and pro...
+---
+ID=603
+Q: Which of the following control types describes an alert from a SIEM tool?
+OPTIONS: A: Preventive | B: Corrective | C: Compensating | D: Detective
+CORRECT: D: Detective
+OLD_EXP: Detective is the correct answer. Detective directly addresses the security requirement described in the question and pro...
+---
+ID=604
+Q: Which of the following is the most likely reason a security analyst would review SIEM logs?
+OPTIONS: A: To check for recent password reset attempts | B: To monitor for potential DDoS attacks | C: To assess the scope of a privacy breach | D: To see correlations across multiple hosts
+CORRECT: D: To see correlations across multiple hosts
+OLD_EXP: To see correlations across multiple hosts is the correct answer. To see correlations across multiple hosts directly addr...
+---
+ID=605
+Q: A security analyst identifies an incident in the network. Which of the following incident response activities would the security analyst perform next?
+OPTIONS: A: Containment | B: Detection | C: Eradication | D: Recovery
+CORRECT: A: Containment
+OLD_EXP: Containment is the correct answer. Containment directly addresses the security requirement described in the question and...
+---
+ID=606
+Q: A company wants to update its disaster recovery plan to include a dedicated location for immediate continued operations if a catastrophic event occurs. Which of the following options is best to include in the disaster recovery plan?
+OPTIONS: A: Hot site | B: Warm site | C: Geolocation | D: Cold site
+CORRECT: A: Hot site
+OLD_EXP: Hot site is the correct answer. Hot site directly addresses the security requirement described in the question and provi...
+---
+ID=610
+Q: A customer reports that software the customer downloaded from a public website has malware in it. However, the company that created the software denies any malware in its software at delivery time. Which of the following techniques will address this concern?
+OPTIONS: A: Secure storage | B: Static code analysis | C: Input validation | D: Code signing
+CORRECT: D: Code signing
+OLD_EXP: Code signing is the correct answer. Code signing directly addresses the security requirement described in the question a...
+---
+ID=612
+Q: A company makes a change during the appropriate change window, but the unsuccessful change extends beyond the scheduled time and impacts customers. Which of the following would prevent this from reoccurring?
+OPTIONS: A: User notification | B: Change approval | C: Risk analysis | D: Backout plan
+CORRECT: D: Backout plan
+OLD_EXP: Backout plan is the correct answer. Backout plan directly addresses the security requirement described in the question a...
+---
+ID=615
+Q: A penetration tester was able to gain unauthorized access to a hypervisor platform. Which of the following vulnerabilities was most likely exploited?
+OPTIONS: A: Cross-site scripting | B: SQL injection | C: Race condition | D: VM escape
+CORRECT: D: VM escape
+OLD_EXP: VM escape is the correct answer. VM escape directly addresses the security requirement described in the question and pro...
+---
+ID=617
+Q: The analyst wants to move data from production to the UAT server for testing the latest release. Which of the following strategies to protect data should the analyst use?
+OPTIONS: A: Data masking | B: Data tokenization | C: Data obfuscation | D: Data encryption
+CORRECT: A: Data masking
+OLD_EXP: Data masking is the correct answer. Data masking directly addresses the security requirement described in the question a...
+---
+ID=618
+Q: During a penetration test in a hypervisor, the security engineer is able to inject a malicious payload and access the host filesystem. Which of the following best describes this vulnerability?
+OPTIONS: A: VM escape | B: Cross-site scripting | C: Malicious update | D: SQL injection
+CORRECT: A: VM escape
+OLD_EXP: VM escape is the correct answer. VM escape directly addresses the security requirement described in the question and pro...
+---
+ID=619
+Q: A company's accounting department receives an urgent payment message from the company's bank domain with instructions to wire transfer funds. The sender requests that the transfer be completed as soon as possible. Which of the following attacks is described?
+OPTIONS: A: Business email compromise | B: Vishing | C: Spear phishing | D: Impersonation
+CORRECT: A: Business email compromise
+OLD_EXP: Business email compromise is the correct answer. Business email compromise directly addresses the security requirement d...
+---
+ID=621
+Q: Which of the following types of vulnerabilities involves attacking a system to access adjacent hosts?
+OPTIONS: A: VM escape | B: Side loading | C: Remote code execution | D: Resource exhaustion
+CORRECT: A: VM escape
+OLD_EXP: VM escape is the correct answer. VM escape directly addresses the security requirement described in the question and pro...
+---
+ID=622
+Q: Which of the following would best ensure a controlled version release of a new software application?
+OPTIONS: A: Business continuity planning | B: Quantified risk analysis | C: Static code analysis | D: Change management procedures
+CORRECT: D: Change management procedures
+OLD_EXP: Change management procedures is the correct answer. Change management procedures directly addresses the security require...
+---
+ID=624
+Q: A security analyst sees an increase of vulnerabilities on workstations after a deployment of a company group policy. Which of the following vulnerability types will the analyst most likely find on the workstations?
+OPTIONS: A: Misconfiguration | B: Zero-day | C: Malicious update | D: Supply chain
+CORRECT: A: Misconfiguration
+OLD_EXP: Misconfiguration is the correct answer. Misconfiguration directly addresses the security requirement described in the qu...
+---
+ID=626
+Q: Which of the following is a prerequisite for a DLP solution?
+OPTIONS: A: Data destruction | B: Data sanitization | C: Data classification | D: Data masking
+CORRECT: C: Data classification
+OLD_EXP: Data classification is the correct answer. Data classification directly addresses the security requirement described in ...
+---
+ID=627
+Q: Which of the following should be used to select a label for a file based on the file's value, sensitivity, or applicable regulations?
+OPTIONS: A: Verification | B: Certification | C: Classification | D: Inventory
+CORRECT: C: Classification
+OLD_EXP: Classification is the correct answer. Classification directly addresses the security requirement described in the questi...
+---
+ID=629
+Q: Which of the following is a qualitative approach to risk analysis?
+OPTIONS: A: Including the MTTR and MTBF as part of the risk assessment | B: Tracking and documenting network risks using a risk register | C: Assigning a level of high, medium, or low to the risk rating | D: Using ALE and ARO to help determine whether a risk should be mitigated
+CORRECT: C: Assigning a level of high, medium, or low to the risk rating
+OLD_EXP: Assigning a level of high, medium, or low to the risk rating is the correct answer. Assigning a level of high, medium, o...
+---
+ID=633
+Q: An employee from the accounting department logs in to a website. A desktop application automatically downloads on the employee's computer. Which of the following has occurred?
+OPTIONS: A: XSS | B: Watering hole | C: Typosquatting | D: Buffer overflow
+CORRECT: B: Watering hole
+OLD_EXP: Watering hole is the correct answer. Watering hole directly addresses the security requirement described in the question...
+---
+ID=634
+Q: An organization failed to account for the right-to-be-forgotten regulations. Which of the following impacts might this action have on the company?
+OPTIONS: A: Fines | B: Data breaches | C: Revenue loss | D: Blackmail
+CORRECT: A: Fines
+OLD_EXP: Fines is the correct answer. Fines directly addresses the security requirement described in the question and provides th...
+---
+ID=636
+Q: Attackers created a new domain name that looks similar to a popular file-sharing website. Which of the following threat vectors is being used?
+OPTIONS: A: Watering-hole attack | B: Brand impersonation | C: Phishing | D: Typosquatting
+CORRECT: D: Typosquatting
+OLD_EXP: Typosquatting is the correct answer. Typosquatting directly addresses the security requirement described in the question...
+---
+ID=637
+Q: Which of the following outlines the configuration, maintenance, and security roles between a cloud service provider and the customer?
+OPTIONS: A: Service-level agreement | B: Responsibility matrix | C: Memorandum of understanding | D: Non-disclosure agreement
+CORRECT: B: Responsibility matrix
+OLD_EXP: Responsibility matrix is the correct answer. Responsibility matrix directly addresses the security requirement described...
+---
+ID=640
+Q: An organization designs an inbound firewall with a fail-open configuration while implementing a website. Which of the following does the organization consider to be the highest priority?
+OPTIONS: A: Confidentiality | B: Non-repudiation | C: Availability | D: Integrity
+CORRECT: C: Availability
+OLD_EXP: Availability is the correct answer. Availability directly addresses the security requirement described in the question a...
+---
+ID=641
+Q: A security analyst is investigating an alert that was produced by endpoint protection software. The analyst determines this event was a false positive triggered by an employee who attempted to download a file. Which of the following is the most likely reason the download was blocked?
+OPTIONS: A: A misconfiguration in the endpoint protection software | B: A zero-day vulnerability in the file | C: A supply chain attack on the endpoint protection vendor | D: Incorrect file permissions
+CORRECT: A: A misconfiguration in the endpoint protection software
+OLD_EXP: A misconfiguration in the endpoint protection software is the correct answer. A misconfiguration in the endpoint protect...
+---
+ID=642
+Q: An IT team rolls out a new management application that uses a randomly generated MFA token sent to the administrator’s phone. Despite this new MFA precaution, there is a security breach of the same software. Which of the following describes this kind of attack?
+OPTIONS: A: Smishing | B: Typosquatting | C: Espionage | D: Pretexting
+CORRECT: D: Pretexting
+OLD_EXP: Pretexting is the correct answer. Pretexting directly addresses the security requirement described in the question and p...
+---
+ID=643
+Q: Which of the following strategies most effectively protects sensitive data at rest in a database?
+OPTIONS: A: Hashing | B: Masking | C: Tokenization | D: Obfuscation
+CORRECT: C: Tokenization
+OLD_EXP: Tokenization is the correct answer. Tokenization directly addresses the security requirement described in the question a...
+---
+ID=645
+Q: Which of the following is most likely to be used as a just-in-time reference document within a security operations center?
+OPTIONS: A: Change management policy | B: Risk profile | C: Playbook | D: SIEM profile
+CORRECT: C: Playbook
+OLD_EXP: Playbook is the correct answer. Playbook directly addresses the security requirement described in the question and provi...
+---
+ID=646
+Q: A company's antivirus solution is effective in blocking malware but often has false positives. The security team has spent a significant amount of time on investigations but cannot determine a root cause. The company is looking for a heuristic solution. Which of the following should replace the antivirus solution?
+OPTIONS: A: SIEM | B: EDR | C: DLP | D: IDS
+CORRECT: B: EDR
+OLD_EXP: EDR is the correct answer. EDR directly addresses the security requirement described in the question and provides the mo...
+---
+ID=647
+Q: Which of the following technologies must be used in an organization that intends to automate infrastructure deployment?
+OPTIONS: A: IaC | B: IaaS | C: IoC | D: IoT
+CORRECT: A: IaC
+OLD_EXP: IaC is the correct answer. IaC directly addresses the security requirement described in the question and provides the mo...
+---
+ID=648
+Q: During a penetration test in a hypervisor, the security engineer is able to use a script to inject a malicious payload and access the host filesystem. Which of the following best describes this vulnerability?
+OPTIONS: A: VM escape | B: Cross-site scripting | C: Malicious update | D: SQL injection
+CORRECT: A: VM escape
+OLD_EXP: VM escape is the correct answer. VM escape directly addresses the security requirement described in the question and pro...
+---
+ID=649
+Q: Which of the following is the greatest advantage that network segmentation provides?
+OPTIONS: A: End-to-end encryption | B: Decreased resource utilization | C: Enhanced endpoint protection | D: Configuration enforcement | E: Security zones
+CORRECT: E: Security zones
+OLD_EXP: Security zones is the correct answer. Security zones directly addresses the security requirement described in the questi...
+---
+ID=650
+Q: A user sends an email that includes a digital signature for validation. Which of the following security concepts would ensure that a user cannot deny that they sent the email?
+OPTIONS: A: Non-repudiation | B: Confidentiality | C: Integrity | D: Authentication
+CORRECT: A: Non-repudiation
+OLD_EXP: Non-repudiation is the correct answer. Non-repudiation directly addresses the security requirement described in the ques...
+---
+ID=651
+Q: Which of the following can assist in recovering data if the decryption key is lost?
+OPTIONS: A: CSR | B: Salting | C: Root of trust | D: Escrow
+CORRECT: D: Escrow
+OLD_EXP: Escrow is the correct answer. Escrow directly addresses the security requirement described in the question and provides ...
+---
+ID=652
+Q: While reviewing a recent compromise, a forensics team discovers that there are hard-coded credentials in the database connection strings. Which of the following assessment types should be performed during software development to prevent this from reoccurring?
+OPTIONS: A: Vulnerability scan | B: Penetration test | C: Static analysis | D: Quality assurance
+CORRECT: C: Static analysis
+OLD_EXP: Static analysis is the correct answer. Static analysis directly addresses the security requirement described in the ques...
+---
+ID=653
+Q: A government official receives a blank envelope containing photos and a note instructing the official to wire a large sum of money by midnight to prevent the photos from being leaked on the Internet. Which of the following best describes the threat actor's intent?
+OPTIONS: A: Organized crime | B: Philosophical beliefs | C: Espionage | D: Blackmail
+CORRECT: D: Blackmail
+OLD_EXP: Blackmail is the correct answer. Blackmail directly addresses the security requirement described in the question and pro...
+---
+ID=655
+Q: An administrator learns that users are receiving large quantities of unsolicited messages. The administrator checks the content filter and sees hundreds of messages sent to multiple users. Which of the following best describes this kind of attack?
+OPTIONS: A: Watering hole | B: Typosquatting | C: Business email compromise | D: Phishing
+CORRECT: D: Phishing
+OLD_EXP: Phishing is the correct answer. Phishing addresses the human element of security by educating users about threats and pr...
+---
+ID=656
+Q: A company that has a large IT operation is looking to better control, standardize, and lower the time required to build new servers. Which of the following architectures will best achieve the company’s objectives?
+OPTIONS: A: IoT | B: IaC | C: PaaS | D: ICS
+CORRECT: B: IaC
+OLD_EXP: IaC is the correct answer. IaC directly addresses the security requirement described in the question and provides the mo...
+---
+ID=657
+Q: A security engineer needs to quickly identify a signature from a known malicious file. Which of the following analysis methods would the security engineer most likely use?
+OPTIONS: A: Static | B: Sandbox | C: Network traffic | D: Package monitoring
+CORRECT: A: Static
+OLD_EXP: Static is the correct answer. Static directly addresses the security requirement described in the question and provides ...
+---
+ID=658
+Q: Which of the following is the best safeguard to protect against an extended power failure?
+OPTIONS: A: Off-site backups | B: Batteries | C: Uninterruptible power supplies | D: Generators
+CORRECT: D: Generators
+OLD_EXP: Generators is the correct answer. Generators directly addresses the security requirement described in the question and p...
+---
+ID=659
+Q: An administrator discovers a cross-site scripting vulnerability on a company website. Which of the following will most likely remediate the issue?
+OPTIONS: A: Input validation | B: NGFW | C: Vulnerability scan | D: WAF
+CORRECT: A: Input validation
+OLD_EXP: Input validation is the correct answer. Input validation directly addresses the security requirement described in the qu...
+---
+ID=660
+Q: An organization discovers that its cold site does not have enough storage and computers available. Which of the following was most likely the cause of this failure?
+OPTIONS: A: Capacity planning | B: Load balancing | C: Backups | D: Platform diversity
+CORRECT: A: Capacity planning
+OLD_EXP: Capacity planning is the correct answer. Capacity planning directly addresses the security requirement described in the ...
+---
+ID=661
+Q: A business is expanding to a new country and must protect customers from accidental disclosure of specific national identity information. Which of the following should the security engineer update to best meet business requirements?
+OPTIONS: A: SIEM | B: SCAP | C: DLP | D: WAF
+CORRECT: C: DLP
+OLD_EXP: DLP is the correct answer. DLP directly addresses the security requirement described in the question and provides the mo...
+---
+ID=664
+Q: A security administrator is implementing encryption on all hard drives in an organization. Which of the following security concepts is the administrator applying?
+OPTIONS: A: Integrity | B: Authentication | C: Zero Trust | D: Confidentiality
+CORRECT: D: Confidentiality
+OLD_EXP: Confidentiality is the correct answer. Confidentiality directly addresses the security requirement described in the ques...
+---
+ID=665
+Q: Which of the following should be used to prevent changes to system-level data?
+OPTIONS: A: NIDS | B: DLP | C: NAC | D: FIM
+CORRECT: D: FIM
+OLD_EXP: FIM is the correct answer. FIM directly addresses the security requirement described in the question and provides the mo...
+---
+ID=668
+Q: During an investigation, a security analyst discovers traffic going out to a command-and-control server. The analyst must find out if any data exfiltration has occurred. Which of the following would best help the analyst determine this?
+OPTIONS: A: Application log | B: Metadata | C: Network log | D: Packet capture
+CORRECT: D: Packet capture
+OLD_EXP: Packet capture is the correct answer. Packet capture directly addresses the security requirement described in the questi...
+---
+ID=669
+Q: A security analyst receives an alert from a web server that contains the following logs: GET /image?filename=../../../etc/passwd Host: AcmeInc.web.net useragent: python-request/2.27.1 GET /image?filename=../../../etc/shadow Host: AcmeInc.web.net useragent: python-request/2.27.1 Which of the following attacks is being attempted?
+OPTIONS: A: File injection | B: Privilege escalation | C: Directory traversal | D: Cookie forgery
+CORRECT: C: Directory traversal
+OLD_EXP: Directory traversal is the correct answer. Directory traversal directly addresses the security requirement described in ...
+---
+ID=670
+Q: Which of the following describes effective change management procedures?
+OPTIONS: A: Approving the change after a successful deployment | B: Having a backout plan when a patch fails | C: Using a spreadsheet for tracking changes | D: Using an automatic change control bypass for security updates
+CORRECT: B: Having a backout plan when a patch fails
+OLD_EXP: Having a backout plan when a patch fails is the correct answer. Having a backout plan when a patch fails addresses known...
+---
+ID=671
+Q: Which of the following mitigation techniques would a security analyst most likely use to avoid bloatware on devices?
+OPTIONS: A: Disabled ports/protocols | B: Application allow list | C: Default password changes | D: Access control permissions
+CORRECT: B: Application allow list
+OLD_EXP: Application allow list is the correct answer. Application allow list directly addresses the security requirement describ...
+---
+ID=672
+Q: A user downloads a patch from an unknown repository… FIM alerts indicate OS file hashes have changed. Which attack most likely occurred?
+OPTIONS: A: Logic bomb | B: Keylogger | C: Ransomware | D: Rootkit
+CORRECT: D: Rootkit
+OLD_EXP: Rootkit is the correct answer. Rootkit directly addresses the security requirement described in the question and provide...
+---
+ID=673
+Q: Which of the following is an example of a certificate that is generated by an internal source?
+OPTIONS: A: Digital signature | B: Asymmetric key | C: Self-signed | D: Symmetric key
+CORRECT: C: Self-signed
+OLD_EXP: Self-signed is the correct answer. Self-signed directly addresses the security requirement described in the question and...
+---
+ID=676
+Q: An alert references attacks associated with a zero-day exploit. An analyst places a bastion host in the network to reduce the risk. Which type of control is being implemented?
+OPTIONS: A: Compensating | B: Detective | C: Operational | D: Physical
+CORRECT: A: Compensating
+OLD_EXP: Compensating is the correct answer. Compensating directly addresses the security requirement described in the question a...
+---
+ID=677
+Q: Which solution is most likely used in the financial industry to mask sensitive data?
+OPTIONS: A: Tokenization | B: Hashing | C: Salting | D: Steganography
+CORRECT: A: Tokenization
+OLD_EXP: Tokenization is the correct answer. Tokenization directly addresses the security requirement described in the question a...
+---
+ID=679
+Q: A few weeks after deploying additional email servers, employees complain that messages are being marked as spam. Which needs to be updated?
+OPTIONS: A: CNAME | B: SMTP | C: DLP | D: SPF
+CORRECT: D: SPF
+OLD_EXP: SPF is the correct answer. SPF directly addresses the security requirement described in the question and provides the mo...
+---
+ID=682
+Q: Employees are missing features on company-provided tablets, affecting productivity. Management demands resolution in 48 hours. Which is the best solution?
+OPTIONS: A: EDR | B: COPE | C: MDM | D: FDE
+CORRECT: C: MDM
+OLD_EXP: MDM is the correct answer. MDM directly addresses the security requirement described in the question and provides the mo...
+---
+ID=683
+Q: Which of the following will harden access to a new database system? (Select two)
+OPTIONS: A: Jump server | B: NIDS | C: Monitoring | D: Proxy server | E: Host-based firewall | F: WAF
+CORRECT: A: Jump server, E: Host-based firewall
+OLD_EXP: Jump server and Host-based firewall are the correct answers. Jump server directly addresses the security requirement des...
+---
+ID=684
+Q: A security team wants WAF policies to be automatically created when applications are deployed. Which concept describes this capability?
+OPTIONS: A: IaC | B: IoT | C: IoC | D: IaaS
+CORRECT: A: IaC
+OLD_EXP: IaC is the correct answer. IaC directly addresses the security requirement described in the question and provides the mo...
+---
+ID=685
+Q: A company receives an alert that a widely used network device vendor has been banned by the government. What will general counsel most likely be concerned with during hardware refresh?
+OPTIONS: A: Sanctions | B: Data sovereignty | C: Cost of replacement | D: Loss of license
+CORRECT: A: Sanctions
+OLD_EXP: Sanctions is the correct answer. Sanctions directly addresses the security requirement described in the question and pro...
+---
+ID=686
+Q: Which vulnerability is most likely mitigated by setting up an MDM platform?
+OPTIONS: A: TPM | B: Buffer overflow | C: Jailbreaking | D: SQL injection
+CORRECT: C: Jailbreaking
+OLD_EXP: Jailbreaking is the correct answer. Jailbreaking directly addresses the security requirement described in the question a...
+---
+ID=687
+Q: Which security controls is a company implementing by deploying HIPS? (Select two)
+OPTIONS: A: Directive | B: Preventive | C: Physical | D: Corrective | E: Compensating | F: Detective
+CORRECT: B: Preventive, F: Detective
+OLD_EXP: Preventive and Detective are the correct answers. Preventive directly addresses the security requirement described in th...
+---
+ID=688
+Q: Which of the following uses proprietary controls and is designed to function in harsh environments over many years with limited remote access management?
+OPTIONS: A: ICS | B: Microservers | C: Containers | D: IoT
+CORRECT: A: ICS
+OLD_EXP: ICS is the correct answer. ICS directly addresses the security requirement described in the question and provides the mo...
+---
+ID=690
+Q: A store is setting up wireless access for employees. Management wants to limit the number of access points while ensuring full coverage. Which tool will help determine how many access points are needed?
+OPTIONS: A: Signal locator | B: WPA3 | C: Heat map | D: Site survey
+CORRECT: D: Site survey
+OLD_EXP: Site survey is the correct answer. Site survey directly addresses the security requirement described in the question and...
+---
+ID=691
+Q: A company needs to determine whether authentication weaknesses in a customer-facing web application exist. Which of the following is the best technique to use?
+OPTIONS: A: Static analysis | B: Packet capture | C: Agent-based scanning | D: Dynamic analysis | E: Network-based scanning
+CORRECT: D: Dynamic analysis
+OLD_EXP: Dynamic analysis is the correct answer. Dynamic analysis directly addresses the security requirement described in the qu...
+---
+ID=692
+Q: Which of the following threat actors would most likely target an organization by using a logic bomb within an internally-developed application?
+OPTIONS: A: Nation-state | B: Trusted insider | C: Organized crime group | D: Hacktivist
+CORRECT: B: Trusted insider
+OLD_EXP: Trusted insider is the correct answer. Trusted insider directly addresses the security requirement described in the ques...
+---
+ID=693
+Q: Which of the following vulnerabilities would likely be mitigated by setting up an MDM platform?
+OPTIONS: A: TPM | B: Buffer overflow | C: Jailbreaking | D: SQL injection
+CORRECT: C: Jailbreaking
+OLD_EXP: Jailbreaking is the correct answer. Jailbreaking directly addresses the security requirement described in the question a...
+---
+ID=694
+Q: Which of the following security controls is a company implementing by deploying HIPS? (Select two)
+OPTIONS: A: Directive | B: Preventive | C: Physical | D: Corrective | E: Compensating | F: Detective
+CORRECT: B: Preventive, F: Detective
+OLD_EXP: Preventive and Detective are the correct answers. Preventive directly addresses the security requirement described in th...
+---
+ID=695
+Q: Which of the following solutions would most likely be used in the financial industry to mask sensitive data?
+OPTIONS: A: Tokenization | B: Hashing | C: Salting | D: Steganography
+CORRECT: A: Tokenization
+OLD_EXP: Tokenization is the correct answer. Tokenization directly addresses the security requirement described in the question a...
+---
+ID=696
+Q: A few weeks after deploying additional email servers, a company begins to receive complaints that messages are going into recipients’ spam folders. Which of the following needs to be updated?
+OPTIONS: A: CNAME | B: SMTP | C: DLP | D: SPF
+CORRECT: D: SPF
+OLD_EXP: SPF is the correct answer. SPF directly addresses the security requirement described in the question and provides the mo...
+---
+ID=697
+Q: A security team wants to work with the development team to ensure WAF policies are automatically created when applications are deployed. Which concept describes this capability?
+OPTIONS: A: IaC | B: IoT | C: IoC | D: IaaS
+CORRECT: A: IaC
+OLD_EXP: IaC is the correct answer. IaC directly addresses the security requirement described in the question and provides the mo...
+---
+ID=701
+Q: A company receives an alert that a network device vendor, which is widely used in the enterprise, has been banned by the government. Which of the following will the company's general counsel most likely be concerned with during a hardware refresh of these devices?
+OPTIONS: A: Sanctions | B: Data sovereignty | C: Cost of replacement | D: Loss of license
+CORRECT: A: Sanctions
+OLD_EXP: Sanctions is the correct answer. Sanctions directly addresses the security requirement described in the question and pro...
+---
+ID=703
+Q: A company wants to track modifications to the code that is used to build new virtual servers. Which of the following will the company most likely deploy?
+OPTIONS: A: Change management ticketing system | B: Behavioral analyzer | C: Collaboration platform | D: Version control tool
+CORRECT: D: Version control tool
+OLD_EXP: Version control tool is the correct answer. Version control tool directly addresses the security requirement described i...
+---
+ID=704
+Q: Which of the following data types best describes an AI tool developed by a company to automate the ticketing system under a specific contract?
+OPTIONS: A: Classified | B: Regulated information | C: Open source | D: Intellectual property
+CORRECT: D: Intellectual property
+OLD_EXP: Intellectual property is the correct answer. Intellectual property directly addresses the security requirement described...
+---
+ID=706
+Q: A store is setting up wireless access for their employees. Management wants to limit the number of access points while ensuring all areas of the store are covered. Which of the following tools will help management determine the number of access points needed?
+OPTIONS: A: Signal locator | B: WPA3 | C: Heat map | D: Site survey
+CORRECT: D: Site survey
+OLD_EXP: Site survey is the correct answer. Site survey directly addresses the security requirement described in the question and...
+---
+ID=708
+Q: A new corporate policy requires all staff to use multifactor authentication to access company resources. Which of the following can be utilized to set up this form of identity and access management? (Select two)
+OPTIONS: A: Authentication tokens | B: Least privilege | C: Biometrics | D: LDAP | E: Password vaulting | F: SAML
+CORRECT: A: Authentication tokens, C: Biometrics
+OLD_EXP: Authentication tokens and Biometrics are the correct answers. Authentication tokens provides enhanced security by requir...
+---
+ID=709
+Q: The management team reports employees are missing features on company-provided tablets, causing productivity issues. The team directs IT to resolve the issue within 48 hours. Which of the following is the best solution?
+OPTIONS: A: EDR | B: COPE | C: MDM | D: FDE
+CORRECT: C: MDM
+OLD_EXP: MDM is the correct answer. MDM directly addresses the security requirement described in the question and provides the mo...
+---
+ID=711
+Q: A store is setting up wireless access for their employees. Management wants to limit the number of access points while ensuring all areas of the store are covered. Which of the following tools will help management determine the number of access points needed?
+OPTIONS: A: Signal locator | B: WPA 3 | C: Heat map | D: Site survey
+CORRECT: D: Site survey
+OLD_EXP: Site survey is the correct answer. Site survey directly addresses the security requirement described in the question and...
+---
+ID=713
+Q: A new corporate policy requires all staff to use multifactor authentication to access company resources. Which of the following can be utilized to set up this form of identity and access management? (Select two)
+OPTIONS: A: Authentication tokens | B: Least privilege | C: Biometrics | D: LDAP | E: Password vaulting | F: SAML
+CORRECT: A: Authentication tokens, C: Biometrics
+OLD_EXP: Authentication tokens and Biometrics are the correct answers. Authentication tokens provides enhanced security by requir...
+---
+ID=714
+Q: The management team reports employees are missing features on company-provided tablets, causing productivity issues. The team directs IT to resolve the issue within 48 hours. Which of the following is the best solution?
+OPTIONS: A: EDR | B: COPE | C: MDM | D: FDE
+CORRECT: C: MDM
+OLD_EXP: MDM is the correct answer. MDM directly addresses the security requirement described in the question and provides the mo...
+---
+ID=715
+Q: A security analyst is concerned malicious actors are lurking in an environment but has not received any alerts regarding suspicious activity. Which of the following should the analyst conduct to further investigate the presence of these actors?
+OPTIONS: A: Threat hunting | B: Digital forensics | C: Vulnerability scanning | D: E-discovery
+CORRECT: A: Threat hunting
+OLD_EXP: Threat hunting is the correct answer. Threat hunting directly addresses the security requirement described in the questi...
+---
+ID=717
+Q: Which of the following methods will most likely be used to identify legacy systems?
+OPTIONS: A: Bug bounty program | B: Vulnerability scan | C: Package monitoring | D: Dynamic analysis
+CORRECT: B: Vulnerability scan
+OLD_EXP: Vulnerability scan is the correct answer. Vulnerability scan addresses known vulnerabilities by applying security fixes ...
+---
+ID=718
+Q: A company asks a vendor to help its internal red team with a penetration test without providing too much detail about the infrastructure. Which of the following penetration testing methods does this scenario describe?
+OPTIONS: A: Passive reconnaissance | B: Partially-known environment | C: Integrated testing | D: Defensive testing
+CORRECT: B: Partially-known environment
+OLD_EXP: Partially-known environment is the correct answer. Partially-known environment directly addresses the security requireme...
+---
+ID=721
+Q: A security analyst investigates abnormal outbound traffic from a corporate endpoint. The traffic is encrypted and uses non-standard ports. Which of the following data sources should the analyst use first to confirm whether this traffic is malicious?
+OPTIONS: A: Application logs | B: Vulnerability scans | C: Endpoint logs | D: Packet captures
+CORRECT: C: Endpoint logs
+OLD_EXP: Endpoint logs is the correct answer. Endpoint logs enables security teams to detect, analyze, and respond to security in...
+---
+ID=722
+Q: A network administrator deploys an FDE solution on all end user workstations. Which of the following data protection strategies does this describe?
+OPTIONS: A: Masking | B: Data in transit | C: Obfuscation | D: Data at rest | E: Data sovereignty
+CORRECT: D: Data at rest
+OLD_EXP: Data at rest is the correct answer. Data at rest directly addresses the security requirement described in the question a...
+---
+ID=723
+Q: An organization wants to deploy software in a container environment to increase security. Which of the following will limit the organization's ability to achieve this goal?
+OPTIONS: A: Regulatory compliance | B: Patch availability | C: Kernel version | D: Monolithic code
+CORRECT: D: Monolithic code
+OLD_EXP: Monolithic code is the correct answer. Monolithic code directly addresses the security requirement described in the ques...
+---
+ID=725
+Q: Which of the following is an example of a false negative vulnerability detection in a scan report?
+OPTIONS: A: A vulnerability that does not actually exist | B: A vulnerability that has already been remediated | C: A result that shows no known vulnerability | D: A zero-day vulnerability with a known remediation
+CORRECT: C: A result that shows no known vulnerability
+OLD_EXP: A result that shows no known vulnerability is the correct answer. A result that shows no known vulnerability directly ad...
+---
+ID=726
+Q: An office wants to install a Wi-Fi network. The security team must ensure a secure design. The access points will be more powerful and use WPA 3 with a 16-character randomized key. Which of the following should the security team do next?
+OPTIONS: A: Create a heat map of the building perimeter. | B: {'id': 'B', 'text': 'Deploy IPSec tunnels from each access point to the controller. | C: Enable WPA 2-PSK with a 24-character randomized key. | D: Disable SSH administration on all access points.
+CORRECT: A: Create a heat map of the building perimeter.
+OLD_EXP: Create a heat map of the building perimeter. is the correct answer. Create a heat map of the building perimeter. directl...
+---
+ID=727
+Q: Which of the following best describes a method for ongoing vendor monitoring in third-party risk management?
+OPTIONS: A: Requiring a new MSA for each project | B: Accepting vendor self-attestation without further verification | C: Conducting assessments to verify compliance with security requirements | D: Reviewing SLAs at the start of the contract
+CORRECT: C: Conducting assessments to verify compliance with security requirements
+OLD_EXP: Conducting assessments to verify compliance with security requirements is the correct answer. Conducting assessments to ...
+---
+ID=728
+Q: The Chief Information Security Officer gives the security community the opportunity to report vulnerabilities on the organization’s public-facing assets. Which of the following does this scenario best describe?
+OPTIONS: A: Bug bounty | B: Red teaming | C: Open-source intelligence | D: Third-party information sharing
+CORRECT: A: Bug bounty
+OLD_EXP: Bug bounty is the correct answer. Bug bounty directly addresses the security requirement described in the question and p...
+---
+ID=731
+Q: The Chief Information Security Officer (CISO) has determined the company is non-compliant with local data privacy regulations. The CISO needs to justify the budget request for more resources. Which of the following should the CISO present to the board as the direct consequence of non- compliance?
+OPTIONS: A: Fines | B: Reputational damage | C: Sanctions | D: Contractual implications
+CORRECT: A: Fines
+OLD_EXP: Fines is the correct answer. Fines directly addresses the security requirement described in the question and provides th...
+---
+ID=732
+Q: Which of the following is a directive managerial control?
+OPTIONS: A: Acceptable use policy | B: Login warning banner | C: Master service agreement | D: No trespassing sign
+CORRECT: A: Acceptable use policy
+OLD_EXP: Acceptable use policy is the correct answer. Acceptable use policy ensures organizational compliance with regulatory req...
+---

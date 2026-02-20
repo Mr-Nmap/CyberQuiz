@@ -1,0 +1,827 @@
+[
+  {
+    "question_number": 90,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "an attacker posing as the chief executive officer calls an employee and instructs the employee to bu",
+    "correct_answer": "impersonating",
+    "explanation_snippet": "Brand impersonation is the social engineering technique where attackers create fake websites, emails, or communications that mimic legitimate brands t"
+  },
+  {
+    "question_number": 115,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a systems administrator is creating a script that would save time and prevent human error when perfo",
+    "correct_answer": "orchestration",
+    "explanation_snippet": "A jump server (also called jump box or bastion host) is a hardened system that provides controlled access to devices in different security zones. Jump"
+  },
+  {
+    "question_number": 120,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "after reviewing the following vulnerability scanning report: server:192.168.14.6 service: telnet por",
+    "correct_answer": "it is a false positive.",
+    "explanation_snippet": "Geofencing is a technology that uses GPS or RFID to create virtual geographic boundaries. When a mobile device enters or exits these boundaries, the g"
+  },
+  {
+    "question_number": 128,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a bank insists all of its vendors must prevent data loss on stolen laptops. which of the following s",
+    "correct_answer": "encryption at rest",
+    "explanation_snippet": "A certificate signing request (CSR) is a block of encoded text containing information about the entity requesting a digital certificate and the public"
+  },
+  {
+    "question_number": 137,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following is the most common data loss path for an air-gapped network?",
+    "correct_answer": "removable devices",
+    "explanation_snippet": "Tokenization is a data protection technique that replaces sensitive data with non-sensitive substitute values called tokens. Unlike encryption which c"
+  },
+  {
+    "question_number": 145,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following should a systems administrator use to ensure an easy deployment of resources ",
+    "correct_answer": "infrastructure as code",
+    "explanation_snippet": "A mantrap (also called access control vestibule) is a physical security control consisting of two sets of interlocking doors that create a small space"
+  },
+  {
+    "question_number": 159,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a systems administrator is changing the password policy within an enterprise environment and wants t",
+    "correct_answer": "pushing gpo update",
+    "explanation_snippet": "Credential stuffing is an attack where attackers use lists of stolen username-password pairs from previous data breaches to attempt login on other ser"
+  },
+  {
+    "question_number": 164,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following risk management strategies should an enterprise adopt first if a legacy appli",
+    "correct_answer": "mitigate",
+    "explanation_snippet": "A cold site is a disaster recovery location that provides basic infrastructure (building space, power, cooling, network connectivity) but does not inc"
+  },
+  {
+    "question_number": 188,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a business uses wi-fi with content filtering enabled. an employee noticed a coworker accessed a bloc",
+    "correct_answer": "a rogue access point is allowing users to bypass controls.",
+    "explanation_snippet": "A certificate signing request (CSR) is a block of encoded text containing information about the entity requesting a digital certificate and the public"
+  },
+  {
+    "question_number": 191,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following is best used to detect fraud by assigning employees to different roles?",
+    "correct_answer": "separation of duties",
+    "explanation_snippet": "Job rotation is a strategy used in organizations to detect and prevent fraud by periodically assigning employees to different roles within the organiz"
+  },
+  {
+    "question_number": 197,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "sine© a recent upgrade (o a wlan infrastructure, several mobile users have been unable to access the",
+    "correct_answer": "channel overlap",
+    "explanation_snippet": "Tokenization is a data protection technique that replaces sensitive data with non-sensitive substitute values called tokens. Unlike encryption which c"
+  },
+  {
+    "question_number": 200,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a security analyst is assessing several company firewalls. which of the following cools would the an",
+    "correct_answer": "hping3",
+    "explanation_snippet": "Monitoring outbound traffic is essential for detecting unauthorized data exfiltration from a system. A new vulnerability that allows malware to move d"
+  },
+  {
+    "question_number": 219,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "in which of the following scenarios is tokenization the best privacy technique 10 use?",
+    "correct_answer": "enabling established customers to safely store credit card information",
+    "explanation_snippet": "Credential stuffing is an attack where attackers use lists of stolen username-password pairs from previous data breaches to attempt login on other ser"
+  },
+  {
+    "question_number": 224,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "the security operations center is researching an event concerning a suspicious ip address a security",
+    "correct_answer": "spraying",
+    "explanation_snippet": "A cold site is a disaster recovery location that provides basic infrastructure (building space, power, cooling, network connectivity) but does not inc"
+  },
+  {
+    "question_number": 230,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a company recently decided to allow employees to work remotely. the company wants to protect us data",
+    "correct_answer": "secure web gateway",
+    "explanation_snippet": "Hashing is a one-way cryptographic function that converts input data of any size into a fixed-size output (hash value or digest). Unlike encryption wh"
+  },
+  {
+    "question_number": 235,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a company implemented an mdm policy 10 mitigate risks after repealed instances of employees losing c",
+    "correct_answer": "screen locks, remote wipe",
+    "explanation_snippet": "Integrating each SaaS solution with an Identity Provider (IdP) is the most effective way to address the security issue. This approach allows for Singl"
+  },
+  {
+    "question_number": 236,
+    "reason": "Explanation mentions OSINT but question does not",
+    "question": "a security analyst needs to propose a remediation plan 'or each item in a risk register. the item wi",
+    "explanation_snippet": "Impersonation is a social engineering technique where attackers pretend to be someone else to gain trust and manipulate victims into performing action"
+  },
+  {
+    "question_number": 248,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following considerations is the most important for an organization to evaluate as it es",
+    "correct_answer": "role as controller or processor",
+    "explanation_snippet": "A memorandum of understanding (MOU) is a document that outlines the general terms, responsibilities, and expectations for collaboration between two or"
+  },
+  {
+    "question_number": 260,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following should a security operations center use to improve its incident response proc",
+    "correct_answer": "playbooks",
+    "explanation_snippet": "Containerization is a technology that packages applications and their dependencies into isolated containers that can run consistently across different"
+  },
+  {
+    "question_number": 266,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following best describes the practice of researching laws and regulations related to in",
+    "correct_answer": "due diligence",
+    "explanation_snippet": "A rainbow table attack is a cryptographic attack that uses precomputed tables of hash values to crack password hashes. Rainbow tables contain chains o"
+  },
+  {
+    "question_number": 305,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following should an organization focus on the most when making decisions about vulnerab",
+    "correct_answer": "exposure factor",
+    "explanation_snippet": "Detailed The Common Vulnerability Scoring System (CVSS) is a standardized metric used to assess the severity of vulnerabilities, aiding organizations "
+  },
+  {
+    "question_number": 313,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following is the best way to prevent an unauthorized user from plugging a laptop into a",
+    "correct_answer": "segmentation",
+    "explanation_snippet": "Detailed MAC filtering allows network administrators to control device access by specifying allowed MAC addresses. This prevents unauthorized devices,"
+  },
+  {
+    "question_number": 339,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a company is changing its mobile device policy. the company has the following requirements: company-",
+    "correct_answer": "cobo",
+    "explanation_snippet": "Detailed COPE (Corporate-Owned, Personally Enabled) devices allow companies to manage and harden company-owned devices while still enabling limited pe"
+  },
+  {
+    "question_number": 362,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following activities is the first stage in the incident response process?",
+    "correct_answer": "detection",
+    "explanation_snippet": "Containerization is a technology that packages applications and their dependencies into isolated containers that can run consistently across different"
+  },
+  {
+    "question_number": 363,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "an administrator wants to perform a risk assessment without using proprietary company information. w",
+    "correct_answer": "open-source intelligence",
+    "explanation_snippet": "A rainbow table attack is a cryptographic attack that uses precomputed tables of hash values to crack password hashes. Rainbow tables contain chains o"
+  },
+  {
+    "question_number": 365,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a growing organization, which hosts an externally accessible application, adds multiple virtual serv",
+    "correct_answer": "load balancer",
+    "explanation_snippet": "Security orchestration, automation, and response (SOAR) platforms integrate security tools and automate incident response workflows. SOAR solutions co"
+  },
+  {
+    "question_number": 366,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following explains how to determine the global regulations that data is subject to rega",
+    "correct_answer": "data sovereignty",
+    "explanation_snippet": "A tabletop exercise is a discussion-based session where team members walk through simulated scenarios to test incident response plans, disaster recove"
+  },
+  {
+    "question_number": 367,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "an attacker submits a request containing unexpected characters in an attempt to gain unauthorized ac",
+    "correct_answer": "sql injection",
+    "explanation_snippet": "Credential stuffing is an attack where attackers use lists of stolen username-password pairs from previous data breaches to attempt login on other ser"
+  },
+  {
+    "question_number": 368,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "an organization wants to improve the company's security authentication method for remote employees. ",
+    "correct_answer": "time-based tokens",
+    "explanation_snippet": "A jump server (also called a jump box or bastion host) is a hardened system that provides controlled access to devices in a different security zone, t"
+  },
+  {
+    "question_number": 369,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "an administrator is installing an ssl certificate on a new system. during testing, errors indicate t",
+    "correct_answer": "if the root certificate is installed",
+    "explanation_snippet": "Data loss prevention (DLP) systems monitor, detect, and prevent unauthorized transmission of sensitive data. DLP solutions can be network-based (monit"
+  },
+  {
+    "question_number": 370,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a systems administrator is concerned about vulnerabilities within cloud computing instances which of",
+    "correct_answer": "vm escape",
+    "explanation_snippet": "A security information and event management (SIEM) system collects, aggregates, and analyzes log data from across an organization's IT infrastructure."
+  },
+  {
+    "question_number": 371,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a systems administrator is concerned users are accessing emails through a duplicate site that is not",
+    "correct_answer": "phishing",
+    "explanation_snippet": "Privilege escalation is an attack where an attacker gains higher-level permissions than originally authorized. Vertical privilege escalation involves "
+  },
+  {
+    "question_number": 372,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following would most likely be used by attackers to perform credential harvesting?",
+    "correct_answer": "social engineering",
+    "explanation_snippet": "A security baseline is a minimum set of security controls and configurations that must be implemented across systems to ensure a consistent security p"
+  },
+  {
+    "question_number": 374,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following techniques can be used to sanitize the data contained on a hard drive while a",
+    "correct_answer": "wipe tool",
+    "explanation_snippet": "A certificate authority (CA) is a trusted entity that issues digital certificates used to verify the identity of individuals, organizations, or device"
+  },
+  {
+    "question_number": 375,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following tools is best for logging and monitoring in a cloud environment?",
+    "correct_answer": "siem",
+    "explanation_snippet": "Security awareness training educates employees about security threats, policies, and best practices to reduce human-related security risks. Effective "
+  },
+  {
+    "question_number": 376,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following should an organization use to protect its environment from external attacks c",
+    "correct_answer": "nips",
+    "explanation_snippet": "An acceptable use policy (AUP) defines how employees may use company IT resources, including computers, networks, email, and internet access. AUPs typ"
+  },
+  {
+    "question_number": 377,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a company discovered its data was advertised for sale on the dark web. during the initial investigat",
+    "correct_answer": "notify the applicable parties of the breach.",
+    "explanation_snippet": "Defense in depth is a security strategy that implements multiple layers of security controls throughout an IT system. Rather than relying on a single "
+  },
+  {
+    "question_number": 379,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a security administrator observed the following in a web server log while investigating an incident:",
+    "correct_answer": "directory traversal",
+    "explanation_snippet": "A security operations center (SOC) is a centralized facility where security teams monitor, detect, analyze, and respond to cybersecurity incidents. SO"
+  },
+  {
+    "question_number": 380,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following should a security team do first before a new web server goes live?",
+    "correct_answer": "apply patch management",
+    "explanation_snippet": "Penetration testing (pen testing) is an authorized simulated attack on systems to identify vulnerabilities before malicious actors can exploit them. P"
+  },
+  {
+    "question_number": 381,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a company is in the process of migrating to cloud-based services. the company's it department has li",
+    "correct_answer": "sase",
+    "explanation_snippet": "A vulnerability assessment is a systematic process of identifying, quantifying, and prioritizing security vulnerabilities in systems, applications, an"
+  },
+  {
+    "question_number": 382,
+    "reason": "Explanation mentions OSINT but question does not",
+    "question": "a security analyst wants to better understand the behavior of users and devices in order to gain vis",
+    "explanation_snippet": "Threat intelligence is information about current or potential threats that helps organizations understand attacker tactics, techniques, and procedures"
+  },
+  {
+    "question_number": 404,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following is most likely to be deployed to obtain and analyze attacker activity and tec",
+    "correct_answer": "honeypot",
+    "explanation_snippet": "Enabling threat prevention features on the firewall is the most appropriate compensating control for providing user access to a high-risk website. A c"
+  },
+  {
+    "question_number": 405,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a security analyst is evaluating a saas application that the human resources department would like t",
+    "correct_answer": "due diligence",
+    "explanation_snippet": "Detection is the first stage in the incident response process. Before an organization can respond to a security incident, it must first identify that "
+  },
+  {
+    "question_number": 407,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "an it administrator needs to ensure data retention standards are implemented on an enterprise applic",
+    "correct_answer": "custodian",
+    "explanation_snippet": "A load balancer is the solution an organization would most likely employ to further increase performance and availability when adding multiple virtual"
+  },
+  {
+    "question_number": 409,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a security analyst is reviewing logs to identify the destination of command-and-control traffic orig",
+    "correct_answer": "firewall",
+    "explanation_snippet": "SQL injection is an attack where an attacker submits requests containing unexpected characters (typically SQL commands) in an attempt to gain unauthor"
+  },
+  {
+    "question_number": 410,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following is the best way to secure an on-site data center against intrusion from an in",
+    "correct_answer": "access badge",
+    "explanation_snippet": "Time-based tokens (such as TOTP - Time-based One-Time Password) are the most appropriate authentication method that meets all requirements: works acro"
+  },
+  {
+    "question_number": 411,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following actors attacking an organization is the most likely to be motivated by person",
+    "correct_answer": "hacktvist",
+    "explanation_snippet": "If the root certificate is not installed, SSL/TLS certificates will show as untrusted even if the certificate itself is valid. The root certificate es"
+  },
+  {
+    "question_number": 413,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "an administrator wants to automate an account permissions update for a large number of accounts. whi",
+    "correct_answer": "security groups",
+    "explanation_snippet": "Phishing is being used in this scenario where users access emails through a duplicate site not run by the company. Phishing involves creating fake web"
+  },
+  {
+    "question_number": 414,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a security consultant is working with a client that wants to physically isolate its secure systems. ",
+    "correct_answer": "air gapped",
+    "explanation_snippet": "Social engineering is the technique most likely used by attackers to perform credential harvesting. Social engineering manipulates people into divulgi"
+  },
+  {
+    "question_number": 415,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a company is redesigning its infrastructure and wants to reduce the number of physical servers in us",
+    "correct_answer": "virtualization",
+    "explanation_snippet": "COPE (Corporate-Owned, Personally-Enabled) mobile device management policies should include remote wiping and data encryption. Remote wiping allows or"
+  },
+  {
+    "question_number": 416,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a company plans to secure its systems by: preventing users from sending sensitive data over corporat",
+    "correct_answer": "dns filtering",
+    "explanation_snippet": "A wipe tool is the technique that can sanitize data on a hard drive while allowing the drive to be repurposed. Wipe tools use software-based methods t"
+  },
+  {
+    "question_number": 417,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a company plans to secure its systems by: preventing users from sending sensitive data over corporat",
+    "correct_answer": "dlp software, dns filtering",
+    "explanation_snippet": "SIEM (Security Information and Event Management) is the best tool for logging and monitoring in a cloud environment. SIEM systems collect, aggregate, "
+  },
+  {
+    "question_number": 418,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following cryptographic methods is preferred for securing communications with limited c",
+    "correct_answer": "elliptic curve cryptography",
+    "explanation_snippet": "NIPS (Network Intrusion Prevention System) should be used to protect the environment from external attacks conducted by unauthorized hackers. NIPS mon"
+  },
+  {
+    "question_number": 419,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a security administrator is reissuing a former employee's laptop. which of the following is the best",
+    "correct_answer": "classification, sanitization",
+    "explanation_snippet": "When proprietary data is discovered for sale on the dark web, the next step is to notify the applicable parties of the breach. This includes internal "
+  },
+  {
+    "question_number": 424,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following cryptographic solutions protects data at rest?",
+    "correct_answer": "full disk encryption",
+    "explanation_snippet": "When conducting an audit of a risk management program, internal auditors should first check policies and procedures. These foundational documents defi"
+  },
+  {
+    "question_number": 426,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "an employee used a company's billing system to issue fraudulent checks. the administrator is looking",
+    "correct_answer": "application logs",
+    "explanation_snippet": "A self-signed certificate is most likely being used when an internal website displays an insecure warning. Self-signed certificates are created and si"
+  },
+  {
+    "question_number": 429,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following definitions best describes the concept of log co-relation?",
+    "correct_answer": "searching end processing, data to identify patterns of malicious activity",
+    "explanation_snippet": "Single point of failure is the main consideration when a legacy system that is critical to infrastructure cannot be replaced. A SPOF is any component "
+  },
+  {
+    "question_number": 430,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "after creating a contract for it contractors, the human resources department changed several clauses",
+    "correct_answer": "version control",
+    "explanation_snippet": "Vishing (voice phishing) is the attack where a caller impersonates a company and requests credit card information while spoofing the caller ID. Vishin"
+  },
+  {
+    "question_number": 431,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following is the best way to securely store an encryption key for a data set in a manne",
+    "correct_answer": "key escrow",
+    "explanation_snippet": "IPSec (Internet Protocol Security) is the best choice for secure communication within a private cloud. IPSec provides encryption, authentication, and "
+  },
+  {
+    "question_number": 432,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a malicious update was distributed to a common software platform and disabled services at many organ",
+    "correct_answer": "supply chain",
+    "explanation_snippet": "Time-based access control restricts access based on specific time periods like working hours versus non-working hours. This allows organizations to pe"
+  },
+  {
+    "question_number": 433,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "several customers want an organization to verify its security controls are operating effectively and",
+    "correct_answer": "provide a third-party attestation report.",
+    "explanation_snippet": "Data retention refers to maintaining backups and archives for specified periods, even after original data or devices are destroyed. Legal departments "
+  },
+  {
+    "question_number": 434,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following security concepts is being followed when implementing a product that offers p",
+    "correct_answer": "availability",
+    "explanation_snippet": "Shadow IT describes using IT systems, devices, software, or services without organizational approval. When departments bypass the company VPN to acces"
+  },
+  {
+    "question_number": 435,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a systems administrator receives an alert that a company's internal file server is very slow and is ",
+    "correct_answer": "resource consumption",
+    "explanation_snippet": "Risk acceptance is appropriate when a system cannot be modified, must stay online, and is critical despite lacking vendor support. Risk acceptance mea"
+  },
+  {
+    "question_number": 436,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following tasks is typically included in the bia process?",
+    "correct_answer": "estimating the recovery time of systems",
+    "explanation_snippet": "Encrypted connections are critical when using cloud-based IoT management platforms. IoT devices transmit sensitive data including sensor readings, con"
+  },
+  {
+    "question_number": 437,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "an enterprise security team is researching a new security architecture to better protect the company",
+    "correct_answer": "sase",
+    "explanation_snippet": "Buffer overflow attacks can compromise RTOS (Real-Time Operating Systems). RTOS are specialized for embedded systems requiring deterministic, time-cri"
+  },
+  {
+    "question_number": 438,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "an accountant is transferring information to a bank over ftp. which of the following mitigations sho",
+    "correct_answer": "encryption",
+    "explanation_snippet": "A cold site is the best low-cost standby solution that includes hardware and internet access. Cold sites provide physical space, power, cooling, and n"
+  },
+  {
+    "question_number": 439,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a new security regulation was announced that will take effect in the coming year. a company must com",
+    "correct_answer": "gap analysis",
+    "explanation_snippet": "A race condition vulnerability occurs when timing or event sequence affects process outcomes, allowing attackers to exploit the window between resourc"
+  },
+  {
+    "question_number": 440,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "an organization has recently decided to implement sso. the requirements are to leverage access token",
+    "correct_answer": "oauth",
+    "explanation_snippet": "Internal auditing is best for frequent, detailed reviews to track compliance objectives. Internal audits are performed by the organization's staff, al"
+  },
+  {
+    "question_number": 441,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following is a preventive physical security control?",
+    "correct_answer": "bollards",
+    "explanation_snippet": "Reputational damage is the most likely consequence from customers when retailers are non-compliant with PCI DSS. When customers learn retailers failed"
+  },
+  {
+    "question_number": 443,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following allows an exploit to go undetected by the operating system?",
+    "correct_answer": "memory injection",
+    "explanation_snippet": "Cold sites are best when cost must be minimized and funding for additional internet connections is unavailable. Cold sites provide basic infrastructur"
+  },
+  {
+    "question_number": 444,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following activities is included in the post-incident review phase?",
+    "correct_answer": "developing steps to mitigate the risks of the incident",
+    "explanation_snippet": "Annual Loss Expectancy (ALE) is calculated by multiplying Single Loss Expectancy (SLE) by Annualized Rate of Occurrence (ARO). Here: SLE = $15,000, AR"
+  },
+  {
+    "question_number": 445,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following would enable a data center to remain operational through a multiday power out",
+    "correct_answer": "generator",
+    "explanation_snippet": "Enabling threat prevention features on firewalls is the most appropriate compensating control for high-risk website access. Compensating controls are "
+  },
+  {
+    "question_number": 446,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following is a common data removal option for companies that want to wipe sensitive dat",
+    "correct_answer": "sanitization",
+    "explanation_snippet": "Detection is the first incident response stage. Before responding to incidents, organizations must identify that incidents have occurred or are occurr"
+  },
+  {
+    "question_number": 447,
+    "reason": "Explanation mentions OSINT but question does not",
+    "question": "which of the following architectures is most suitable to provide redundancy for critical business pr",
+    "explanation_snippet": "Open-source intelligence (OSINT) is best for risk assessments without using proprietary information. OSINT collects and analyzes publicly available in"
+  },
+  {
+    "question_number": 447,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following architectures is most suitable to provide redundancy for critical business pr",
+    "correct_answer": "cloud-native",
+    "explanation_snippet": "Open-source intelligence (OSINT) is best for risk assessments without using proprietary information. OSINT collects and analyzes publicly available in"
+  },
+  {
+    "question_number": 448,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "an employee emailed a new systems administrator a malicious web link and convinced the administrator",
+    "correct_answer": "recognizing phishing",
+    "explanation_snippet": "Load balancers distribute incoming traffic across multiple servers to increase performance and availability. They prevent single servers from becoming"
+  },
+  {
+    "question_number": 449,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a malicious insider from the marketing team alters records and transfers company funds to a personal",
+    "correct_answer": "permission restrictions",
+    "explanation_snippet": "Data sovereignty means data is subject to laws and regulations of the country where it's physically located, regardless of data owner location. Unders"
+  },
+  {
+    "question_number": 450,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a security engineer would like to enhance the use of automation and orchestration within the siem. w",
+    "correct_answer": "it acts as a workforce multiplier.",
+    "explanation_snippet": "SQL injection attacks submit requests containing unexpected characters (SQL commands) to gain unauthorized database access. By inserting malicious SQL"
+  },
+  {
+    "question_number": 451,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a security engineer configured a remote access vpn. the remote access vpn allows end users to connec",
+    "correct_answer": "ipsec",
+    "explanation_snippet": "Time-based tokens (TOTP) meet all requirements: work across SaaS and internal applications, are device manufacturer agnostic, and have offline capabil"
+  },
+  {
+    "question_number": 454,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following is a benefit of vendor diversity?",
+    "correct_answer": "zero-day resiliency",
+    "explanation_snippet": "Phishing is used when users access emails through duplicate sites not run by companies. Phishing creates fake websites mimicking legitimate ones to st"
+  },
+  {
+    "question_number": 455,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "an organization issued new laptops to all employees and wants to provide web filtering both in and o",
+    "correct_answer": "agent-based",
+    "explanation_snippet": "Social engineering is most likely used for credential harvesting. Social engineering manipulates people into divulging confidential information or per"
+  },
+  {
+    "question_number": 456,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a database administrator is updating the company's sql database, which stores credit card informatio",
+    "correct_answer": "tokenization",
+    "explanation_snippet": "COPE (Corporate-Owned, Personally-Enabled) policies should include remote wiping and data encryption. Remote wiping allows erasing corporate data from"
+  },
+  {
+    "question_number": 457,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "after failing an audit twice, an organization has been ordered by a government regulatory agency to ",
+    "correct_answer": "non-compliance",
+    "explanation_snippet": "Wipe tools sanitize hard drive data while allowing drive repurposing. Wipe tools use software-based methods to overwrite all data multiple times with "
+  },
+  {
+    "question_number": 458,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a company installed cameras and added signs to alert visitors that they are being recorded. which of",
+    "correct_answer": "deterrent, detective",
+    "explanation_snippet": "SIEM (Security Information and Event Management) is best for cloud logging and monitoring. SIEM systems collect, aggregate, and analyze log data from "
+  },
+  {
+    "question_number": 459,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following is a feature of a next-generation siem system?",
+    "correct_answer": "automated response actions",
+    "explanation_snippet": "NIPS (Network Intrusion Prevention System) protects environments from external attacks by unauthorized hackers. NIPS monitors network traffic in real-"
+  },
+  {
+    "question_number": 460,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a security analyst is reviewing logs and discovers the following: which of the following should be u",
+    "correct_answer": "input sanitization",
+    "explanation_snippet": "When proprietary data is discovered for sale on the dark web, notify applicable parties of the breach. This includes internal stakeholders (executives"
+  },
+  {
+    "question_number": 461,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "an organization maintains intellectual property that it wants to protect. which of the following con",
+    "correct_answer": "insider threat detection",
+    "explanation_snippet": "Directory traversal attacks use special characters like ../ to navigate outside intended directory structures and access restricted files or directori"
+  },
+  {
+    "question_number": 462,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "an organization is required to provide assurance that its controls are properly designed and operati",
+    "correct_answer": "independent audit",
+    "explanation_snippet": "Applying patch management should be done first before new web servers go live. Patch management ensures server OS, web server software, and all instal"
+  },
+  {
+    "question_number": 463,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "an organization would like to calculate the time needed to resolve a hardware issue with a server. w",
+    "correct_answer": "mean time to repair",
+    "explanation_snippet": "SASE (Secure Access Service Edge) best meets cloud migration needs with limited IT resources. SASE is a cloud-delivered security framework combining n"
+  },
+  {
+    "question_number": 466,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a company is considering an expansion of access controls for an application that contractors and int",
+    "correct_answer": "appetite",
+    "explanation_snippet": "Maintenance windows are scheduled time periods for system changes, updates, or maintenance with minimal business impact. When upgrading router firmwar"
+  },
+  {
+    "question_number": 468,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a company wants to ensure secure remote access to its internal network. the company has only one pub",
+    "correct_answer": "ipsec vpn",
+    "explanation_snippet": "Inline email scanning prevents malicious attachments from reaching employees. Inline scanning intercepts emails at gateways, inspecting attachments in"
+  },
+  {
+    "question_number": 469,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following is the best method to reduce the attack surface of an enterprise network?",
+    "correct_answer": "disable unused network services on servers.",
+    "explanation_snippet": "Certificate Revocation Lists (CRL) must be updated after private key theft and new certificate issuance. CRLs are lists maintained by CAs containing s"
+  },
+  {
+    "question_number": 471,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "an employee clicked a malicious link in an email and downloaded malware onto the company's computer ",
+    "correct_answer": "data loss prevention",
+    "explanation_snippet": "Vishing (voice phishing) attacks involve callers impersonating companies and requesting credit card information while spoofing caller IDs. Vishing use"
+  },
+  {
+    "question_number": 473,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "an accounting clerk sent money to an attacker's bank account after receiving fraudulent instructions",
+    "correct_answer": "updating processes for sending wire transfers",
+    "explanation_snippet": "Time-based access control restricts access based on specific time periods like working hours versus non-working hours. This allows permitting file cop"
+  },
+  {
+    "question_number": 474,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following is the first step to secure a newly deployed server?",
+    "correct_answer": "update the current version of the software.",
+    "explanation_snippet": "Data retention maintains backups and archives for specified periods, even after original data or device destruction. Legal departments require retenti"
+  },
+  {
+    "question_number": 475,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a company has a website in a server cluster. one server is experiencing very high usage, while other",
+    "correct_answer": "load balancer",
+    "explanation_snippet": "Shadow IT describes using IT systems, devices, software, or services without organizational approval. When departments bypass company VPNs to access s"
+  },
+  {
+    "question_number": 476,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following actions must an organization take to comply with a person's request for the r",
+    "correct_answer": "remove all of the person’s data.",
+    "explanation_snippet": "Risk acceptance is appropriate when systems cannot be modified, must stay online, and are critical despite lacking vendor support. Risk acceptance mea"
+  },
+  {
+    "question_number": 478,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "during a recent log review, an analyst found evidence of successful injection attacks. which of the ",
+    "correct_answer": "input validation",
+    "explanation_snippet": "Buffer overflow attacks can compromise RTOS (Real-Time Operating Systems). RTOS are specialized for embedded systems requiring deterministic, time-cri"
+  },
+  {
+    "question_number": 481,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a company's website is www. company. com attackers purchased the domain wwww. company.com which of t",
+    "correct_answer": "typosquatting",
+    "explanation_snippet": "Internal auditing is best for frequent, detailed compliance reviews. Internal audits are performed by organization staff, allowing regular, in-depth a"
+  },
+  {
+    "question_number": 483,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "an employee clicks a malicious link in an email that appears to be from the company's chief executiv",
+    "correct_answer": "security awareness training",
+    "explanation_snippet": "Reputational damage is the most likely consequence from customers when retailers are non-compliant with PCI DSS. When customers learn retailers failed"
+  },
+  {
+    "question_number": 484,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a chief information security officer (ciso) has developed information security policies that relate ",
+    "correct_answer": "peer review requirements",
+    "explanation_snippet": "Phishing campaigns are implemented alongside posters and online training in security awareness programs. Simulated phishing sends fake phishing emails"
+  },
+  {
+    "question_number": 485,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a security report shows that during a two-week test period. 80% of employees unwittingly disclosed t",
+    "correct_answer": "introduce a campaign to recognize phishing attempts.",
+    "explanation_snippet": "Cold sites are best when cost must be minimized and funding for additional internet connections is unavailable. Cold sites provide basic infrastructur"
+  },
+  {
+    "question_number": 486,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following elements of digital forensics should a company use if it needs to ensure the ",
+    "correct_answer": "preservation",
+    "explanation_snippet": "Annual Loss Expectancy (ALE) is calculated by multiplying Single Loss Expectancy (SLE) by Annualized Rate of Occurrence (ARO). In this scenario: SLE ="
+  },
+  {
+    "question_number": 487,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "after a series of account compromises and credential misuse, a company hires a security manager to d",
+    "correct_answer": "update policies and handbooks to ensure all employees are informed of the new procedures.",
+    "explanation_snippet": "Enabling threat prevention features on firewalls is the most appropriate compensating control for high-risk website access. Compensating controls are "
+  },
+  {
+    "question_number": 491,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "an administrator is creating a secure method for a contractor to access a test environment. which of",
+    "correct_answer": "jump server",
+    "explanation_snippet": "Permission restrictions are the best way to secure company records against malicious insiders. Permission restrictions implement the principle of leas"
+  },
+  {
+    "question_number": 492,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a systems administrator needs to encrypt all data on employee laptops. which of the following encryp",
+    "correct_answer": "full disk",
+    "explanation_snippet": "Automation and orchestration within SIEM acts as a workforce multiplier. By automating repetitive tasks like alert triage, log collection, threat enri"
+  },
+  {
+    "question_number": 494,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following actions best addresses a vulnerability found on a company's web server?",
+    "correct_answer": "patching",
+    "explanation_snippet": "Segmentation is the best solution to protect legacy servers that cannot be replaced. Network segmentation isolates legacy systems from general network"
+  },
+  {
+    "question_number": 495,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "the chief information officer (cio) asked a vendor to provide documentation detailing the specific o",
+    "correct_answer": "attestation of compliance",
+    "explanation_snippet": "Whaling is the social engineering attack targeting high-profile individuals like executives and celebrities by impersonating trusted entities. Whaling"
+  },
+  {
+    "question_number": 496,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following can be used to mitigate attacks from high-risk regions?",
+    "correct_answer": "ip geolocation",
+    "explanation_snippet": "SIEM (Security Information and Event Management) is the tool that provides alerting and monitoring capabilities by collecting and analyzing security e"
+  },
+  {
+    "question_number": 497,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following best protects sensitive data in transit across a geographically dispersed inf",
+    "correct_answer": "encryption",
+    "explanation_snippet": "File Integrity Monitoring (FIM) is the method to secure data by detecting changes to critical files. FIM continuously monitors files and directories, "
+  },
+  {
+    "question_number": 498,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a network engineer is increasing the overall security of network devices and needs to harden the dev",
+    "correct_answer": "replacing telnet with ssh",
+    "explanation_snippet": "Service Level Agreements (SLA) define expectations and responsibilities between service providers and customers. SLAs specify performance metrics like"
+  },
+  {
+    "question_number": 499,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "to which of the following security categories does an edr solution belong?",
+    "correct_answer": "technical",
+    "explanation_snippet": "Segmentation is the best solution for protecting legacy servers that cannot be replaced. Network segmentation isolates vulnerable legacy systems from "
+  },
+  {
+    "question_number": 500,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "which of the following best describe the benefits of a microservices architecture when compared to a",
+    "correct_answer": "improved scalability of the system, increased compartmentalization of the system",
+    "explanation_snippet": "Brand impersonation is the social engineering technique where attackers create fake websites, emails, or communications that mimic legitimate brands t"
+  },
+  {
+    "question_number": 501,
+    "reason": "Explanation does not mention correct answer keywords",
+    "question": "a company is using a legacy ftp server to transfer financial data to a third party. the legacy syste",
+    "correct_answer": "ssh tunneling",
+    "explanation_snippet": "Phishing is the attack type where employees receive fraudulent emails appearing to be from payment websites requesting credential updates. Phishing em"
+  },
+  {
+    "question_number": 595,
+    "reason": "Explanation mentions OSINT but question does not",
+    "question": "after completing an annual external penetration test, a company receives the following guidance: dec",
+    "explanation_snippet": "The guidance focuses on attack surface reduction by eliminating unnecessary services, closing unused ports, and limiting publicly available informatio"
+  },
+  {
+    "question_number": 644,
+    "reason": "Explanation mentions OSINT but question does not",
+    "question": "a penetration tester visits a client’s website and downloads the site's content. which of the follow",
+    "explanation_snippet": "Comprehensive and Detailed Explanation From Exact Extract: The described activity—visiting a website and downloading publicly accessible content—is a "
+  },
+  {
+    "question_number": 703,
+    "reason": "Explanation mentions OSINT but question does not",
+    "question": "which of the following should a security analyst consider when prioritizing remediation efforts agai",
+    "explanation_snippet": "Organizational risk tolerance is the primary factor determining how quickly and aggressively vulnerabilities should be remediated. Security+ SY0-701 e"
+  },
+  {
+    "question_number": "720",
+    "reason": "Explanation mentions OSINT but question does not",
+    "question": "which of the following can automate vulnerability management?",
+    "explanation_snippet": "SCAP (Security Content Automation Protocol) is designed to automate vulnerability management, configuration assessment, and compliance checking. Accor"
+  },
+  {
+    "question_number": "728",
+    "reason": "Explanation mentions OSINT but question does not",
+    "question": "the chief information security officer gives the security community the opportunity to report vulner",
+    "explanation_snippet": "This scenario describes a bug bounty program, which invites external security researchers to responsibly identify and report vulnerabilities in an org"
+  }
+]

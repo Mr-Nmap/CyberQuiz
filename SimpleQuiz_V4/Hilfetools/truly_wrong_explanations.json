@@ -1,0 +1,82 @@
+[
+  {
+    "id": 185,
+    "question_number": 187,
+    "correct_answer": "C",
+    "correct_text": "the internal dns servers were poisoned and were redirecting acmetimkeeping.com to malicious domain that intercepted the credentials and then passed them through to the real site",
+    "wrong_answer_explained": "a brute-force attack was used against the time-keeping website to scan for common passwords.",
+    "explanation_preview": "the scenario suggests that only the employees who used the kiosks inside the building had their credentials compromised. since the time-keeping websit"
+  },
+  {
+    "id": 201,
+    "question_number": 203,
+    "correct_answer": "A",
+    "correct_text": "air gap",
+    "wrong_answer_explained": "port security",
+    "explanation_preview": "air-gapping is the most effective way to protect an application server running unsupported software from network threats. by physically isolating the "
+  },
+  {
+    "id": 259,
+    "question_number": 261,
+    "correct_answer": "A",
+    "correct_text": "dlp",
+    "wrong_answer_explained": "snmp traps",
+    "explanation_preview": "the administrator is using a data loss prevention (dlp) tool, which is designed to identify, monitor, and protect sensitive data. by fingerprinting sp"
+  },
+  {
+    "id": 268,
+    "question_number": 270,
+    "correct_answer": "C",
+    "correct_text": "vpn",
+    "wrong_answer_explained": "proxy server",
+    "explanation_preview": "a virtual private network (vpn) is the best solution to allow remote employees secure access to company resources without interception concerns. a vpn"
+  },
+  {
+    "id": 297,
+    "question_number": 299,
+    "correct_answer": "C",
+    "correct_text": "concurrent session usage",
+    "wrong_answer_explained": "brute-force attack",
+    "explanation_preview": "detailed the activity described in the table, where multiple connection attempts are made on port 445 (used for smb services), suggests a brute-force "
+  },
+  {
+    "id": 310,
+    "question_number": 312,
+    "correct_answer": "A",
+    "correct_text": "hackers' ability to obtain data from used hard drives",
+    "wrong_answer_explained": "disclosure of sensitive data through incorrect classification",
+    "explanation_preview": "detailed proper data sanitization ensures that sensitive data is securely erased from storage devices, preventing unauthorized access or recovery when"
+  },
+  {
+    "id": 330,
+    "question_number": 332,
+    "correct_answer": "B",
+    "correct_text": "to ensure that errors are not passed to other systems",
+    "wrong_answer_explained": "to prevent unauthorized changes to financial data",
+    "explanation_preview": "detailed corrective controls, such as auditing and versioning, help prevent unauthorized changes to financial data, ensuring data integrity and compli"
+  },
+  {
+    "id": 418,
+    "question_number": 420,
+    "correct_answer": "A",
+    "correct_text": "a disruption of business operations",
+    "wrong_answer_explained": "unauthorized access to the system",
+    "explanation_preview": "directory traversal (also called path traversal) is an attack where attackers use special characters like ../ to navigate outside the intended directo"
+  },
+  {
+    "id": 419,
+    "question_number": 421,
+    "correct_answer": "D",
+    "correct_text": "containers",
+    "wrong_answer_explained": "real-time operating system",
+    "explanation_preview": "applying patch management should be done first before a new web server goes live. patch management ensures the server operating system, web server sof"
+  },
+  {
+    "id": 707,
+    "question_number": 712,
+    "correct_answer": "D",
+    "correct_text": "ips",
+    "wrong_answer_explained": "load balancer",
+    "explanation_preview": "an intrusion prevention system (ips) is the most effective addition when an organization already has a firewall but continues to face repeated externa"
+  }
+]

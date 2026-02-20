@@ -1,0 +1,3672 @@
+[
+  {
+    "id": 170,
+    "question_number": 172,
+    "question_text": "A security administrator recently reset local passwords and the following values were recorded in the system: Which of the following in the security administrator most likely protecting against?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Account sharing"
+      },
+      {
+        "id": "B",
+        "text": "Weak password complexity"
+      },
+      {
+        "id": "C",
+        "text": "Pass-the-hash attacks"
+      },
+      {
+        "id": "D",
+        "text": "Password compromise"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "Pass-the-hash attacks"
+    ]
+  },
+  {
+    "id": 171,
+    "question_number": 173,
+    "question_text": "The security operations center is researching an event concerning a suspicious IP address A security analyst looks at the following event logs and discovers that a significant portion of the user accounts have experienced faded log-In attempts when authenticating from the same IP address: Which of the following most likely describes attack that took place?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spraying"
+      },
+      {
+        "id": "B",
+        "text": "Brute-force"
+      },
+      {
+        "id": "C",
+        "text": "Dictionary"
+      },
+      {
+        "id": "D",
+        "text": "Rainbow table"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Spraying"
+    ]
+  },
+  {
+    "id": 172,
+    "question_number": 174,
+    "question_text": "A security analyst finds a rogue device during a monthly audit of current endpoint assets that are connected to the network. The corporate network utilizes 802.1X for access control. To be allowed on the network, a device must have a Known hardware address, and a valid user name and password must be entered in a captive portal. The following is the audit report: Which of the following is the most likely way a rogue device was allowed to connect?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A user performed a MAC cloning attack with a personal device."
+      },
+      {
+        "id": "B",
+        "text": "A DMCP failure caused an incorrect IP address to be distributed"
+      },
+      {
+        "id": "C",
+        "text": "An administrator bypassed the security controls for testing."
+      },
+      {
+        "id": "D",
+        "text": "DNS hijacking let an attacker intercept the captive portal traffic."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "A user performed a MAC cloning attack with a personal device."
+    ]
+  },
+  {
+    "id": 293,
+    "question_number": 295,
+    "question_text": "A company's online shopping website became unusable shortly after midnight on January 30, 2023. When a security analyst reviewed the database server, the analyst noticed the following code used for backing up data: Which of the following should the analyst do next?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Check for recently terminated DBAs."
+      },
+      {
+        "id": "B",
+        "text": "Review WAF logs for evidence of command injection."
+      },
+      {
+        "id": "C",
+        "text": "Scan the database server for malware."
+      },
+      {
+        "id": "D",
+        "text": "Search the web server for ransomware notes."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "Review WAF logs for evidence of command injection."
+    ]
+  },
+  {
+    "id": 294,
+    "question_number": 296,
+    "question_text": "Which of the following would be the best way to test resiliency in the event of a primary power failure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Parallel processing"
+      },
+      {
+        "id": "B",
+        "text": "Tabletop exercise"
+      },
+      {
+        "id": "C",
+        "text": "Simulation testing"
+      },
+      {
+        "id": "D",
+        "text": "Production failover"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "Production failover"
+    ]
+  },
+  {
+    "id": 295,
+    "question_number": 297,
+    "question_text": "Which of the following would be the most appropriate way to protect data in transit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SHA-256"
+      },
+      {
+        "id": "B",
+        "text": "SSL 3.0"
+      },
+      {
+        "id": "C",
+        "text": "TLS 1.3"
+      },
+      {
+        "id": "D",
+        "text": "AES-256"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "TLS 1.3"
+    ]
+  },
+  {
+    "id": 296,
+    "question_number": 298,
+    "question_text": "Which of the following Is a common, passive reconnaissance technique employed by penetration testers in the early phases of an engagement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Open-source intelligence"
+      },
+      {
+        "id": "B",
+        "text": "Port scanning"
+      },
+      {
+        "id": "C",
+        "text": "Pivoting"
+      },
+      {
+        "id": "D",
+        "text": "Exploit validation"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Open-source intelligence"
+    ]
+  },
+  {
+    "id": 359,
+    "question_number": 361,
+    "question_text": "Which of the following is a compensating control for providing user access to a high-risk website?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Enabling threat prevention features on the firewall"
+      },
+      {
+        "id": "B",
+        "text": "Configuring a SIEM tool to capture all web traffic"
+      },
+      {
+        "id": "C",
+        "text": "Setting firewall rules to allow traffic from any port to that destination"
+      },
+      {
+        "id": "D",
+        "text": "Blocking that website on the endpoint protection software"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Enabling threat prevention features on the firewall"
+    ]
+  },
+  {
+    "id": 360,
+    "question_number": 362,
+    "question_text": "Which of the following activities is the first stage in the incident response process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Detection"
+      },
+      {
+        "id": "B",
+        "text": "Declaration"
+      },
+      {
+        "id": "C",
+        "text": "Containment"
+      },
+      {
+        "id": "D",
+        "text": "Vacation"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Detection"
+    ]
+  },
+  {
+    "id": 361,
+    "question_number": 363,
+    "question_text": "An administrator wants to perform a risk assessment without using proprietary company information. Which of the following methods should the administrator use to gather information?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Network scanning"
+      },
+      {
+        "id": "B",
+        "text": "Penetration testing"
+      },
+      {
+        "id": "C",
+        "text": "Open-source intelligence"
+      },
+      {
+        "id": "D",
+        "text": "Configuration auditing"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "Open-source intelligence"
+    ]
+  },
+  {
+    "id": 363,
+    "question_number": 365,
+    "question_text": "A growing organization, which hosts an externally accessible application, adds multiple virtual servers to improve application performance and decrease the resource usage on individual servers Which of the following solutions is the organization most likely to employ to further increase performance and availability?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Load balancer"
+      },
+      {
+        "id": "B",
+        "text": "Jump server"
+      },
+      {
+        "id": "C",
+        "text": "Proxy server"
+      },
+      {
+        "id": "D",
+        "text": "SD-WAN"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Load balancer"
+    ]
+  },
+  {
+    "id": 364,
+    "question_number": 366,
+    "question_text": "Which of the following explains how to determine the global regulations that data is subject to regardless of the country where the data is stored?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Geographic dispersion"
+      },
+      {
+        "id": "B",
+        "text": "Data sovereignty"
+      },
+      {
+        "id": "C",
+        "text": "Geographic restrictions"
+      },
+      {
+        "id": "D",
+        "text": "Data segmentation"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "Data sovereignty"
+    ]
+  },
+  {
+    "id": 365,
+    "question_number": 367,
+    "question_text": "An attacker submits a request containing unexpected characters in an attempt to gain unauthorized access to information within the underlying systems. Which of the following best describes this attack?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Side loading"
+      },
+      {
+        "id": "B",
+        "text": "Target of evaluation"
+      },
+      {
+        "id": "C",
+        "text": "Resource reuse"
+      },
+      {
+        "id": "D",
+        "text": "SQL injection"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "SQL injection"
+    ]
+  },
+  {
+    "id": 366,
+    "question_number": 368,
+    "question_text": "An organization wants to improve the company's security authentication method for remote employees. Given the following requirements: • Must work across SaaS and internal network applications • Must be device manufacturer agnostic • Must have offline capabilities Which of the following would be the most appropriate authentication method?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Username and password"
+      },
+      {
+        "id": "B",
+        "text": "Biometrics"
+      },
+      {
+        "id": "C",
+        "text": "SMS verification"
+      },
+      {
+        "id": "D",
+        "text": "Time-based tokens"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "Time-based tokens"
+    ]
+  },
+  {
+    "id": 367,
+    "question_number": 369,
+    "question_text": "An administrator is installing an SSL certificate on a new system. During testing, errors indicate that the certificate is not trusted. The administrator has verified with the issuing CA and has validated the private key. Which of the following should the administrator check for next?",
+    "options": [
+      {
+        "id": "A",
+        "text": "If the wildcard certificate is configured"
+      },
+      {
+        "id": "B",
+        "text": "If the certificate signing request is valid"
+      },
+      {
+        "id": "C",
+        "text": "If the root certificate is installed"
+      },
+      {
+        "id": "D",
+        "text": "If the public key is configured"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "If the root certificate is installed"
+    ]
+  },
+  {
+    "id": 368,
+    "question_number": 370,
+    "question_text": "A systems administrator is concerned about vulnerabilities within cloud computing instances Which of the following is most important for the administrator to consider when architecting a cloud computing environment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SQL injection"
+      },
+      {
+        "id": "B",
+        "text": "TOC/TOU"
+      },
+      {
+        "id": "C",
+        "text": "VM escape"
+      },
+      {
+        "id": "D",
+        "text": "Tokenization"
+      },
+      {
+        "id": "E",
+        "text": "Password spraying"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "VM escape"
+    ]
+  },
+  {
+    "id": 369,
+    "question_number": 371,
+    "question_text": "A systems administrator is concerned users are accessing emails through a duplicate site that is not run by the company. Which of the following is used in this scenario?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Impersonation"
+      },
+      {
+        "id": "B",
+        "text": "Replication"
+      },
+      {
+        "id": "C",
+        "text": "Phishing"
+      },
+      {
+        "id": "D",
+        "text": "Smishing"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "Phishing"
+    ]
+  },
+  {
+    "id": 370,
+    "question_number": 372,
+    "question_text": "Which of the following would most likely be used by attackers to perform credential harvesting?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Social engineering"
+      },
+      {
+        "id": "B",
+        "text": "Supply chain compromise"
+      },
+      {
+        "id": "C",
+        "text": "Third-party software"
+      },
+      {
+        "id": "D",
+        "text": "Rainbow table"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Social engineering"
+    ]
+  },
+  {
+    "id": 371,
+    "question_number": 373,
+    "question_text": "An organization is implementing a COPE mobile device management policy. Which of the following should the organization include in the COPE policy? (Select two).",
+    "options": [
+      {
+        "id": "A",
+        "text": "Remote wiping of the device"
+      },
+      {
+        "id": "B",
+        "text": "Data encryption"
+      },
+      {
+        "id": "C",
+        "text": "Requiring passwords with eight characters"
+      },
+      {
+        "id": "D",
+        "text": "Data usage caps"
+      },
+      {
+        "id": "E",
+        "text": "Employee data ownership"
+      },
+      {
+        "id": "F",
+        "text": "Personal application store access"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "correct_option_texts": [
+      "Remote wiping of the device",
+      "Data encryption"
+    ]
+  },
+  {
+    "id": 372,
+    "question_number": 374,
+    "question_text": "Which of the following techniques can be used to sanitize the data contained on a hard drive while allowing for the hard drive to be repurposed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Degaussing"
+      },
+      {
+        "id": "B",
+        "text": "Drive shredder"
+      },
+      {
+        "id": "C",
+        "text": "Retention platform"
+      },
+      {
+        "id": "D",
+        "text": "Wipe tool"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "Wipe tool"
+    ]
+  },
+  {
+    "id": 373,
+    "question_number": 375,
+    "question_text": "Which of the following tools is best for logging and monitoring in a cloud environment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "IPS"
+      },
+      {
+        "id": "B",
+        "text": "FIM"
+      },
+      {
+        "id": "C",
+        "text": "NAC"
+      },
+      {
+        "id": "D",
+        "text": "SIEM"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "SIEM"
+    ]
+  },
+  {
+    "id": 374,
+    "question_number": 376,
+    "question_text": "Which of the following should an organization use to protect its environment from external attacks conducted by an unauthorized hacker?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ACL"
+      },
+      {
+        "id": "B",
+        "text": "IDS"
+      },
+      {
+        "id": "C",
+        "text": "HIDS"
+      },
+      {
+        "id": "D",
+        "text": "NIPS"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "NIPS"
+    ]
+  },
+  {
+    "id": 375,
+    "question_number": 377,
+    "question_text": "A company discovered its data was advertised for sale on the dark web. During the initial investigation, the company determined the data was proprietary data. Which of the following is the next step the company should take?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Identity the attacker sentry methods."
+      },
+      {
+        "id": "B",
+        "text": "Report the breach to the local authorities."
+      },
+      {
+        "id": "C",
+        "text": "Notify the applicable parties of the breach."
+      },
+      {
+        "id": "D",
+        "text": "Implement vulnerability scanning of the company"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "Notify the applicable parties of the breach."
+    ]
+  },
+  {
+    "id": 377,
+    "question_number": 379,
+    "question_text": "A security administrator observed the following in a web server log while investigating an incident: Which of the following attacks did the security administrator most likely see?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Privilege escalation"
+      },
+      {
+        "id": "B",
+        "text": "Credential replay"
+      },
+      {
+        "id": "C",
+        "text": "Brute force"
+      },
+      {
+        "id": "D",
+        "text": "Directory traversal"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "Directory traversal"
+    ]
+  },
+  {
+    "id": 378,
+    "question_number": 380,
+    "question_text": "Which of the following should a security team do first before a new web server goes live?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Harden the virtual host."
+      },
+      {
+        "id": "B",
+        "text": "Create WAF rules."
+      },
+      {
+        "id": "C",
+        "text": "Enable network intrusion detection."
+      },
+      {
+        "id": "D",
+        "text": "Apply patch management"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "Apply patch management"
+    ]
+  },
+  {
+    "id": 379,
+    "question_number": 381,
+    "question_text": "A company is in the process of migrating to cloud-based services. The company's IT department has limited resources for migration and ongoing support. Which of the following best meets the company's needs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "IPS"
+      },
+      {
+        "id": "B",
+        "text": "WAF"
+      },
+      {
+        "id": "C",
+        "text": "SASE"
+      },
+      {
+        "id": "D",
+        "text": "IAM"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "SASE"
+    ]
+  },
+  {
+    "id": 380,
+    "question_number": 382,
+    "question_text": "A security analyst wants to better understand the behavior of users and devices in order to gain visibility into potential malicious activities. The analyst needs a control to detect when actions deviate from a common baseline Which of the following should the analyst use?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intrusion prevention system"
+      },
+      {
+        "id": "B",
+        "text": "Sandbox"
+      },
+      {
+        "id": "C",
+        "text": "Endpoint detection and response"
+      },
+      {
+        "id": "D",
+        "text": "Antivirus"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "Endpoint detection and response"
+    ]
+  },
+  {
+    "id": 381,
+    "question_number": 383,
+    "question_text": "Which of the following should an internal auditor check for first when conducting an audit of the organization's risk management program?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Policies and procedures"
+      },
+      {
+        "id": "B",
+        "text": "Asset management"
+      },
+      {
+        "id": "C",
+        "text": "Vulnerability assessment"
+      },
+      {
+        "id": "D",
+        "text": "Business impact analysts"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Policies and procedures"
+    ]
+  },
+  {
+    "id": 382,
+    "question_number": 384,
+    "question_text": "Which of the following would a systems administrator follow when upgrading the firmware of an organization's router?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Software development life cycle"
+      },
+      {
+        "id": "B",
+        "text": "Risk tolerance"
+      },
+      {
+        "id": "C",
+        "text": "Certificate signing request"
+      },
+      {
+        "id": "D",
+        "text": "Maintenance window"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "Maintenance window"
+    ]
+  },
+  {
+    "id": 383,
+    "question_number": 385,
+    "question_text": "When trying to access an internal website, an employee reports that a prompt displays, stating that the site is insecure. Which of the following certificate types is the site most likely using?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wildcard"
+      },
+      {
+        "id": "B",
+        "text": "Root of trust"
+      },
+      {
+        "id": "C",
+        "text": "Third-party"
+      },
+      {
+        "id": "D",
+        "text": "Self-signed"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "Self-signed"
+    ]
+  },
+  {
+    "id": 384,
+    "question_number": 386,
+    "question_text": "A security architect wants to prevent employees from receiving malicious attachments by email. Which of the following functions should the chosen solution do?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apply IP address reputation data."
+      },
+      {
+        "id": "B",
+        "text": "Tap and monitor the email feed."
+      },
+      {
+        "id": "C",
+        "text": "Scan email traffic inline."
+      },
+      {
+        "id": "D",
+        "text": "Check SPF records."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "Scan email traffic inline."
+    ]
+  },
+  {
+    "id": 385,
+    "question_number": 387,
+    "question_text": "The private key for a website was stolen, and a new certificate has been issued. Which of the following needs to be updated next?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SCEP"
+      },
+      {
+        "id": "B",
+        "text": "CRL"
+      },
+      {
+        "id": "C",
+        "text": "OCSP"
+      },
+      {
+        "id": "D",
+        "text": "CSR"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "CRL"
+    ]
+  },
+  {
+    "id": 386,
+    "question_number": 388,
+    "question_text": "Which of the following is the main consideration when a legacy system that is a critical part of a company's infrastructure cannot be replaced?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Resource provisioning"
+      },
+      {
+        "id": "B",
+        "text": "Cost"
+      },
+      {
+        "id": "C",
+        "text": "Single point of failure"
+      },
+      {
+        "id": "D",
+        "text": "Complexity"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "Single point of failure"
+    ]
+  },
+  {
+    "id": 387,
+    "question_number": 389,
+    "question_text": "A customer of a large company receives a phone call from someone claiming to work for the company and asking for the customer's credit card information. The customer sees the caller ID is the same as the company's main phone number. Which of the following attacks is the customer most likely a target of?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phishing"
+      },
+      {
+        "id": "B",
+        "text": "Whaling"
+      },
+      {
+        "id": "C",
+        "text": "Smishing"
+      },
+      {
+        "id": "D",
+        "text": "Vishing"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "Vishing"
+    ]
+  },
+  {
+    "id": 388,
+    "question_number": 390,
+    "question_text": "A systems administrator needs to ensure the secure communication of sensitive data within the organization's private cloud. Which of the following is the best choice for the administrator to implement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "IPSec"
+      },
+      {
+        "id": "B",
+        "text": "SHA-1"
+      },
+      {
+        "id": "C",
+        "text": "RSA"
+      },
+      {
+        "id": "D",
+        "text": "TGT"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "IPSec"
+    ]
+  },
+  {
+    "id": 389,
+    "question_number": 391,
+    "question_text": "A company wants to ensure employees are allowed to copy files from a virtual desktop during the workday but are restricted during non-working hours. Which of the following security measures should the company set up?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Digital rights management"
+      },
+      {
+        "id": "B",
+        "text": "Role-based access control"
+      },
+      {
+        "id": "C",
+        "text": "Time-based access control"
+      },
+      {
+        "id": "D",
+        "text": "Network access control"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "Time-based access control"
+    ]
+  },
+  {
+    "id": 390,
+    "question_number": 392,
+    "question_text": "A legal department must maintain a backup from all devices that have been shredded and recycled by a third party. Which of the following best describes this requirement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Data retention"
+      },
+      {
+        "id": "B",
+        "text": "Certification"
+      },
+      {
+        "id": "C",
+        "text": "Sanitation"
+      },
+      {
+        "id": "D",
+        "text": "Destruction"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Data retention"
+    ]
+  },
+  {
+    "id": 391,
+    "question_number": 393,
+    "question_text": "A systems administrator notices that the research and development department is not using the company VPN when accessing various company-related services and systems. Which of the following scenarios describes this activity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Espionage"
+      },
+      {
+        "id": "B",
+        "text": "Data exfiltration"
+      },
+      {
+        "id": "C",
+        "text": "Nation-state attack"
+      },
+      {
+        "id": "D",
+        "text": "Shadow IT"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "Shadow IT"
+    ]
+  },
+  {
+    "id": 392,
+    "question_number": 394,
+    "question_text": "A systems administrator discovers a system that is no longer receiving support from the vendor. However, this system and its environment are critical to running the business, cannot be modified, and must stay online. Which of the following risk treatments is the most appropriate in this situation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Refect"
+      },
+      {
+        "id": "B",
+        "text": "Accept"
+      },
+      {
+        "id": "C",
+        "text": "Transfer"
+      },
+      {
+        "id": "D",
+        "text": "Avoid"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "Accept"
+    ]
+  },
+  {
+    "id": 393,
+    "question_number": 395,
+    "question_text": "Which of the following security measures is required when using a cloud-based platform for loT management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encrypted connection"
+      },
+      {
+        "id": "B",
+        "text": "Federated identity"
+      },
+      {
+        "id": "C",
+        "text": "Firewall"
+      },
+      {
+        "id": "D",
+        "text": "Single sign-on"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Encrypted connection"
+    ]
+  },
+  {
+    "id": 394,
+    "question_number": 396,
+    "question_text": "Which of the following can be used to compromise a system that is running an RTOS?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cross-site scripting"
+      },
+      {
+        "id": "B",
+        "text": "Memory injection"
+      },
+      {
+        "id": "C",
+        "text": "Replay attack"
+      },
+      {
+        "id": "D",
+        "text": "Ransomware"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "Memory injection"
+    ]
+  },
+  {
+    "id": 395,
+    "question_number": 397,
+    "question_text": "Which of the following would be the best solution to deploy a low-cost standby site that includes hardware and internet access?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recovery site"
+      },
+      {
+        "id": "B",
+        "text": "Cold site"
+      },
+      {
+        "id": "C",
+        "text": "Hot site"
+      },
+      {
+        "id": "D",
+        "text": "Warm site"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "Cold site"
+    ]
+  },
+  {
+    "id": 396,
+    "question_number": 398,
+    "question_text": "During a SQL update of a database, a temporary field that was created was replaced by an attacker in order to allow access to the system. Which of the following best describes this type of vulnerability?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Race condition"
+      },
+      {
+        "id": "B",
+        "text": "Memory injection"
+      },
+      {
+        "id": "C",
+        "text": "Malicious update"
+      },
+      {
+        "id": "D",
+        "text": "Side loading"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Race condition"
+    ]
+  },
+  {
+    "id": 397,
+    "question_number": 399,
+    "question_text": "A Chief Information Security Officer would like to conduct frequent, detailed reviews of systems and procedures to track compliance objectives. Which of the following is the best method to achieve this objective?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Third-party attestation"
+      },
+      {
+        "id": "B",
+        "text": "Penetration testing"
+      },
+      {
+        "id": "C",
+        "text": "Internal auditing"
+      },
+      {
+        "id": "D",
+        "text": "Vulnerability scans"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "Internal auditing"
+    ]
+  },
+  {
+    "id": 398,
+    "question_number": 400,
+    "question_text": "Which of the following consequences would a retail chain most likely face from customers in the event the retailer is non-compliant with PCI DSS?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Contractual impacts"
+      },
+      {
+        "id": "B",
+        "text": "Sanctions"
+      },
+      {
+        "id": "C",
+        "text": "Fines"
+      },
+      {
+        "id": "D",
+        "text": "Reputational damage"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "Reputational damage"
+    ]
+  },
+  {
+    "id": 399,
+    "question_number": 401,
+    "question_text": "A security officer is implementing a security awareness program and is placing security-themed posters around the building and is assigning online user training. Which of the following would the security officer most likely implement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Password policy"
+      },
+      {
+        "id": "B",
+        "text": "Access badges"
+      },
+      {
+        "id": "C",
+        "text": "Phishing campaign"
+      },
+      {
+        "id": "D",
+        "text": "Risk assessment"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "Phishing campaign"
+    ]
+  },
+  {
+    "id": 400,
+    "question_number": 402,
+    "question_text": "The executive management team is mandating the company develop a disaster recovery plan. The cost must be kept to a minimum, and the money to fund additional internet connections is not available. Which of the following would be the best option?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hot site"
+      },
+      {
+        "id": "B",
+        "text": "Cold site"
+      },
+      {
+        "id": "C",
+        "text": "Failover site"
+      },
+      {
+        "id": "D",
+        "text": "Warm site"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "Cold site"
+    ]
+  },
+  {
+    "id": 401,
+    "question_number": 403,
+    "question_text": "A security analyst has determined that a security breach would have a financial impact of $15,000 and is expected to occur twice within a three-year period. Which of the following is the ALE for this risk?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7,500"
+      },
+      {
+        "id": "B",
+        "text": "$10,000"
+      },
+      {
+        "id": "C",
+        "text": "$15,000"
+      },
+      {
+        "id": "D",
+        "text": "$30,000"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "$10,000"
+    ]
+  },
+  {
+    "id": 403,
+    "question_number": 405,
+    "question_text": "A security analyst is evaluating a SaaS application that the human resources department would like to implement. The analyst requests a SOC 2 report from the SaaS vendor. Which of the following processes is the analyst most likely conducting?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Internal audit"
+      },
+      {
+        "id": "B",
+        "text": "Penetration testing"
+      },
+      {
+        "id": "C",
+        "text": "Attestation"
+      },
+      {
+        "id": "D",
+        "text": "Due diligence"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "Due diligence"
+    ]
+  },
+  {
+    "id": 404,
+    "question_number": 406,
+    "question_text": "A company processes and stores sensitive data on its own systems. Which of the following steps should the company take first to ensure compliance with privacy regulations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Implement access controls and encryption."
+      },
+      {
+        "id": "B",
+        "text": "Develop and provide training on data protection policies."
+      },
+      {
+        "id": "C",
+        "text": "Create incident response and disaster recovery plans."
+      },
+      {
+        "id": "D",
+        "text": "Purchase and install security software."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "Develop and provide training on data protection policies."
+    ]
+  },
+  {
+    "id": 405,
+    "question_number": 407,
+    "question_text": "An IT administrator needs to ensure data retention standards are implemented on an enterprise application. Which of the Mowing describes the administrator's role?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Processor"
+      },
+      {
+        "id": "B",
+        "text": "Custodian"
+      },
+      {
+        "id": "C",
+        "text": "Privacy officer"
+      },
+      {
+        "id": "D",
+        "text": "Owner"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "Custodian"
+    ]
+  },
+  {
+    "id": 406,
+    "question_number": 408,
+    "question_text": "Executives at a company are concerned about employees accessing systems and information about sensitive company projects unrelated to the employees' normal job duties. Which of the following enterprise security capabilities will the security team most likely deploy to detect that activity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "UBA"
+      },
+      {
+        "id": "B",
+        "text": "EDR"
+      },
+      {
+        "id": "C",
+        "text": "NAC"
+      },
+      {
+        "id": "D",
+        "text": "DLP"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "UBA"
+    ]
+  },
+  {
+    "id": 407,
+    "question_number": 409,
+    "question_text": "A security analyst is reviewing logs to identify the destination of command-and-control traffic originating from a compromised device within the on-premises network. Which of the following is the best log to review?",
+    "options": [
+      {
+        "id": "A",
+        "text": "IDS"
+      },
+      {
+        "id": "B",
+        "text": "Antivirus"
+      },
+      {
+        "id": "C",
+        "text": "Firewall"
+      },
+      {
+        "id": "D",
+        "text": "Application"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "Firewall"
+    ]
+  },
+  {
+    "id": 409,
+    "question_number": 411,
+    "question_text": "Which of the following actors attacking an organization is the most likely to be motivated by personal beliefs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nation-state"
+      },
+      {
+        "id": "B",
+        "text": "Organized crime"
+      },
+      {
+        "id": "C",
+        "text": "Hacktvist"
+      },
+      {
+        "id": "D",
+        "text": "Insider threat"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "Hacktvist"
+    ]
+  },
+  {
+    "id": 410,
+    "question_number": 412,
+    "question_text": "Which of the following organizational documents is most often used to establish and communicate expectations associated with integrity and ethical behavior within an organization?",
+    "options": [
+      {
+        "id": "A",
+        "text": "AUP"
+      },
+      {
+        "id": "B",
+        "text": "SLA"
+      },
+      {
+        "id": "C",
+        "text": "EULA"
+      },
+      {
+        "id": "D",
+        "text": "MOA"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "AUP"
+    ]
+  },
+  {
+    "id": 411,
+    "question_number": 413,
+    "question_text": "An administrator wants to automate an account permissions update for a large number of accounts. Which of the following would best accomplish this task?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Security groups"
+      },
+      {
+        "id": "B",
+        "text": "Federation"
+      },
+      {
+        "id": "C",
+        "text": "User provisioning"
+      },
+      {
+        "id": "D",
+        "text": "Vertical scaling"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Security groups"
+    ]
+  },
+  {
+    "id": 412,
+    "question_number": 414,
+    "question_text": "A security consultant is working with a client that wants to physically isolate its secure systems. Which of the following best describes this architecture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SDN"
+      },
+      {
+        "id": "B",
+        "text": "Air gapped"
+      },
+      {
+        "id": "C",
+        "text": "Containerized"
+      },
+      {
+        "id": "D",
+        "text": "Highly available"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "Air gapped"
+    ]
+  },
+  {
+    "id": 413,
+    "question_number": 415,
+    "question_text": "A company is redesigning its infrastructure and wants to reduce the number of physical servers in use. Which of the following architectures is best suited for this goal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Isolation"
+      },
+      {
+        "id": "B",
+        "text": "Segmentation"
+      },
+      {
+        "id": "C",
+        "text": "Virtualization"
+      },
+      {
+        "id": "D",
+        "text": "Redundancy"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "Virtualization"
+    ]
+  },
+  {
+    "id": 414,
+    "question_number": 416,
+    "question_text": "A company plans to secure its systems by: Preventing users from sending sensitive data over corporate email Restricting access to potentially harmful websites Which of the following features should the company set up? (Select two).",
+    "options": [
+      {
+        "id": "A",
+        "text": "DLP software"
+      },
+      {
+        "id": "B",
+        "text": "DNS filtering"
+      },
+      {
+        "id": "C",
+        "text": "File integrity monitoring"
+      },
+      {
+        "id": "D",
+        "text": "Stateful firewall"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "DNS filtering"
+    ]
+  },
+  {
+    "id": 415,
+    "question_number": 417,
+    "question_text": "A company plans to secure its systems by: Preventing users from sending sensitive data over corporate email Restricting access to potentially harmful websites Which of the following features should the company set up? (Select two).",
+    "options": [
+      {
+        "id": "A",
+        "text": "DLP software"
+      },
+      {
+        "id": "B",
+        "text": "DNS filtering"
+      },
+      {
+        "id": "C",
+        "text": "File integrity monitoring"
+      },
+      {
+        "id": "D",
+        "text": "Stateful firewall"
+      },
+      {
+        "id": "E",
+        "text": "Guardralls"
+      },
+      {
+        "id": "F",
+        "text": "Antivirus signatures"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "correct_option_texts": [
+      "DLP software",
+      "DNS filtering"
+    ]
+  },
+  {
+    "id": 416,
+    "question_number": 418,
+    "question_text": "Which of the following cryptographic methods is preferred for securing communications with limited computing resources?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hashing algorithm"
+      },
+      {
+        "id": "B",
+        "text": "Public key infrastructure"
+      },
+      {
+        "id": "C",
+        "text": "Symmetric encryption"
+      },
+      {
+        "id": "D",
+        "text": "Elliptic curve cryptography"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "Elliptic curve cryptography"
+    ]
+  },
+  {
+    "id": 417,
+    "question_number": 419,
+    "question_text": "A security administrator is reissuing a former employee's laptop. Which of the following is the best combination of data handling activities for the administrator to perform? (Select two).",
+    "options": [
+      {
+        "id": "A",
+        "text": "Data retention"
+      },
+      {
+        "id": "B",
+        "text": "Certification"
+      },
+      {
+        "id": "C",
+        "text": "Tokenization"
+      },
+      {
+        "id": "D",
+        "text": "Classification"
+      },
+      {
+        "id": "E",
+        "text": "Sanitization"
+      },
+      {
+        "id": "F",
+        "text": "Enumeration"
+      }
+    ],
+    "correct_answers": [
+      "D",
+      "E"
+    ],
+    "correct_option_texts": [
+      "Classification",
+      "Sanitization"
+    ]
+  },
+  {
+    "id": 418,
+    "question_number": 420,
+    "question_text": "Which of the following is a risk of conducting a vulnerability assessment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A disruption of business operations"
+      },
+      {
+        "id": "B",
+        "text": "Unauthorized access to the system"
+      },
+      {
+        "id": "C",
+        "text": "Reports of false positives"
+      },
+      {
+        "id": "D",
+        "text": "Finding security gaps in the system"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "A disruption of business operations"
+    ]
+  },
+  {
+    "id": 419,
+    "question_number": 421,
+    "question_text": "An organization is looking to optimize its environment and reduce the number of patches necessary for operating systems. Which of the following will best help to achieve this objective?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Microservices"
+      },
+      {
+        "id": "B",
+        "text": "Virtualization"
+      },
+      {
+        "id": "C",
+        "text": "Real-time operating system"
+      },
+      {
+        "id": "D",
+        "text": "Containers"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "Containers"
+    ]
+  },
+  {
+    "id": 420,
+    "question_number": 422,
+    "question_text": "A university employee logged on to the academic server and attempted to guess the system administrators' log-in credentials. Which of the following security measures should the university have implemented to detect the employee's attempts to gain access to the administrators' accounts?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Two-factor authentication"
+      },
+      {
+        "id": "B",
+        "text": "Firewall"
+      },
+      {
+        "id": "C",
+        "text": "Intrusion prevention system"
+      },
+      {
+        "id": "D",
+        "text": "User activity logs"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "User activity logs"
+    ]
+  },
+  {
+    "id": 421,
+    "question_number": 423,
+    "question_text": "A network administrator wants to ensure that network traffic is highly secure while in transit. Which of the following actions best describes the actions the network administrator should take?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ensure that NAC is enforced on all network segments, and confirm that firewalls have updated policies to block unauthorized traffic."
+      },
+      {
+        "id": "B",
+        "text": "Ensure only TLS and other encrypted protocols are selected for use on the network, and only permit authorized traffic via secure protocols."
+      },
+      {
+        "id": "C",
+        "text": "Configure the perimeter IPS to block inbound HTTPS directory traversal traffic, and verify that signatures are updated on a daily basis."
+      },
+      {
+        "id": "D",
+        "text": "Ensure the EDR software monitors for unauthorized applications that could be used by threat actors, and configure alerts for the security team."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "Ensure only TLS and other encrypted protocols are selected for use on the network, and only permit authorized traffic via secure protocols."
+    ]
+  },
+  {
+    "id": 422,
+    "question_number": 424,
+    "question_text": "Which of the following cryptographic solutions protects data at rest?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Digital signatures"
+      },
+      {
+        "id": "B",
+        "text": "Full disk encryption"
+      },
+      {
+        "id": "C",
+        "text": "Private key"
+      },
+      {
+        "id": "D",
+        "text": "Steganography"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "Full disk encryption"
+    ]
+  },
+  {
+    "id": 423,
+    "question_number": 425,
+    "question_text": "For which of the following reasons would a systems administrator leverage a 3DES hash from an installer file that is posted on a vendor's website?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To test the integrity of the file"
+      },
+      {
+        "id": "B",
+        "text": "To validate the authenticity of the file"
+      },
+      {
+        "id": "C",
+        "text": "To activate the license for the file"
+      },
+      {
+        "id": "D",
+        "text": "To calculate the checksum of the file"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "To test the integrity of the file"
+    ]
+  },
+  {
+    "id": 424,
+    "question_number": 426,
+    "question_text": "An employee used a company's billing system to issue fraudulent checks. The administrator is looking for evidence of other occurrences of this activity. Which of the following should the administrator examine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Application logs"
+      },
+      {
+        "id": "B",
+        "text": "Vulnerability scanner logs"
+      },
+      {
+        "id": "C",
+        "text": "IDS/IPS logs"
+      },
+      {
+        "id": "D",
+        "text": "Firewall logs"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Application logs"
+    ]
+  },
+  {
+    "id": 425,
+    "question_number": 427,
+    "question_text": "Which of the following data states applies to data that is being actively processed by a database server?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In use"
+      },
+      {
+        "id": "B",
+        "text": "At rest"
+      },
+      {
+        "id": "C",
+        "text": "In transit"
+      },
+      {
+        "id": "D",
+        "text": "Being hashed"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "In use"
+    ]
+  },
+  {
+    "id": 426,
+    "question_number": 428,
+    "question_text": "Which of the following is the most relevant reason a DPO would develop a data inventory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To manage data storage requirements better"
+      },
+      {
+        "id": "B",
+        "text": "To determine the impact in the event of a breach"
+      },
+      {
+        "id": "C",
+        "text": "To extend the length of time data can be retained"
+      },
+      {
+        "id": "D",
+        "text": "To automate the reduction of duplicated data"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "To determine the impact in the event of a breach"
+    ]
+  },
+  {
+    "id": 427,
+    "question_number": 429,
+    "question_text": "Which of the following definitions best describes the concept of log co-relation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Combining relevant logs from multiple sources into ono location"
+      },
+      {
+        "id": "B",
+        "text": "Searching end processing, data to identify patterns of malicious activity"
+      },
+      {
+        "id": "C",
+        "text": "Making a record of the events that occur in the system"
+      },
+      {
+        "id": "D",
+        "text": "Analyzing the log files of the system components"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "Searching end processing, data to identify patterns of malicious activity"
+    ]
+  },
+  {
+    "id": 428,
+    "question_number": 430,
+    "question_text": "After creating a contract for IT contractors, the human resources department changed several clauses. The contract has gone through three revisions. Which of the following processes should the human resources department follow to track revisions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Version validation"
+      },
+      {
+        "id": "B",
+        "text": "Version changes"
+      },
+      {
+        "id": "C",
+        "text": "Version updates"
+      },
+      {
+        "id": "D",
+        "text": "Version control"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "Version control"
+    ]
+  },
+  {
+    "id": 429,
+    "question_number": 431,
+    "question_text": "Which of the following is the best way to securely store an encryption key for a data set in a manner that allows multiple entities to access the key when needed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Public key infrastructure"
+      },
+      {
+        "id": "B",
+        "text": "Open public ledger"
+      },
+      {
+        "id": "C",
+        "text": "Public key encryption"
+      },
+      {
+        "id": "D",
+        "text": "Key escrow"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "Key escrow"
+    ]
+  },
+  {
+    "id": 430,
+    "question_number": 432,
+    "question_text": "A malicious update was distributed to a common software platform and disabled services at many organizations. Which of the following best describes this type of vulnerability?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DDoS attack"
+      },
+      {
+        "id": "B",
+        "text": "Rogue employee"
+      },
+      {
+        "id": "C",
+        "text": "Insider threat"
+      },
+      {
+        "id": "D",
+        "text": "Supply chain"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "Supply chain"
+    ]
+  },
+  {
+    "id": 431,
+    "question_number": 433,
+    "question_text": "Several customers want an organization to verify its security controls are operating effectively and have requested an independent opinion. Which of the following is the most efficient way to address these requests?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hire a vendor to perform a penetration test."
+      },
+      {
+        "id": "B",
+        "text": "Perform an annual self-assessment."
+      },
+      {
+        "id": "C",
+        "text": "Allow each client the right to audit."
+      },
+      {
+        "id": "D",
+        "text": "Provide a third-party attestation report."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "Provide a third-party attestation report."
+    ]
+  },
+  {
+    "id": 433,
+    "question_number": 435,
+    "question_text": "A systems administrator receives an alert that a company's internal file server is very slow and is only working intermittently. The systems administrator reviews the server management software and finds the following information about the server: Which of the following indicators most likely triggered this alert?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Concurrent session usage"
+      },
+      {
+        "id": "B",
+        "text": "Network saturation"
+      },
+      {
+        "id": "C",
+        "text": "Account lockout"
+      },
+      {
+        "id": "D",
+        "text": "Resource consumption"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "Resource consumption"
+    ]
+  },
+  {
+    "id": 435,
+    "question_number": 437,
+    "question_text": "An enterprise security team is researching a new security architecture to better protect the company's networks and applications against the latest cyberthreats. The company has a fully remote workforce. The solution should be highly redundant and enable users to connect to a VPN with an integrated, software-based firewall. Which of the following solutions meets these requirements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "IPS"
+      },
+      {
+        "id": "B",
+        "text": "SIEM"
+      },
+      {
+        "id": "C",
+        "text": "SASE"
+      },
+      {
+        "id": "D",
+        "text": "CASB"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "SASE"
+    ]
+  },
+  {
+    "id": 436,
+    "question_number": 438,
+    "question_text": "An accountant is transferring information to a bank over FTP. Which of the following mitigations should the accountant use to protect the confidentiality of the data?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tokenization"
+      },
+      {
+        "id": "B",
+        "text": "Data masking"
+      },
+      {
+        "id": "C",
+        "text": "Encryption"
+      },
+      {
+        "id": "D",
+        "text": "Obfuscation"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "Encryption"
+    ]
+  },
+  {
+    "id": 437,
+    "question_number": 439,
+    "question_text": "A new security regulation was announced that will take effect in the coming year. A company must comply with it to remain in business. Which of the following activities should the company perform next?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gap analysis"
+      },
+      {
+        "id": "B",
+        "text": "Policy review"
+      },
+      {
+        "id": "C",
+        "text": "Security procedure evaluation"
+      },
+      {
+        "id": "D",
+        "text": "Threat scope reduction"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Gap analysis"
+    ]
+  },
+  {
+    "id": 438,
+    "question_number": 440,
+    "question_text": "An organization has recently decided to implement SSO. The requirements are to leverage access tokens and focus on application authorization rather than user authentication. Which of the following solutions would the engineering team most likely configure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "LDAP"
+      },
+      {
+        "id": "B",
+        "text": "Federation"
+      },
+      {
+        "id": "C",
+        "text": "SAML"
+      },
+      {
+        "id": "D",
+        "text": "OAuth"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "OAuth"
+    ]
+  },
+  {
+    "id": 439,
+    "question_number": 441,
+    "question_text": "Which of the following is a preventive physical security control?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Video surveillance system"
+      },
+      {
+        "id": "B",
+        "text": "Bollards"
+      },
+      {
+        "id": "C",
+        "text": "Alarm system"
+      },
+      {
+        "id": "D",
+        "text": "Motion sensors"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "Bollards"
+    ]
+  },
+  {
+    "id": 440,
+    "question_number": 442,
+    "question_text": "Which of the following activities are associated with vulnerability management? (Select two).",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reporting"
+      },
+      {
+        "id": "B",
+        "text": "Prioritization"
+      },
+      {
+        "id": "C",
+        "text": "Exploiting"
+      },
+      {
+        "id": "D",
+        "text": "Correlation"
+      },
+      {
+        "id": "E",
+        "text": "Containment"
+      },
+      {
+        "id": "F",
+        "text": "Tabletop exercise"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "correct_option_texts": [
+      "Reporting",
+      "Prioritization"
+    ]
+  },
+  {
+    "id": 441,
+    "question_number": 443,
+    "question_text": "Which of the following allows an exploit to go undetected by the operating system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Firmware vulnerabilities"
+      },
+      {
+        "id": "B",
+        "text": "Side loading"
+      },
+      {
+        "id": "C",
+        "text": "Memory injection"
+      },
+      {
+        "id": "D",
+        "text": "Encrypted payloads"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "Memory injection"
+    ]
+  },
+  {
+    "id": 442,
+    "question_number": 444,
+    "question_text": "Which of the following activities is included in the post-incident review phase?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Determining the root cause of the incident"
+      },
+      {
+        "id": "B",
+        "text": "Developing steps to mitigate the risks of the incident"
+      },
+      {
+        "id": "C",
+        "text": "Validating the accuracy of the evidence collected during the investigation"
+      },
+      {
+        "id": "D",
+        "text": "Reestablishing the compromised system"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "Developing steps to mitigate the risks of the incident"
+    ]
+  },
+  {
+    "id": 443,
+    "question_number": 445,
+    "question_text": "Which of the following would enable a data center to remain operational through a multiday power outage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Generator"
+      },
+      {
+        "id": "B",
+        "text": "Uninterruptible power supply"
+      },
+      {
+        "id": "C",
+        "text": "Replication"
+      },
+      {
+        "id": "D",
+        "text": "Parallel processing"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Generator"
+    ]
+  },
+  {
+    "id": 444,
+    "question_number": 446,
+    "question_text": "Which of the following is a common data removal option for companies that want to wipe sensitive data from hard drives in a repeatable manner but allow the hard drives to be reused?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sanitization"
+      },
+      {
+        "id": "B",
+        "text": "Formatting"
+      },
+      {
+        "id": "C",
+        "text": "Degaussing"
+      },
+      {
+        "id": "D",
+        "text": "Defragmentation"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Sanitization"
+    ]
+  },
+  {
+    "id": 445,
+    "question_number": 447,
+    "question_text": "Which of the following architectures is most suitable to provide redundancy for critical business processes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Network-enabled"
+      },
+      {
+        "id": "B",
+        "text": "Server-side"
+      },
+      {
+        "id": "C",
+        "text": "Cloud-native"
+      },
+      {
+        "id": "D",
+        "text": "Multitenant"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "Cloud-native"
+    ]
+  },
+  {
+    "id": 446,
+    "question_number": 448,
+    "question_text": "An employee emailed a new systems administrator a malicious web link and convinced the administrator to change the email server's password. The employee used this access to remove the mailboxes of key personnel. Which of the following security awareness concepts would help prevent this threat in the future?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recognizing phishing"
+      },
+      {
+        "id": "B",
+        "text": "Providing situational awareness training"
+      },
+      {
+        "id": "C",
+        "text": "Using password management"
+      },
+      {
+        "id": "D",
+        "text": "Reviewing email policies"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Recognizing phishing"
+    ]
+  },
+  {
+    "id": 447,
+    "question_number": 449,
+    "question_text": "A malicious insider from the marketing team alters records and transfers company funds to a personal account. Which of the following methods would be the best way to secure company records in the future?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Permission restrictions"
+      },
+      {
+        "id": "B",
+        "text": "Hashing"
+      },
+      {
+        "id": "C",
+        "text": "Input validation"
+      },
+      {
+        "id": "D",
+        "text": "Access control list"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Permission restrictions"
+    ]
+  },
+  {
+    "id": 448,
+    "question_number": 450,
+    "question_text": "A security engineer would like to enhance the use of automation and orchestration within the SIEM. Which of the following would be the primary benefit of this enhancement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It increases complexity."
+      },
+      {
+        "id": "B",
+        "text": "It removes technical debt."
+      },
+      {
+        "id": "C",
+        "text": "It adds additional guard rails."
+      },
+      {
+        "id": "D",
+        "text": "It acts as a workforce multiplier."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "It acts as a workforce multiplier."
+    ]
+  },
+  {
+    "id": 449,
+    "question_number": 451,
+    "question_text": "A security engineer configured a remote access VPN. The remote access VPN allows end users to connect to the network by using an agent that is installed on the endpoint, which establishes an encrypted tunnel. Which of the following protocols did the engineer most likely implement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "GRE"
+      },
+      {
+        "id": "B",
+        "text": "IPSec"
+      },
+      {
+        "id": "C",
+        "text": "SD-WAN"
+      },
+      {
+        "id": "D",
+        "text": "EAP"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "IPSec"
+    ]
+  },
+  {
+    "id": 451,
+    "question_number": 453,
+    "question_text": "An employee who was working remotely lost a mobile device containing company data. Which of the following provides the best solution to prevent future data loss?",
+    "options": [
+      {
+        "id": "A",
+        "text": "MDM"
+      },
+      {
+        "id": "B",
+        "text": "DLP"
+      },
+      {
+        "id": "C",
+        "text": "FDE"
+      },
+      {
+        "id": "D",
+        "text": "EDR"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "MDM"
+    ]
+  },
+  {
+    "id": 452,
+    "question_number": 454,
+    "question_text": "Which of the following is a benefit of vendor diversity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Patch availability"
+      },
+      {
+        "id": "B",
+        "text": "Zero-day resiliency"
+      },
+      {
+        "id": "C",
+        "text": "Secure configuration guide applicability"
+      },
+      {
+        "id": "D",
+        "text": "Load balancing"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "Zero-day resiliency"
+    ]
+  },
+  {
+    "id": 453,
+    "question_number": 455,
+    "question_text": "An organization issued new laptops to all employees and wants to provide web filtering both in and out of the office without configuring additional access to the network. Which of the following types of web filtering should a systems administrator configure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Agent-based"
+      },
+      {
+        "id": "B",
+        "text": "Centralized proxy"
+      },
+      {
+        "id": "C",
+        "text": "URL scanning"
+      },
+      {
+        "id": "D",
+        "text": "Content categorization"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Agent-based"
+    ]
+  },
+  {
+    "id": 454,
+    "question_number": 456,
+    "question_text": "A database administrator is updating the company's SQL database, which stores credit card information for pending purchases. Which of the following is the best method to secure the data against a potential breach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hashing"
+      },
+      {
+        "id": "B",
+        "text": "Obfuscation"
+      },
+      {
+        "id": "C",
+        "text": "Tokenization"
+      },
+      {
+        "id": "D",
+        "text": "Masking"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "Tokenization"
+    ]
+  },
+  {
+    "id": 455,
+    "question_number": 457,
+    "question_text": "After failing an audit twice, an organization has been ordered by a government regulatory agency to pay fines. Which of the following caused this action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Non-compliance"
+      },
+      {
+        "id": "B",
+        "text": "Contract violations"
+      },
+      {
+        "id": "C",
+        "text": "Government sanctions"
+      },
+      {
+        "id": "D",
+        "text": "Rules of engagement"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Non-compliance"
+    ]
+  },
+  {
+    "id": 456,
+    "question_number": 458,
+    "question_text": "A company installed cameras and added signs to alert visitors that they are being recorded. Which of the following controls did the company implement? (Select two).",
+    "options": [
+      {
+        "id": "A",
+        "text": "Directive"
+      },
+      {
+        "id": "B",
+        "text": "Deterrent"
+      },
+      {
+        "id": "C",
+        "text": "Preventive"
+      },
+      {
+        "id": "D",
+        "text": "Detective"
+      },
+      {
+        "id": "E",
+        "text": "Corrective"
+      },
+      {
+        "id": "F",
+        "text": "Technical"
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "correct_option_texts": [
+      "Deterrent",
+      "Detective"
+    ]
+  },
+  {
+    "id": 457,
+    "question_number": 459,
+    "question_text": "Which of the following is a feature of a next-generation SIEM system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Virus signatures"
+      },
+      {
+        "id": "B",
+        "text": "Automated response actions"
+      },
+      {
+        "id": "C",
+        "text": "Security agent deployment"
+      },
+      {
+        "id": "D",
+        "text": "Vulnerability scanning"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "Automated response actions"
+    ]
+  },
+  {
+    "id": 458,
+    "question_number": 460,
+    "question_text": "A security analyst is reviewing logs and discovers the following: Which of the following should be used lo best mitigate this type of attack?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Input sanitization"
+      },
+      {
+        "id": "B",
+        "text": "Secure cookies"
+      },
+      {
+        "id": "C",
+        "text": "Static code analysis"
+      },
+      {
+        "id": "D",
+        "text": "Sandboxing"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Input sanitization"
+    ]
+  },
+  {
+    "id": 460,
+    "question_number": 462,
+    "question_text": "An organization is required to provide assurance that its controls are properly designed and operating effectively. Which of the following reports will best achieve the objective?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Red teaming"
+      },
+      {
+        "id": "B",
+        "text": "Penetration testing"
+      },
+      {
+        "id": "C",
+        "text": "Independent audit"
+      },
+      {
+        "id": "D",
+        "text": "Vulnerability assessment"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "Independent audit"
+    ]
+  },
+  {
+    "id": 462,
+    "question_number": 464,
+    "question_text": "While reviewing logs, a security administrator identifies the following code: <script>function(send_info)</script> Which of the following best describes the vulnerability being exploited?",
+    "options": [
+      {
+        "id": "A",
+        "text": "XSS"
+      },
+      {
+        "id": "B",
+        "text": "SQLi"
+      },
+      {
+        "id": "C",
+        "text": "DDoS"
+      },
+      {
+        "id": "D",
+        "text": "CSRF"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "XSS"
+    ]
+  },
+  {
+    "id": 464,
+    "question_number": 466,
+    "question_text": "A company is considering an expansion of access controls for an application that contractors and internal employees use to reduce costs. Which of the following risk elements should the implementation team understand before granting access to the application?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Threshold"
+      },
+      {
+        "id": "B",
+        "text": "Appetite"
+      },
+      {
+        "id": "C",
+        "text": "Tolerance"
+      },
+      {
+        "id": "D",
+        "text": "Register"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "Appetite"
+    ]
+  },
+  {
+    "id": 465,
+    "question_number": 467,
+    "question_text": "The Chief Information Security Officer wants to discuss options for a disaster recovery site that allows the business to resume operations as quickly as possible. Which of the following solutions meets this requirement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hot site"
+      },
+      {
+        "id": "B",
+        "text": "Cold site"
+      },
+      {
+        "id": "C",
+        "text": "Geographic dispersion"
+      },
+      {
+        "id": "D",
+        "text": "Warm site"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Hot site"
+    ]
+  },
+  {
+    "id": 466,
+    "question_number": 468,
+    "question_text": "A company wants to ensure secure remote access to its internal network. The company has only one public IP and would like to avoid making any changes to the current network setup. Which of the following solutions would best accomplish this goal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "PAT"
+      },
+      {
+        "id": "B",
+        "text": "IPSec VPN"
+      },
+      {
+        "id": "C",
+        "text": "Perimeter network"
+      },
+      {
+        "id": "D",
+        "text": "Reverse proxy"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "IPSec VPN"
+    ]
+  },
+  {
+    "id": 467,
+    "question_number": 469,
+    "question_text": "Which of the following is the best method to reduce the attack surface of an enterprise network?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Disable unused network services on servers."
+      },
+      {
+        "id": "B",
+        "text": "Use port security for wired connections."
+      },
+      {
+        "id": "C",
+        "text": "Change default passwords for network printers."
+      },
+      {
+        "id": "D",
+        "text": "Create a guest wireless network for visitors."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Disable unused network services on servers."
+    ]
+  },
+  {
+    "id": 481,
+    "question_number": 483,
+    "question_text": "An employee clicks a malicious link in an email that appears to be from the company's Chief Executive Officer. The employee's computer is infected with ransomware that encrypts the company's files. Which of the following is the most effective way for the company to prevent similar incidents in the future?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Security awareness training"
+      },
+      {
+        "id": "B",
+        "text": "Database encryption"
+      },
+      {
+        "id": "C",
+        "text": "Segmentation"
+      },
+      {
+        "id": "D",
+        "text": "Reporting suspicious emails"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Security awareness training"
+    ]
+  },
+  {
+    "id": 482,
+    "question_number": 484,
+    "question_text": "A Chief Information Security Officer (CISO) has developed information security policies that relate to the software development methodology. Which of the following would the CISO most likely include in the organization's documentation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Peer review requirements"
+      },
+      {
+        "id": "B",
+        "text": "Multifactor authentication"
+      },
+      {
+        "id": "C",
+        "text": "Branch protection tests"
+      },
+      {
+        "id": "D",
+        "text": "Secrets management configurations"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Peer review requirements"
+    ]
+  },
+  {
+    "id": 483,
+    "question_number": 485,
+    "question_text": "A security report shows that during a two-week test period. 80% of employees unwittingly disclosed their SSO credentials when accessing an external website. The organization purposelycreated the website to simulate a cost-free password complexity test. Which of the following would best help reduce the number of visits to similar websites in the future?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Block all outbound traffic from the intranet."
+      },
+      {
+        "id": "B",
+        "text": "Introduce a campaign to recognize phishing attempts."
+      },
+      {
+        "id": "C",
+        "text": "Restrict internet access for the employees who disclosed credentials."
+      },
+      {
+        "id": "D",
+        "text": "Implement a deny list of websites."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "Introduce a campaign to recognize phishing attempts."
+    ]
+  },
+  {
+    "id": 484,
+    "question_number": 486,
+    "question_text": "Which of the following elements of digital forensics should a company use If It needs to ensure the integrity of evidence?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Preservation"
+      },
+      {
+        "id": "B",
+        "text": "E-discovery"
+      },
+      {
+        "id": "C",
+        "text": "Acquisition"
+      },
+      {
+        "id": "D",
+        "text": "Containment"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Preservation"
+    ]
+  },
+  {
+    "id": 485,
+    "question_number": 487,
+    "question_text": "After a series of account compromises and credential misuse, a company hires a security manager to develop a security program. Which of the following steps should the security manager take first to increase security awareness?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Evaluate tools that identify risky behavior and distribute reports on the findings."
+      },
+      {
+        "id": "B",
+        "text": "Send quarterly newsletters that explain the importance of password management."
+      },
+      {
+        "id": "C",
+        "text": "Develop phishing campaigns and notify the management team of any successes."
+      },
+      {
+        "id": "D",
+        "text": "Update policies and handbooks to ensure all employees are informed of the new procedures."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "Update policies and handbooks to ensure all employees are informed of the new procedures."
+    ]
+  },
+  {
+    "id": 487,
+    "question_number": 489,
+    "question_text": "Which of the following activities uses OSINT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Social engineering testing"
+      },
+      {
+        "id": "B",
+        "text": "Data analysis of logs"
+      },
+      {
+        "id": "C",
+        "text": "Collecting evidence of malicious activity"
+      },
+      {
+        "id": "D",
+        "text": "Producing IOC for malicious artifacts"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Social engineering testing"
+    ]
+  },
+  {
+    "id": 488,
+    "question_number": 490,
+    "question_text": "An organization's web servers host an online ordering system. The organization discovers that the servers are vulnerable to a malicious JavaScript injection, which could allow attackers to access customer payment information. Which of the following mitigation strategies would be most effective for preventing an attack on the organization's web servers? (Select two).",
+    "options": [
+      {
+        "id": "A",
+        "text": "Regularly updating server software and patches"
+      },
+      {
+        "id": "B",
+        "text": "Implementing strong password policies"
+      },
+      {
+        "id": "C",
+        "text": "Encrypting sensitive data at rest and in transit"
+      },
+      {
+        "id": "D",
+        "text": "Utilizing a web-application firewall"
+      },
+      {
+        "id": "E",
+        "text": "Performing regular vulnerability scans"
+      },
+      {
+        "id": "F",
+        "text": "Removing payment information from the servers"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "correct_option_texts": [
+      "Regularly updating server software and patches",
+      "Utilizing a web-application firewall"
+    ]
+  },
+  {
+    "id": 489,
+    "question_number": 491,
+    "question_text": "An administrator is creating a secure method for a contractor to access a test environment. Which of the following would provide the contractor with the best access to the test environment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Application server"
+      },
+      {
+        "id": "B",
+        "text": "Jump server"
+      },
+      {
+        "id": "C",
+        "text": "RDP server"
+      },
+      {
+        "id": "D",
+        "text": "Proxy server"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "Jump server"
+    ]
+  },
+  {
+    "id": 490,
+    "question_number": 492,
+    "question_text": "A systems administrator needs to encrypt all data on employee laptops. Which of the following encryption levels should be implemented?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Volume"
+      },
+      {
+        "id": "B",
+        "text": "Partition"
+      },
+      {
+        "id": "C",
+        "text": "Full disk"
+      },
+      {
+        "id": "D",
+        "text": "File"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "Full disk"
+    ]
+  },
+  {
+    "id": 491,
+    "question_number": 493,
+    "question_text": "A company evaluates several options that would allow employees to have remote access to the network. The security team wants to ensure the solution includes AAA to comply with internal security policies. Which of the following should the security team recommend?",
+    "options": [
+      {
+        "id": "A",
+        "text": "IPSec with RADIUS"
+      },
+      {
+        "id": "B",
+        "text": "RDP connection with LDAPS"
+      },
+      {
+        "id": "C",
+        "text": "Web proxy for all remote traffic"
+      },
+      {
+        "id": "D",
+        "text": "Jump server with 802.1X"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "IPSec with RADIUS"
+    ]
+  },
+  {
+    "id": 492,
+    "question_number": 494,
+    "question_text": "Which of the following actions best addresses a vulnerability found on a company's web server?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Patching"
+      },
+      {
+        "id": "B",
+        "text": "Segmentation"
+      },
+      {
+        "id": "C",
+        "text": "Decommissioning"
+      },
+      {
+        "id": "D",
+        "text": "Monitoring"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Patching"
+    ]
+  },
+  {
+    "id": 493,
+    "question_number": 495,
+    "question_text": "The Chief Information Officer (CIO) asked a vendor to provide documentation detailing the specific objectives within the compliance framework that the vendor's services meet. The vendor provided a report and a signed letter stating that the services meet 17 of the 21 objectives. Which of the following did the vendor provide to the CIO?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Penetration test results"
+      },
+      {
+        "id": "B",
+        "text": "Self-assessment findings"
+      },
+      {
+        "id": "C",
+        "text": "Attestation of compliance"
+      },
+      {
+        "id": "D",
+        "text": "Third-party audit report"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "Attestation of compliance"
+    ]
+  },
+  {
+    "id": 494,
+    "question_number": 496,
+    "question_text": "Which of the following can be used to mitigate attacks from high-risk regions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Obfuscation"
+      },
+      {
+        "id": "B",
+        "text": "Data sovereignty"
+      },
+      {
+        "id": "C",
+        "text": "IP geolocation"
+      },
+      {
+        "id": "D",
+        "text": "Encryption"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "IP geolocation"
+    ]
+  },
+  {
+    "id": 495,
+    "question_number": 497,
+    "question_text": "Which of the following best protects sensitive data in transit across a geographically dispersed Infrastructure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Encryption"
+      },
+      {
+        "id": "B",
+        "text": "Masking"
+      },
+      {
+        "id": "C",
+        "text": "Tokenization"
+      },
+      {
+        "id": "D",
+        "text": "Obfuscation"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "correct_option_texts": [
+      "Encryption"
+    ]
+  },
+  {
+    "id": 496,
+    "question_number": 498,
+    "question_text": "A network engineer is increasing the overall security of network devices and needs to harden the devices. Which of the following will best accomplish this task?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Configuring centralized logging"
+      },
+      {
+        "id": "B",
+        "text": "Generating local administrator accounts"
+      },
+      {
+        "id": "C",
+        "text": "Replacing Telnet with SSH"
+      },
+      {
+        "id": "D",
+        "text": "Enabling HTTP administration"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "correct_option_texts": [
+      "Replacing Telnet with SSH"
+    ]
+  },
+  {
+    "id": 497,
+    "question_number": 499,
+    "question_text": "To which of the following security categories does an EDR solution belong?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Physical"
+      },
+      {
+        "id": "B",
+        "text": "Operational"
+      },
+      {
+        "id": "C",
+        "text": "Managerial"
+      },
+      {
+        "id": "D",
+        "text": "Technical"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "correct_option_texts": [
+      "Technical"
+    ]
+  },
+  {
+    "id": 498,
+    "question_number": 500,
+    "question_text": "Which of the following best describe the benefits of a microservices architecture when compared to a monolithic architecture? (Select two).",
+    "options": [
+      {
+        "id": "A",
+        "text": "Easter debugging of the system"
+      },
+      {
+        "id": "B",
+        "text": "Reduced cost of ownership of the system"
+      },
+      {
+        "id": "C",
+        "text": "Improved scalability of the system"
+      },
+      {
+        "id": "D",
+        "text": "Increased compartmentalization of the system"
+      },
+      {
+        "id": "E",
+        "text": "Stronger authentication of the system"
+      },
+      {
+        "id": "F",
+        "text": "Reduced complexity of the system"
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "correct_option_texts": [
+      "Improved scalability of the system",
+      "Increased compartmentalization of the system"
+    ]
+  },
+  {
+    "id": 499,
+    "question_number": 501,
+    "question_text": "A company is using a legacy FTP server to transfer financial data to a third party. The legacy system does not support SFTP, so a compensating control is needed to protect the sensitive, financial data in transit. Which of the following would be the most appropriate for the company to use?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Telnet connection"
+      },
+      {
+        "id": "B",
+        "text": "SSH tunneling"
+      },
+      {
+        "id": "C",
+        "text": "Patch installation"
+      },
+      {
+        "id": "D",
+        "text": "Full disk encryption"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "correct_option_texts": [
+      "SSH tunneling"
+    ]
+  }
+]

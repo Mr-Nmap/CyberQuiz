@@ -1,0 +1,272 @@
+[
+  {
+    "id": 226,
+    "question_number": 228,
+    "question_text": "The Chief Information Security Officer of an organization needs to ensure recove",
+    "old_answers": [
+      "D"
+    ],
+    "new_answers": [
+      "B"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "Hourly differential backups stored on a local SAN array"
+      },
+      {
+        "id": "B",
+        "text": "Dally full backups stored on premises in magnetic offline media"
+      },
+      {
+        "id": "C",
+        "text": "Daly differential backups maintained by a third-party cloud provider"
+      },
+      {
+        "id": "D",
+        "text": "Weekly full backups with daily incremental stored on a NAS drive"
+      }
+    ],
+    "current_explanation": "A backup strategy that combines weekly full backups with daily incremental backups stored on a NAS (Network Attached Storage) drive is likely to meet an organization's Recovery Point Objectives (RPOs) and Recovery Time Objectives (RTOs). This approach ensures that recent data is regularly backed up and that recovery can be done efficiently, without significant data loss or lengthy downtime."
+  },
+  {
+    "id": 282,
+    "question_number": 284,
+    "question_text": "An organization plans to expand its operations internationally and needs to keep",
+    "old_answers": [
+      "A"
+    ],
+    "new_answers": [
+      "C"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "Cloud-based"
+      },
+      {
+        "id": "B",
+        "text": "Peer-to-peer"
+      },
+      {
+        "id": "C",
+        "text": "On-premises"
+      },
+      {
+        "id": "D",
+        "text": "Hybrid"
+      }
+    ],
+    "current_explanation": "Cloud-based models provide strong security with features like encryption, redundancy, and disaster recovery, making it a secure choice for international operations."
+  },
+  {
+    "id": 293,
+    "question_number": 295,
+    "question_text": "A company's online shopping website became unusable shortly after midnight on Ja",
+    "old_answers": [
+      "B"
+    ],
+    "new_answers": [
+      "A"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "Check for recently terminated DBAs."
+      },
+      {
+        "id": "B",
+        "text": "Review WAF logs for evidence of command injection."
+      },
+      {
+        "id": "C",
+        "text": "Scan the database server for malware."
+      },
+      {
+        "id": "D",
+        "text": "Search the web server for ransomware notes."
+      }
+    ],
+    "current_explanation": "When a website becomes unusable suddenly, especially an e-commerce site, it could indicate a command injection attack. Reviewing Web Application Firewall (WAF) logs for evidence of command injection is the best approach because WAF logs capture HTTP/HTTPS traffic and can reveal malicious payloads or SQL injection attempts. Command injection attacks allow attackers to execute arbitrary commands on the server, potentially causing service disruption or data breaches. WAF logs would show suspicious patterns, unusual parameters, or malicious code in web requests that could explain the website's failure."
+  },
+  {
+    "id": 532,
+    "question_number": 534,
+    "question_text": "A business provides long-term cold storage services to banks that are required t",
+    "old_answers": [
+      "B"
+    ],
+    "new_answers": [
+      "C"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "Encryption"
+      },
+      {
+        "id": "B",
+        "text": "Classification"
+      },
+      {
+        "id": "C",
+        "text": "Certification"
+      },
+      {
+        "id": "D",
+        "text": "Procurement"
+      }
+    ],
+    "current_explanation": "Classification is the process of assigning a level of sensitivity and handling requirements to data, which informs its lifecycle management, retention, and disposal methods. In regulated industries such as banking, proper data classification ensures that data subject to legal or regulatory requirements is destroyed according to those requirements at the end of its retention period. This directly guides how the data should be handled and disposed of."
+  },
+  {
+    "id": 557,
+    "question_number": 559,
+    "question_text": "Which of the following is the best way to remove personal data from a social med",
+    "old_answers": [
+      "A"
+    ],
+    "new_answers": [
+      "D"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "Exercise the right to be forgotten"
+      },
+      {
+        "id": "B",
+        "text": "Uninstall the social media application"
+      },
+      {
+        "id": "C",
+        "text": "Perform a factory reset"
+      },
+      {
+        "id": "D",
+        "text": "Terminate the social media account"
+      }
+    ],
+    "current_explanation": "Exercising the right to be forgotten involves formally requesting the social media provider to delete all personal data associated with the account, ensuring removal from their servers and backups in accordance with privacy regulations."
+  },
+  {
+    "id": 563,
+    "question_number": 565,
+    "question_text": "A security analyst learns that an attack vector, which was used as a part of a r",
+    "old_answers": [
+      "A"
+    ],
+    "new_answers": [
+      "C"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "Wireless access point"
+      },
+      {
+        "id": "B",
+        "text": "Switch"
+      },
+      {
+        "id": "C",
+        "text": "Firewall"
+      },
+      {
+        "id": "D",
+        "text": "NAC"
+      }
+    ],
+    "current_explanation": "Many IoT devices connect to the network via wireless access points. Reviewing these logs would reveal when the IoT device first connected, as well as any suspicious or anomalous traffic patterns associated with the exploit’s initiation."
+  },
+  {
+    "id": 566,
+    "question_number": 570,
+    "question_text": "Which of the following technologies assists in passively verifying the expired s",
+    "old_answers": [
+      "A"
+    ],
+    "new_answers": [
+      "B"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "OCSP"
+      },
+      {
+        "id": "B",
+        "text": "CRL"
+      },
+      {
+        "id": "C",
+        "text": "TPM"
+      },
+      {
+        "id": "D",
+        "text": "CSR"
+      }
+    ],
+    "current_explanation": "The Online Certificate Status Protocol (OCSP) is a technology designed to check the revocation status of digital certificates in real-time without requiring the client to download entire revocation lists. Unlike Certificate Revocation Lists (CRLs), which are periodically updated and can be large, OCSP queries an OCSP responder to receive the status of a specific certificate. OCSP is considered passive verification because it allows clients to check a certificate's current validity status on-demand without maintaining local copies of revocation data. The OCSP responder returns whether the certificate is valid, revoked, or expired. Trusted Platform Module (TPM) is hardware for secure key storage, and Certificate Signing Request (CSR) is a request for certificate issuance; neither is used for verifying certificate expiration status. The differences and roles of OCSP and CRLs are thoroughly covered in the Cryptography and PKI chapter of the SY0-701, where OCSP is highlighted as the more efficient and real-time method to verify certificate status passively【6:Chapter 7†CompTIA Security+ Study Guide】."
+  },
+  {
+    "id": 592,
+    "question_number": 596,
+    "question_text": "Which of the following describes a situation where a user is authorized before b",
+    "old_answers": [
+      "D"
+    ],
+    "new_answers": [
+      "B"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "Privilege escalation"
+      },
+      {
+        "id": "B",
+        "text": "Race condition"
+      },
+      {
+        "id": "C",
+        "text": "Tailgating"
+      },
+      {
+        "id": "D",
+        "text": "Impersonation"
+      }
+    ],
+    "current_explanation": "Impersonation occurs when an attacker or unauthorized user is granted access (authorized) by masquerading as a legitimate user, effectively bypassing or exploiting the authentication process. This means authorization is mistakenly granted before proper authentication. Privilege escalation (A) involves gaining higher access after authentication. Race conditions (B) are timing vulnerabilities. Tailgating (C) refers to physical unauthorized access by following an authorized person. Impersonation is a well-known identity attack vector detailed in the Threats and Vulnerabilities domain of SY0-701【6:Chapter 4†CompTIA Security+ Study Guide】."
+  },
+  {
+    "id": 630,
+    "question_number": 634,
+    "question_text": "A company discovers suspicious transactions that were entered into the company's",
+    "old_answers": [
+      "C"
+    ],
+    "new_answers": [
+      "A"
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "Honeytoken"
+      },
+      {
+        "id": "B",
+        "text": "Honeynet"
+      },
+      {
+        "id": "C",
+        "text": "Honeypot"
+      },
+      {
+        "id": "D",
+        "text": "Honeyfile"
+      }
+    ],
+    "current_explanation": "A honeypot is a decoy system or account designed to attract attackers and detect malicious activity. Creating a user account as a trap fits this definition. Honeytoken (A) is a decoy data element, honeynet (B) is a network of honeypots, and honeyfile (D) is a decoy file. Honeypots are important tools in Security Operations and incident detection【6:Chapter 14†CompTIA Security+ Study Guide】"
+  }
+]
